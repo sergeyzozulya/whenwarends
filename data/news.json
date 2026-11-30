@@ -1,30 +1,42 @@
 {
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-30",
   "source": "gdelt",
   "articles": [
     {
-      "url": "http://www.china.org.cn/2026-11/28/content_118792664.shtml",
-      "domain": "china.org.cn",
-      "seenAt": "2026-11-28T04:30:00.000Z",
-      "sourceCountry": "China",
-      "original": "Ukraine proposes Black Sea ceasefire , awaits Russia response",
+      "url": "https://www.radiosvoboda.org/a/news-zelenskyy-prypynennya-viyny-liniya-frontu/33907844.html",
+      "domain": "radiosvoboda.org",
+      "seenAt": "2026-11-29T12:30:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/c05ae37062ae2e1e.webp",
+      "original": "Зеленський заявив про готовність до припинення вогню на лінії фронту задля переговорів",
       "title": {
-        "uk": "Україна пропонує припинення вогню в Чорному морі, очікує відповіді від Росії",
-        "en": "Ukraine proposes Black Sea ceasefire, awaits Russia response",
-        "ru": "Украина предлагает прекращение огня в Чёрном море, ожидает ответа от России"
+        "uk": "Зеленський заявив про готовність до припинення вогню на лінії фронту задля переговорів",
+        "en": "Zelensky declares readiness for ceasefire along the front line for the sake of negotiations",
+        "ru": "Зеленский заявил о готовности к прекращению огня на линии фронта ради переговоров"
       }
     },
     {
-      "url": "https://www.bbc.com/ukrainian/articles/c52e8nl97l2ko",
-      "domain": "bbc.com",
-      "seenAt": "2026-11-28T08:15:00.000Z",
-      "sourceCountry": "United Kingdom",
-      "image": "/news/419b83a21cdb9272.webp",
-      "original": "Чи правда , що фронт в Україні зупинився - BBC News Україна",
+      "url": "https://focus.ua/uk/politics/776481-ce-progres-tramp-vidreaguvav-na-zayavu-zelenskogo-pro-peremir-ya-po-liniji-frontu",
+      "domain": "focus.ua",
+      "seenAt": "2026-11-30T00:45:00.000Z",
+      "sourceCountry": "Ukraine",
+      "original": "« Це прогрес »: Трамп відреагував на заяву Зеленського про перемир  я по лінії фронту",
       "title": {
-        "uk": "Чи правда, що фронт в Україні зупинився",
-        "en": "Is it true that the front in Ukraine has stalled?",
-        "ru": "Правда ли, что фронт в Украине остановился?"
+        "uk": "«Це прогрес»: Трамп відреагував на заяву Зеленського про перемир'я по лінії фронту",
+        "en": "\"This is progress\": Trump reacts to Zelensky's statement on a ceasefire along the front line",
+        "ru": "«Это прогресс»: Трамп отреагировал на заявление Зеленского о перемирии по линии фронта"
+      }
+    },
+    {
+      "url": "https://www.5.ua/suspilstvo/zboi-starshield-mozhut-poslabyty-oboronu-ukrainy-ta-zirvaty-kontrnastupy-isw-386892.html",
+      "domain": "5.ua",
+      "seenAt": "2026-11-29T15:30:00.000Z",
+      "sourceCountry": "Ukraine",
+      "original": "Збої Starshield можуть послабити оборону України та зірвати контрнаступи – ISW",
+      "title": {
+        "uk": "Збої Starshield можуть послабити оборону України та зірвати контрнаступи — ISW",
+        "en": "Starshield outages could weaken Ukraine's defence and disrupt counter-offensives — ISW",
+        "ru": "Сбои Starshield могут ослабить оборону Украины и сорвать контрнаступления — ISW"
       }
     },
     {
@@ -35,35 +47,21 @@
       "image": "/news/2e089b3fea28ae13.webp",
       "original": "EU loan talks stall as Ukraine funding hangs in balance",
       "title": {
-        "uk": "Переговори щодо позики ЄС зайшли в глухий кут, фінансування України під питанням",
+        "uk": "Переговори щодо кредиту ЄС зайшли в глухий кут на тлі невизначеності з фінансуванням України",
         "en": "EU loan talks stall as Ukraine funding hangs in balance",
-        "ru": "Переговоры о займе ЕС зашли в тупик, финансирование Украины под вопросом"
+        "ru": "Переговоры о кредите ЕС зашли в тупик на фоне неопределённости с финансированием Украины"
       }
     },
     {
-      "url": "https://www.kyivpost.com/post/91444",
-      "domain": "kyivpost.com",
-      "seenAt": "2026-11-28T00:15:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/671e6f2d80771572.webp",
-      "original": "Refinery Strikes Push Russia to Extend Jet Fuel Export Ban Into 2027",
+      "url": "https://japantoday.com/category/world/ukraine-sinks-russian-warship-in-libya-as-conflict-spreads-beyond-europe2",
+      "domain": "japantoday.com",
+      "seenAt": "2026-11-24T00:30:00.000Z",
+      "sourceCountry": "Japan",
+      "original": "Ukraine sinks Russian warship in Libya as conflict spreads beyond Europe",
       "title": {
-        "uk": "Удари по нафтопереробних заводах змушують Росію продовжити заборону на експорт авіапального до 2027 року",
-        "en": "Refinery strikes push Russia to extend jet fuel export ban into 2027",
-        "ru": "Удары по нефтеперерабатывающим заводам вынуждают Россию продлить запрет на экспорт авиатоплива до 2027 года"
-      }
-    },
-    {
-      "url": "https://www.aol.co.uk/articles/ukraine-war-briefing-kyiv-launched-030532000.html",
-      "domain": "aol.co.uk",
-      "seenAt": "2026-11-27T04:30:00.000Z",
-      "sourceCountry": "United Kingdom",
-      "image": "/news/a1d07d98e38dd023.webp",
-      "original": "Ukraine war briefing : Kyiv launched more long - range strikes in 2026 than rest of war combined , data shows",
-      "title": {
-        "uk": "Огляд війни: у 2026 році Київ завдав більше далекобійних ударів, ніж за весь попередній час війни, свідчать дані",
-        "en": "Ukraine war briefing: Kyiv launched more long-range strikes in 2026 than rest of war combined, data shows",
-        "ru": "Сводка о войне в Украине: в 2026 году Киев нанёс больше дальнобойных ударов, чем за всё остальное время войны, свидетельствуют данные"
+        "uk": "Україна потопила російський військовий корабель у Лівії, конфлікт виходить за межі Європи",
+        "en": "Ukraine sinks Russian warship in Libya as conflict spreads beyond Europe",
+        "ru": "Украина потопила российский военный корабль в Ливии, пока конфликт выходит за пределы Европы"
       }
     },
     {
@@ -74,9 +72,22 @@
       "image": "/news/e82d8f28c7547742.webp",
       "original": "Russia arrests senior air defence general after Ukrainian strikes expose security failures",
       "title": {
-        "uk": "Росія заарештувала генерала ППО після того, як українські удари виявили провали в системі безпеки",
+        "uk": "Росія заарештувала генерала ППО після того, як удари України виявили прогалини в безпеці",
         "en": "Russia arrests senior air defence general after Ukrainian strikes expose security failures",
-        "ru": "Россия арестовала генерала ПВО после того, как украинские удары обнажили провалы в системе безопасности"
+        "ru": "Россия арестовала генерала ПВО после того, как удары Украины обнажили провалы в безопасности"
+      }
+    },
+    {
+      "url": "https://www.straitstimes.com/world/europe/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+      "domain": "straitstimes.com",
+      "seenAt": "2026-11-28T19:15:00.000Z",
+      "sourceCountry": "Singapore",
+      "image": "/news/3b42de9d36f3c11e.webp",
+      "original": "Ukraine restricts reporting on impact of Russian strikes",
+      "title": {
+        "uk": "Україна обмежує висвітлення наслідків російських ударів",
+        "en": "Ukraine restricts reporting on impact of Russian strikes",
+        "ru": "Украина ограничивает освещение последствий российских ударов"
       }
     },
     {
@@ -87,46 +98,34 @@
       "image": "/news/af9f8cbebf081c5e.webp",
       "original": "Trump Adds Ukraine to NATO Escalation Warning",
       "title": {
-        "uk": "Трамп додав Україну до попередження НАТО щодо ескалації",
+        "uk": "Трамп додав Україну до застереження НАТО щодо ескалації",
         "en": "Trump adds Ukraine to NATO escalation warning",
         "ru": "Трамп добавил Украину в предупреждение НАТО об эскалации"
       }
     },
     {
-      "url": "https://glavcom.ua/country/incidents/ssha-ta-jevropa-domovilisja-pro-harantiji-bezpeki-dlja-ukrajini-merts-rozkriv-detali-1158326.html",
-      "domain": "glavcom.ua",
-      "seenAt": "2026-11-27T06:30:00.000Z",
-      "sourceCountry": "Ukraine",
-      "original": "США та Європа домовилися про гарантії безпеки для України : Мерц розкрив деталі",
+      "url": "https://www.hindustantimes.com/world-news/russias-oil-refinery-runs-plunge-to-lowest-in-over-two-decades-as-ukrainian-drone-strikes-continue-101795659945340.html",
+      "domain": "hindustantimes.com",
+      "seenAt": "2026-11-26T04:15:00.000Z",
+      "sourceCountry": "India",
+      "original": "Russia oil refinery runs plunge to lowest in over two decades as Ukrainian drone strikes continue",
       "title": {
-        "uk": "США та Європа домовилися про гарантії безпеки для України: Мерц розкрив деталі",
-        "en": "US and Europe agreed on security guarantees for Ukraine: Merz reveals details",
-        "ru": "США и Европа договорились о гарантиях безопасности для Украины: Мерц раскрыл детали"
+        "uk": "Переробка нафти в Росії впала до найнижчого рівня за понад два десятиліття на тлі тривалих ударів українських дронів",
+        "en": "Russia oil refinery runs plunge to lowest in over two decades as Ukrainian drone strikes continue",
+        "ru": "Переработка нефти в России упала до минимума более чем за два десятилетия на фоне продолжающихся ударов украинских дронов"
       }
     },
     {
-      "url": "https://www.stiripesurse.ro/relatiile-dintre-moscova-si-phenian-se-racesc-coreea-de-nord-suspenda-ajutorul-militar-catre-rusia-hur_3940063",
-      "domain": "stiripesurse.ro",
-      "seenAt": "2026-11-26T22:30:00.000Z",
-      "sourceCountry": "Romania",
-      "original": "Coreea de Nord suspendă ajutorul militar către Rusia",
+      "url": "https://www.bbc.com/ukrainian/articles/c52e8nl97l2ko",
+      "domain": "bbc.com",
+      "seenAt": "2026-11-28T08:15:00.000Z",
+      "sourceCountry": "United Kingdom",
+      "image": "/news/419b83a21cdb9272.webp",
+      "original": "Чи правда , що фронт в Україні зупинився - BBC News Україна",
       "title": {
-        "uk": "Північна Корея призупиняє військову допомогу Росії",
-        "en": "North Korea suspends military aid to Russia",
-        "ru": "Северная Корея приостанавливает военную помощь России"
-      }
-    },
-    {
-      "url": "https://www.lsm.lv/raksts/zinas/arzemes/28.11.2026-ukraina-pirmoreiz-ar-lazerieroci-notriekusi-krievijas-dronu.a673851/",
-      "domain": "lsm.lv",
-      "seenAt": "2026-11-28T09:30:00.000Z",
-      "sourceCountry": "Latvia",
-      "image": "/news/4e2b8f92ef3fb6db.webp",
-      "original": "Ukraina pirmoreiz ar lāzerieroci notriekusi Krievijas dronu",
-      "title": {
-        "uk": "Україна вперше збила російський дрон лазерною зброєю",
-        "en": "Ukraine downs Russian drone with laser weapon for the first time",
-        "ru": "Украина впервые сбила российский дрон лазерным оружием"
+        "uk": "Чи правда, що фронт в Україні зупинився — BBC News Україна",
+        "en": "Is it true that the front in Ukraine has stalled? — BBC News Ukraine",
+        "ru": "Правда ли, что фронт в Украине остановился — BBC News Украина"
       }
     }
   ]
