@@ -1,7 +1,20 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-02",
   "source": "gdelt",
   "articles": [
+    {
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/01/la-russie-frappe-lukraine-en-plein-jour-au-moins-cinq-morts-a-kiev-7IPWWCNQRJGSPBUGCJKCT2C52I/",
+      "domain": "lalibre.be",
+      "seenAt": "2026-12-02T02:30:00.000Z",
+      "sourceCountry": "Belgium",
+      "image": "/news/6358f8cac5d5d7f0.webp",
+      "original": "La Russie frappe lUkraine en plein jour , au moins cinq morts à Kiev",
+      "title": {
+        "uk": "Росія завдає ударів по Україні вдень: щонайменше п'ятеро загиблих у Києві",
+        "en": "Russia strikes Ukraine in broad daylight, at least five dead in Kyiv",
+        "ru": "Россия наносит удары по Украине среди бела дня, не менее пяти погибших в Киеве"
+      }
+    },
     {
       "url": "https://www.radiosvoboda.org/a/news-zelenskyy-prypynennya-viyny-liniya-frontu/33907844.html",
       "domain": "radiosvoboda.org",
@@ -11,7 +24,7 @@
       "original": "Зеленський заявив про готовність до припинення вогню на лінії фронту задля переговорів",
       "title": {
         "uk": "Зеленський заявив про готовність до припинення вогню на лінії фронту задля переговорів",
-        "en": "Zelensky declares readiness for ceasefire along the front line for the sake of negotiations",
+        "en": "Zelensky declares Ukraine's readiness for a ceasefire on the front line to begin negotiations",
         "ru": "Зеленский заявил о готовности к прекращению огня на линии фронта ради переговоров"
       }
     },
@@ -23,20 +36,59 @@
       "original": "« Це прогрес »: Трамп відреагував на заяву Зеленського про перемир  я по лінії фронту",
       "title": {
         "uk": "«Це прогрес»: Трамп відреагував на заяву Зеленського про перемир'я по лінії фронту",
-        "en": "\"This is progress\": Trump reacts to Zelensky's statement on a ceasefire along the front line",
+        "en": "\"This is progress\": Trump reacts to Zelensky's ceasefire statement along the front line",
         "ru": "«Это прогресс»: Трамп отреагировал на заявление Зеленского о перемирии по линии фронта"
       }
     },
     {
-      "url": "https://www.5.ua/suspilstvo/zboi-starshield-mozhut-poslabyty-oboronu-ukrainy-ta-zirvaty-kontrnastupy-isw-386892.html",
-      "domain": "5.ua",
-      "seenAt": "2026-11-29T15:30:00.000Z",
+      "url": "https://24tv.ua/rosiyskiy-nastup-mozhe-kolapsuvati-do-vesni-2027-roku-musiyenko_n3217754",
+      "domain": "24tv.ua",
+      "seenAt": "2026-12-02T02:15:00.000Z",
       "sourceCountry": "Ukraine",
-      "original": "Збої Starshield можуть послабити оборону України та зірвати контрнаступи – ISW",
+      "image": "/news/5ba568839a342689.webp",
+      "original": "Російський наступ може колапсувати до весни 2027 року – Мусієнко назвав умову",
       "title": {
-        "uk": "Збої Starshield можуть послабити оборону України та зірвати контрнаступи — ISW",
-        "en": "Starshield outages could weaken Ukraine's defence and disrupt counter-offensives — ISW",
-        "ru": "Сбои Starshield могут ослабить оборону Украины и сорвать контрнаступления — ISW"
+        "uk": "Російський наступ може колапсувати до весни 2027 року — Мусієнко назвав умову",
+        "en": "Russian offensive may collapse by spring 2027 — Musiyenko names the condition",
+        "ru": "Российское наступление может рухнуть к весне 2027 года — Мусиенко назвал условие"
+      }
+    },
+    {
+      "url": "https://tsn.ua/politika/chy-napade-rosiia-na-nato-protiahom-roku-v-aliansi-otsinyly-zahrozu-3232359.html",
+      "domain": "tsn.ua",
+      "seenAt": "2026-12-02T03:00:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/7fa9e306426b8aa1.webp",
+      "original": "Чи нападе Росія на НАТО 2027 року нова оцінка Альянсу Політика",
+      "title": {
+        "uk": "Чи нападе Росія на НАТО 2027 року: нова оцінка Альянсу",
+        "en": "Will Russia attack NATO in 2027: the Alliance's new assessment",
+        "ru": "Нападёт ли Россия на НАТО в 2027 году: новая оценка Альянса"
+      }
+    },
+    {
+      "url": "https://www.wsws.org/en/articles/2026/11/30/cmxe-n30.html",
+      "domain": "wsws.org",
+      "seenAt": "2026-12-01T00:30:00.000Z",
+      "sourceCountry": "United States",
+      "original": "UK armed forces chiefs write to former service personnel to prepare mobilisation for war with Russia",
+      "title": {
+        "uk": "Керівники збройних сил Великої Британії написали колишнім військовослужбовцям щодо підготовки до мобілізації на випадок війни з Росією",
+        "en": "UK armed forces chiefs write to former service personnel to prepare mobilisation for war with Russia",
+        "ru": "Руководство вооружённых сил Великобритании написало бывшим военнослужащим о подготовке к мобилизации на случай войны с Россией"
+      }
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes",
+      "domain": "aljazeera.com",
+      "seenAt": "2026-11-30T21:30:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/940b750250a09f67.webp",
+      "original": "Germany , Italy caution Ukraine on widening war after Libya , Baltic strikes",
+      "title": {
+        "uk": "Німеччина та Італія застерігають Україну від розширення війни після ударів у Лівії та Балтиці",
+        "en": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+        "ru": "Германия и Италия предостерегают Украину от расширения войны после ударов в Ливии и Балтике"
       }
     },
     {
@@ -47,21 +99,9 @@
       "image": "/news/2e089b3fea28ae13.webp",
       "original": "EU loan talks stall as Ukraine funding hangs in balance",
       "title": {
-        "uk": "Переговори щодо кредиту ЄС зайшли в глухий кут на тлі невизначеності з фінансуванням України",
+        "uk": "Переговори про позику ЄС зайшли в глухий кут, фінансування України під питанням",
         "en": "EU loan talks stall as Ukraine funding hangs in balance",
         "ru": "Переговоры о кредите ЕС зашли в тупик на фоне неопределённости с финансированием Украины"
-      }
-    },
-    {
-      "url": "https://japantoday.com/category/world/ukraine-sinks-russian-warship-in-libya-as-conflict-spreads-beyond-europe2",
-      "domain": "japantoday.com",
-      "seenAt": "2026-11-24T00:30:00.000Z",
-      "sourceCountry": "Japan",
-      "original": "Ukraine sinks Russian warship in Libya as conflict spreads beyond Europe",
-      "title": {
-        "uk": "Україна потопила російський військовий корабель у Лівії, конфлікт виходить за межі Європи",
-        "en": "Ukraine sinks Russian warship in Libya as conflict spreads beyond Europe",
-        "ru": "Украина потопила российский военный корабль в Ливии, пока конфликт выходит за пределы Европы"
       }
     },
     {
@@ -72,60 +112,22 @@
       "image": "/news/e82d8f28c7547742.webp",
       "original": "Russia arrests senior air defence general after Ukrainian strikes expose security failures",
       "title": {
-        "uk": "Росія заарештувала генерала ППО після того, як удари України виявили прогалини в безпеці",
+        "uk": "Росія заарештувала старшого генерала ППО після того, як удари України виявили прогалини в безпеці",
         "en": "Russia arrests senior air defence general after Ukrainian strikes expose security failures",
-        "ru": "Россия арестовала генерала ПВО после того, как удары Украины обнажили провалы в безопасности"
+        "ru": "Россия арестовала старшего генерала ПВО после того, как удары Украины вскрыли провалы в безопасности"
       }
     },
     {
-      "url": "https://www.straitstimes.com/world/europe/ukraine-restricts-reporting-on-impact-of-russian-strikes",
-      "domain": "straitstimes.com",
-      "seenAt": "2026-11-28T19:15:00.000Z",
-      "sourceCountry": "Singapore",
-      "image": "/news/3b42de9d36f3c11e.webp",
-      "original": "Ukraine restricts reporting on impact of Russian strikes",
-      "title": {
-        "uk": "Україна обмежує висвітлення наслідків російських ударів",
-        "en": "Ukraine restricts reporting on impact of Russian strikes",
-        "ru": "Украина ограничивает освещение последствий российских ударов"
-      }
-    },
-    {
-      "url": "https://www.kyivpost.com/post/91339",
+      "url": "https://www.kyivpost.com/post/91444",
       "domain": "kyivpost.com",
-      "seenAt": "2026-11-27T00:15:00.000Z",
+      "seenAt": "2026-11-28T00:15:00.000Z",
       "sourceCountry": "Ukraine",
-      "image": "/news/af9f8cbebf081c5e.webp",
-      "original": "Trump Adds Ukraine to NATO Escalation Warning",
+      "image": "/news/671e6f2d80771572.webp",
+      "original": "Refinery Strikes Push Russia to Extend Jet Fuel Export Ban Into 2027",
       "title": {
-        "uk": "Трамп додав Україну до застереження НАТО щодо ескалації",
-        "en": "Trump adds Ukraine to NATO escalation warning",
-        "ru": "Трамп добавил Украину в предупреждение НАТО об эскалации"
-      }
-    },
-    {
-      "url": "https://www.hindustantimes.com/world-news/russias-oil-refinery-runs-plunge-to-lowest-in-over-two-decades-as-ukrainian-drone-strikes-continue-101795659945340.html",
-      "domain": "hindustantimes.com",
-      "seenAt": "2026-11-26T04:15:00.000Z",
-      "sourceCountry": "India",
-      "original": "Russia oil refinery runs plunge to lowest in over two decades as Ukrainian drone strikes continue",
-      "title": {
-        "uk": "Переробка нафти в Росії впала до найнижчого рівня за понад два десятиліття на тлі тривалих ударів українських дронів",
-        "en": "Russia oil refinery runs plunge to lowest in over two decades as Ukrainian drone strikes continue",
-        "ru": "Переработка нефти в России упала до минимума более чем за два десятилетия на фоне продолжающихся ударов украинских дронов"
-      }
-    },
-    {
-      "url": "https://www.bbc.com/ukrainian/articles/c52e8nl97l2ko",
-      "domain": "bbc.com",
-      "seenAt": "2026-11-28T08:15:00.000Z",
-      "sourceCountry": "United Kingdom",
-      "image": "/news/419b83a21cdb9272.webp",
-      "original": "Чи правда , що фронт в Україні зупинився - BBC News Україна",
-      "title": {
-        "uk": "Чи правда, що фронт в Україні зупинився — BBC News Україна",
-        "en": "Is it true that the front in Ukraine has stalled? — BBC News Ukraine",
-        "ru": "Правда ли, что фронт в Украине остановился — BBC News Украина"
+        "uk": "Удари по нафтопереробних заводах змушують Росію продовжити заборону на експорт авіаційного палива до 2027 року",
+        "en": "Refinery strikes push Russia to extend jet fuel export ban into 2027",
+        "ru": "Удары по нефтеперерабатывающим заводам вынуждают Россию продлить запрет на экспорт авиатоплива до 2027 года"
       }
     }
   ]
