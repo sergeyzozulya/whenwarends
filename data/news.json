@@ -1,20 +1,7 @@
 {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-05",
   "source": "gdelt",
   "articles": [
-    {
-      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/01/la-russie-frappe-lukraine-en-plein-jour-au-moins-cinq-morts-a-kiev-7IPWWCNQRJGSPBUGCJKCT2C52I/",
-      "domain": "lalibre.be",
-      "seenAt": "2026-12-02T02:30:00.000Z",
-      "sourceCountry": "Belgium",
-      "image": "/news/6358f8cac5d5d7f0.webp",
-      "original": "La Russie frappe lUkraine en plein jour , au moins cinq morts à Kiev",
-      "title": {
-        "uk": "Росія завдає ударів по Україні вдень: щонайменше п'ятеро загиблих у Києві",
-        "en": "Russia strikes Ukraine in broad daylight, at least five dead in Kyiv",
-        "ru": "Россия наносит удары по Украине среди бела дня, не менее пяти погибших в Киеве"
-      }
-    },
     {
       "url": "https://www.radiosvoboda.org/a/news-zelenskyy-prypynennya-viyny-liniya-frontu/33907844.html",
       "domain": "radiosvoboda.org",
@@ -24,7 +11,7 @@
       "original": "Зеленський заявив про готовність до припинення вогню на лінії фронту задля переговорів",
       "title": {
         "uk": "Зеленський заявив про готовність до припинення вогню на лінії фронту задля переговорів",
-        "en": "Zelensky declares Ukraine's readiness for a ceasefire on the front line to begin negotiations",
+        "en": "Zelensky declared readiness for a ceasefire on the front line for the sake of negotiations",
         "ru": "Зеленский заявил о готовности к прекращению огня на линии фронта ради переговоров"
       }
     },
@@ -36,8 +23,99 @@
       "original": "« Це прогрес »: Трамп відреагував на заяву Зеленського про перемир  я по лінії фронту",
       "title": {
         "uk": "«Це прогрес»: Трамп відреагував на заяву Зеленського про перемир'я по лінії фронту",
-        "en": "\"This is progress\": Trump reacts to Zelensky's ceasefire statement along the front line",
+        "en": "\"This is progress\": Trump reacts to Zelensky's statement on a ceasefire along the front line",
         "ru": "«Это прогресс»: Трамп отреагировал на заявление Зеленского о перемирии по линии фронта"
+      }
+    },
+    {
+      "url": "https://www.radiosvoboda.org/a/news-vitkoff-kushner-radnyky-natsbezpeky/33913102.html",
+      "domain": "radiosvoboda.org",
+      "seenAt": "2026-12-04T06:30:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/f4d36841ad972efa.webp",
+      "original": "Віткофф і Кушнер заявили про « конструктивну зустріч » із радниками з нацбезпеки Британії , Франції і Німеччини",
+      "title": {
+        "uk": "Віткофф і Кушнер заявили про «конструктивну зустріч» із радниками з нацбезпеки Британії, Франції і Німеччини",
+        "en": "Witkoff and Kushner announced a \"constructive meeting\" with national security advisers of Britain, France and Germany",
+        "ru": "Уиткофф и Кушнер заявили о «конструктивной встрече» с советниками по нацбезопасности Великобритании, Франции и Германии"
+      }
+    },
+    {
+      "url": "http://www.jpost.com/international/internationalrussia-ukraine-war/article-917080",
+      "domain": "jpost.com",
+      "seenAt": "2026-12-04T02:30:00.000Z",
+      "sourceCountry": "Israel",
+      "image": "/news/b6839ef5d7f535a3.webp",
+      "original": "Russia not serious about peace talks with Ukraine , Marco Rubio warns",
+      "title": {
+        "uk": "Росія несерйозно ставиться до мирних переговорів з Україною, застерігає Марко Рубіо",
+        "en": "Russia not serious about peace talks with Ukraine, Marco Rubio warns",
+        "ru": "Россия несерьёзно относится к мирным переговорам с Украиной, предупреждает Марко Рубио"
+      }
+    },
+    {
+      "url": "https://aa.com.tr/en/russia-ukraine-war/localized-ceasefire-takes-effect-at-ukraines-zaporizhzhia-nuclear-plant-to-restore-power-supply/4148847",
+      "domain": "aa.com.tr",
+      "seenAt": "2026-12-05T12:30:00.000Z",
+      "sourceCountry": "Turkey",
+      "image": "/news/8564103dc83cf544.webp",
+      "original": "Localized ceasefire takes effect at Ukraine Zaporizhzhia nuclear plant to restore power supply",
+      "title": {
+        "uk": "Локальне припинення вогню набрало чинності на Запорізькій АЕС для відновлення електропостачання",
+        "en": "Localized ceasefire takes effect at Ukraine's Zaporizhzhia nuclear plant to restore power supply",
+        "ru": "Локальное прекращение огня вступило в силу на Запорожской АЭС для восстановления электроснабжения"
+      }
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/world/europe/600000-russian-troops-dead-ukraine-war-bleeds-moscows-military-and-economy-mi6-chief-claims/articleshow/136479504.cms",
+      "domain": "timesofindia.indiatimes.com",
+      "seenAt": "2026-12-05T12:30:00.000Z",
+      "sourceCountry": "India",
+      "image": "/news/878ca0611bd11e94.webp",
+      "original": "600 , 000 Russian troops dead : Ukraine war bleeds Moscow military and economy , MI6 chief claims",
+      "title": {
+        "uk": "600 000 загиблих російських військових: війна в Україні виснажує армію та економіку Москви, заявив глава МІ-6",
+        "en": "600,000 Russian troops dead: Ukraine war bleeds Moscow's military and economy, MI6 chief claims",
+        "ru": "600 000 погибших российских военных: война в Украине истощает армию и экономику Москвы, заявил глава МИ-6"
+      }
+    },
+    {
+      "url": "https://zn.ua/ukr/war/u-nato-pobojujutsja-shcho-nechitki-harantiji-bezpeki-dlja-ukrajini-za-zrazkom-statti-5-poslabljat-aljans-politico.html",
+      "domain": "zn.ua",
+      "seenAt": "2026-12-02T06:30:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/f9bd39fb4f6f5d82.webp",
+      "original": "Гарантії безпеки для України - у НАТО не розуміють , що саме пропонують США , та побоюються наслідків – ZN . ua",
+      "title": {
+        "uk": "Гарантії безпеки для України: у НАТО не розуміють, що саме пропонують США, та побоюються наслідків",
+        "en": "Security guarantees for Ukraine: NATO does not understand what the US is proposing and fears the consequences",
+        "ru": "Гарантии безопасности для Украины: в НАТО не понимают, что именно предлагают США, и опасаются последствий"
+      }
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes",
+      "domain": "aljazeera.com",
+      "seenAt": "2026-11-30T21:30:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/940b750250a09f67.webp",
+      "original": "Germany , Italy caution Ukraine on widening war after Libya , Baltic strikes",
+      "title": {
+        "uk": "Німеччина та Італія застерігають Україну щодо розширення війни після ударів у Лівії та Балтиці",
+        "en": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+        "ru": "Германия и Италия предостерегают Украину от расширения войны после ударов в Ливии и Балтике"
+      }
+    },
+    {
+      "url": "https://www.bbc.com/ukrainian/articles/cmx20nvd18q5o",
+      "domain": "bbc.com",
+      "seenAt": "2026-11-29T12:45:00.000Z",
+      "sourceCountry": "United Kingdom",
+      "image": "/news/6d6b0720402bf503.webp",
+      "original": "Понад 2400 км і п  ять морів . Україна нарощує далекобійні удари по Росії - NYT",
+      "title": {
+        "uk": "Понад 2400 км і п'ять морів: Україна нарощує далекобійні удари по Росії — NYT",
+        "en": "Over 2,400 km and five seas: Ukraine steps up long-range strikes against Russia — NYT",
+        "ru": "Более 2400 км и пять морей: Украина наращивает дальнобойные удары по России — NYT"
       }
     },
     {
@@ -49,85 +127,8 @@
       "original": "Російський наступ може колапсувати до весни 2027 року – Мусієнко назвав умову",
       "title": {
         "uk": "Російський наступ може колапсувати до весни 2027 року — Мусієнко назвав умову",
-        "en": "Russian offensive may collapse by spring 2027 — Musiyenko names the condition",
-        "ru": "Российское наступление может рухнуть к весне 2027 года — Мусиенко назвал условие"
-      }
-    },
-    {
-      "url": "https://tsn.ua/politika/chy-napade-rosiia-na-nato-protiahom-roku-v-aliansi-otsinyly-zahrozu-3232359.html",
-      "domain": "tsn.ua",
-      "seenAt": "2026-12-02T03:00:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/7fa9e306426b8aa1.webp",
-      "original": "Чи нападе Росія на НАТО 2027 року нова оцінка Альянсу Політика",
-      "title": {
-        "uk": "Чи нападе Росія на НАТО 2027 року: нова оцінка Альянсу",
-        "en": "Will Russia attack NATO in 2027: the Alliance's new assessment",
-        "ru": "Нападёт ли Россия на НАТО в 2027 году: новая оценка Альянса"
-      }
-    },
-    {
-      "url": "https://www.wsws.org/en/articles/2026/11/30/cmxe-n30.html",
-      "domain": "wsws.org",
-      "seenAt": "2026-12-01T00:30:00.000Z",
-      "sourceCountry": "United States",
-      "original": "UK armed forces chiefs write to former service personnel to prepare mobilisation for war with Russia",
-      "title": {
-        "uk": "Керівники збройних сил Великої Британії написали колишнім військовослужбовцям щодо підготовки до мобілізації на випадок війни з Росією",
-        "en": "UK armed forces chiefs write to former service personnel to prepare mobilisation for war with Russia",
-        "ru": "Руководство вооружённых сил Великобритании написало бывшим военнослужащим о подготовке к мобилизации на случай войны с Россией"
-      }
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes",
-      "domain": "aljazeera.com",
-      "seenAt": "2026-11-30T21:30:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/940b750250a09f67.webp",
-      "original": "Germany , Italy caution Ukraine on widening war after Libya , Baltic strikes",
-      "title": {
-        "uk": "Німеччина та Італія застерігають Україну від розширення війни після ударів у Лівії та Балтиці",
-        "en": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-        "ru": "Германия и Италия предостерегают Украину от расширения войны после ударов в Ливии и Балтике"
-      }
-    },
-    {
-      "url": "https://www.straitstimes.com/world/fractured-eu-leaves-ukraine-hanging-as-eu45b-loan-talks-stall",
-      "domain": "straitstimes.com",
-      "seenAt": "2026-11-28T14:15:00.000Z",
-      "sourceCountry": "Singapore",
-      "image": "/news/2e089b3fea28ae13.webp",
-      "original": "EU loan talks stall as Ukraine funding hangs in balance",
-      "title": {
-        "uk": "Переговори про позику ЄС зайшли в глухий кут, фінансування України під питанням",
-        "en": "EU loan talks stall as Ukraine funding hangs in balance",
-        "ru": "Переговоры о кредите ЕС зашли в тупик на фоне неопределённости с финансированием Украины"
-      }
-    },
-    {
-      "url": "https://www.thenews.com.pk/latest/1425335-russia-arrests-senior-air-defence-general-after-ukrainian-strikes-expose-security-failures",
-      "domain": "thenews.com.pk",
-      "seenAt": "2026-11-27T04:30:00.000Z",
-      "sourceCountry": "Pakistan",
-      "image": "/news/e82d8f28c7547742.webp",
-      "original": "Russia arrests senior air defence general after Ukrainian strikes expose security failures",
-      "title": {
-        "uk": "Росія заарештувала старшого генерала ППО після того, як удари України виявили прогалини в безпеці",
-        "en": "Russia arrests senior air defence general after Ukrainian strikes expose security failures",
-        "ru": "Россия арестовала старшего генерала ПВО после того, как удары Украины вскрыли провалы в безопасности"
-      }
-    },
-    {
-      "url": "https://www.kyivpost.com/post/91444",
-      "domain": "kyivpost.com",
-      "seenAt": "2026-11-28T00:15:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/671e6f2d80771572.webp",
-      "original": "Refinery Strikes Push Russia to Extend Jet Fuel Export Ban Into 2027",
-      "title": {
-        "uk": "Удари по нафтопереробних заводах змушують Росію продовжити заборону на експорт авіаційного палива до 2027 року",
-        "en": "Refinery strikes push Russia to extend jet fuel export ban into 2027",
-        "ru": "Удары по нефтеперерабатывающим заводам вынуждают Россию продлить запрет на экспорт авиатоплива до 2027 года"
+        "en": "Russian offensive may collapse by spring 2027 — Musiyenko named the condition",
+        "ru": "Российское наступление может потерпеть крах к весне 2027 года — Мусиенко назвал условие"
       }
     }
   ]
