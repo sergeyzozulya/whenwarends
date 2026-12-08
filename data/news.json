@@ -1,56 +1,68 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-08",
   "source": "gdelt",
   "articles": [
     {
-      "url": "https://www.radiosvoboda.org/a/news-zelenskyy-prypynennya-viyny-liniya-frontu/33907844.html",
-      "domain": "radiosvoboda.org",
-      "seenAt": "2026-11-29T12:30:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/c05ae37062ae2e1e.webp",
-      "original": "Зеленський заявив про готовність до припинення вогню на лінії фронту задля переговорів",
-      "title": {
-        "uk": "Зеленський заявив про готовність до припинення вогню на лінії фронту задля переговорів",
-        "en": "Zelensky declared readiness for a ceasefire on the front line for the sake of negotiations",
-        "ru": "Зеленский заявил о готовности к прекращению огня на линии фронта ради переговоров"
-      }
-    },
-    {
-      "url": "https://focus.ua/uk/politics/776481-ce-progres-tramp-vidreaguvav-na-zayavu-zelenskogo-pro-peremir-ya-po-liniji-frontu",
+      "url": "https://focus.ua/voennye-novosti/777564-rossiya-prosit-kndr-o-novom-podkreplenii-zelenskiy-nazval-chislennost",
       "domain": "focus.ua",
-      "seenAt": "2026-11-30T00:45:00.000Z",
+      "seenAt": "2026-12-08T17:15:00.000Z",
       "sourceCountry": "Ukraine",
-      "original": "« Це прогрес »: Трамп відреагував на заяву Зеленського про перемир  я по лінії фронту",
+      "image": "/news/d84e6fa5e53affee.webp",
+      "original": "Россия просит КНДР о новом подкреплении : Зеленский назвал численность",
       "title": {
-        "uk": "«Це прогрес»: Трамп відреагував на заяву Зеленського про перемир'я по лінії фронту",
-        "en": "\"This is progress\": Trump reacts to Zelensky's statement on a ceasefire along the front line",
-        "ru": "«Это прогресс»: Трамп отреагировал на заявление Зеленского о перемирии по линии фронта"
+        "uk": "Росія просить КНДР про нове підкріплення: Зеленський назвав чисельність",
+        "en": "Russia asks North Korea for new reinforcements: Zelensky names the numbers",
+        "ru": "Россия просит КНДР о новом подкреплении: Зеленский назвал численность"
       }
     },
     {
-      "url": "https://www.radiosvoboda.org/a/news-vitkoff-kushner-radnyky-natsbezpeky/33913102.html",
+      "url": "https://www.radiosvoboda.org/a/news-tusk-si-rozmova-kytay/33915777.html",
       "domain": "radiosvoboda.org",
-      "seenAt": "2026-12-04T06:30:00.000Z",
+      "seenAt": "2026-12-08T17:15:00.000Z",
       "sourceCountry": "Ukraine",
-      "image": "/news/f4d36841ad972efa.webp",
-      "original": "Віткофф і Кушнер заявили про « конструктивну зустріч » із радниками з нацбезпеки Британії , Франції і Німеччини",
+      "image": "/news/214cd8f0a67d8f0c.webp",
+      "original": "Туск після розмови з Сі про війну в Україні заявив , що не має ілюзій",
       "title": {
-        "uk": "Віткофф і Кушнер заявили про «конструктивну зустріч» із радниками з нацбезпеки Британії, Франції і Німеччини",
-        "en": "Witkoff and Kushner announced a \"constructive meeting\" with national security advisers of Britain, France and Germany",
-        "ru": "Уиткофф и Кушнер заявили о «конструктивной встрече» с советниками по нацбезопасности Великобритании, Франции и Германии"
+        "uk": "Туск після розмови з Сі про війну в Україні заявив, що не має ілюзій",
+        "en": "Tusk says he has no illusions after talking with Xi about the war in Ukraine",
+        "ru": "Туск после разговора с Си о войне на Украине заявил, что не испытывает иллюзий"
       }
     },
     {
-      "url": "http://www.jpost.com/international/internationalrussia-ukraine-war/article-917080",
-      "domain": "jpost.com",
-      "seenAt": "2026-12-04T02:30:00.000Z",
-      "sourceCountry": "Israel",
-      "image": "/news/b6839ef5d7f535a3.webp",
-      "original": "Russia not serious about peace talks with Ukraine , Marco Rubio warns",
+      "url": "https://www.ukrinform.ua/rubric-ato/4192538-sirskij-vvazae-mozlivim-pripinenna-vognu-u-2027-roci.html",
+      "domain": "ukrinform.ua",
+      "seenAt": "2026-12-07T11:45:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/a5904d3d25977093.webp",
+      "original": "Сирський вважає можливим припинення вогню у 2027 році",
       "title": {
-        "uk": "Росія несерйозно ставиться до мирних переговорів з Україною, застерігає Марко Рубіо",
-        "en": "Russia not serious about peace talks with Ukraine, Marco Rubio warns",
-        "ru": "Россия несерьёзно относится к мирным переговорам с Украиной, предупреждает Марко Рубио"
+        "uk": "Сирський вважає можливим припинення вогню у 2027 році",
+        "en": "Syrsky considers a ceasefire in 2027 possible",
+        "ru": "Сырский считает возможным прекращение огня в 2027 году"
+      }
+    },
+    {
+      "url": "http://www.merkur.de/politik/ukraine-krieg-putins-winter-plan-geraet-laut-cia-ins-wanken-zr-94626247.html",
+      "domain": "merkur.de",
+      "seenAt": "2026-12-07T11:45:00.000Z",
+      "sourceCountry": "Germany",
+      "original": "Ukraine - Krieg : Putins Winter - Plan gerät laut CIA ins Wanken",
+      "title": {
+        "uk": "Війна в Україні: зимовий план Путіна, за даними ЦРУ, дає збій",
+        "en": "Ukraine war: Putin's winter plan is wavering, according to the CIA",
+        "ru": "Война на Украине: зимний план Путина, по данным ЦРУ, даёт сбой"
+      }
+    },
+    {
+      "url": "https://glavcom.ua/columns/igor_petrenko/navishcho-putin-vidkladaje-perehovori-do-vesni-1160533.html",
+      "domain": "glavcom.ua",
+      "seenAt": "2026-12-07T11:45:00.000Z",
+      "sourceCountry": "Ukraine",
+      "original": "Навіщо Путін відкладає переговори до весни",
+      "title": {
+        "uk": "Навіщо Путін відкладає переговори до весни",
+        "en": "Why Putin is delaying negotiations until spring",
+        "ru": "Зачем Путин откладывает переговоры до весны"
       }
     },
     {
@@ -61,7 +73,7 @@
       "image": "/news/8564103dc83cf544.webp",
       "original": "Localized ceasefire takes effect at Ukraine Zaporizhzhia nuclear plant to restore power supply",
       "title": {
-        "uk": "Локальне припинення вогню набрало чинності на Запорізькій АЕС для відновлення електропостачання",
+        "uk": "Локальне припинення вогню набуло чинності на Запорізькій АЕС для відновлення електропостачання",
         "en": "Localized ceasefire takes effect at Ukraine's Zaporizhzhia nuclear plant to restore power supply",
         "ru": "Локальное прекращение огня вступило в силу на Запорожской АЭС для восстановления электроснабжения"
       }
@@ -74,61 +86,47 @@
       "image": "/news/878ca0611bd11e94.webp",
       "original": "600 , 000 Russian troops dead : Ukraine war bleeds Moscow military and economy , MI6 chief claims",
       "title": {
-        "uk": "600 000 загиблих російських військових: війна в Україні виснажує армію та економіку Москви, заявив глава МІ-6",
+        "uk": "600 000 загиблих російських військових: війна в Україні виснажує армію та економіку Москви — заява голови МІ-6",
         "en": "600,000 Russian troops dead: Ukraine war bleeds Moscow's military and economy, MI6 chief claims",
-        "ru": "600 000 погибших российских военных: война в Украине истощает армию и экономику Москвы, заявил глава МИ-6"
+        "ru": "600 000 погибших российских военных: война на Украине истощает армию и экономику Москвы — заявление главы МИ-6"
       }
     },
     {
-      "url": "https://zn.ua/ukr/war/u-nato-pobojujutsja-shcho-nechitki-harantiji-bezpeki-dlja-ukrajini-za-zrazkom-statti-5-poslabljat-aljans-politico.html",
-      "domain": "zn.ua",
-      "seenAt": "2026-12-02T06:30:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/f9bd39fb4f6f5d82.webp",
-      "original": "Гарантії безпеки для України - у НАТО не розуміють , що саме пропонують США , та побоюються наслідків – ZN . ua",
-      "title": {
-        "uk": "Гарантії безпеки для України: у НАТО не розуміють, що саме пропонують США, та побоюються наслідків",
-        "en": "Security guarantees for Ukraine: NATO does not understand what the US is proposing and fears the consequences",
-        "ru": "Гарантии безопасности для Украины: в НАТО не понимают, что именно предлагают США, и опасаются последствий"
-      }
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes",
-      "domain": "aljazeera.com",
-      "seenAt": "2026-11-30T21:30:00.000Z",
+      "url": "https://foreignpolicy.com/2026/12/02/nato-russia-hybrid-warfare-attacks-drones-bomb-threats-ukraine/",
+      "domain": "foreignpolicy.com",
+      "seenAt": "2026-12-03T01:30:00.000Z",
       "sourceCountry": "United States",
-      "image": "/news/940b750250a09f67.webp",
-      "original": "Germany , Italy caution Ukraine on widening war after Libya , Baltic strikes",
+      "image": "/news/3a7eaea4b36f7c3a.webp",
+      "original": "NATO Foreign Ministers Divided on Russian Hybrid Attacks",
       "title": {
-        "uk": "Німеччина та Італія застерігають Україну щодо розширення війни після ударів у Лівії та Балтиці",
-        "en": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-        "ru": "Германия и Италия предостерегают Украину от расширения войны после ударов в Ливии и Балтике"
+        "uk": "Міністри закордонних справ НАТО розділилися щодо гібридних атак Росії",
+        "en": "NATO foreign ministers divided on Russian hybrid attacks",
+        "ru": "Министры иностранных дел НАТО разошлись во мнениях относительно гибридных атак России"
       }
     },
     {
-      "url": "https://www.bbc.com/ukrainian/articles/cmx20nvd18q5o",
-      "domain": "bbc.com",
-      "seenAt": "2026-11-29T12:45:00.000Z",
-      "sourceCountry": "United Kingdom",
-      "image": "/news/6d6b0720402bf503.webp",
-      "original": "Понад 2400 км і п  ять морів . Україна нарощує далекобійні удари по Росії - NYT",
+      "url": "http://www.jpost.com/international/internationalrussia-ukraine-war/article-917080",
+      "domain": "jpost.com",
+      "seenAt": "2026-12-04T02:30:00.000Z",
+      "sourceCountry": "Israel",
+      "image": "/news/b6839ef5d7f535a3.webp",
+      "original": "Russia not serious about peace talks with Ukraine , Marco Rubio warns",
       "title": {
-        "uk": "Понад 2400 км і п'ять морів: Україна нарощує далекобійні удари по Росії — NYT",
-        "en": "Over 2,400 km and five seas: Ukraine steps up long-range strikes against Russia — NYT",
-        "ru": "Более 2400 км и пять морей: Украина наращивает дальнобойные удары по России — NYT"
+        "uk": "Росія несерйозно ставиться до мирних переговорів з Україною — попередження Марко Рубіо",
+        "en": "Russia not serious about peace talks with Ukraine, Marco Rubio warns",
+        "ru": "Россия несерьёзно относится к мирным переговорам с Украиной — предупреждение Марко Рубио"
       }
     },
     {
-      "url": "https://24tv.ua/rosiyskiy-nastup-mozhe-kolapsuvati-do-vesni-2027-roku-musiyenko_n3217754",
-      "domain": "24tv.ua",
-      "seenAt": "2026-12-02T02:15:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/5ba568839a342689.webp",
-      "original": "Російський наступ може колапсувати до весни 2027 року – Мусієнко назвав умову",
+      "url": "https://www.hindustantimes.com/world-news/france-uk-co-host-talks-with-40-nations-regarding-russias-shadow-fleet-101796348324625.html",
+      "domain": "hindustantimes.com",
+      "seenAt": "2026-12-04T03:30:00.000Z",
+      "sourceCountry": "India",
+      "original": "France , united kingdom to co - host talks with 40 nations regarding Russia  shadow fleet",
       "title": {
-        "uk": "Російський наступ може колапсувати до весни 2027 року — Мусієнко назвав умову",
-        "en": "Russian offensive may collapse by spring 2027 — Musiyenko named the condition",
-        "ru": "Российское наступление может потерпеть крах к весне 2027 года — Мусиенко назвал условие"
+        "uk": "Франція та Велика Британія проведуть переговори з 40 країнами щодо тіньового флоту Росії",
+        "en": "France and the United Kingdom to co-host talks with 40 nations on Russia's shadow fleet",
+        "ru": "Франция и Великобритания совместно проведут переговоры с 40 странами по теневому флоту России"
       }
     }
   ]
