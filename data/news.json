@@ -1,31 +1,56 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-12",
   "source": "gdelt",
   "articles": [
     {
-      "url": "https://focus.ua/voennye-novosti/777564-rossiya-prosit-kndr-o-novom-podkreplenii-zelenskiy-nazval-chislennost",
-      "domain": "focus.ua",
-      "seenAt": "2026-12-08T17:15:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/d84e6fa5e53affee.webp",
-      "original": "Россия просит КНДР о новом подкреплении : Зеленский назвал численность",
+      "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+      "domain": "theguardian.com",
+      "seenAt": "2026-12-10T15:00:00.000Z",
+      "sourceCountry": "United Kingdom",
+      "original": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
       "title": {
-        "uk": "Росія просить КНДР про нове підкріплення: Зеленський назвав чисельність",
-        "en": "Russia asks North Korea for new reinforcements: Zelensky names the numbers",
-        "ru": "Россия просит КНДР о новом подкреплении: Зеленский назвал численность"
+        "uk": "Путін підтвердив курс на продовження війни в Україні та висловив завуальовану ядерну погрозу на щорічній прес-конференції",
+        "en": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+        "ru": "Путин подтвердил курс на продолжение войны в Украине и высказал завуалированную ядерную угрозу на ежегодной пресс-конференции"
       }
     },
     {
-      "url": "https://www.radiosvoboda.org/a/news-tusk-si-rozmova-kytay/33915777.html",
-      "domain": "radiosvoboda.org",
-      "seenAt": "2026-12-08T17:15:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/214cd8f0a67d8f0c.webp",
-      "original": "Туск після розмови з Сі про війну в Україні заявив , що не має ілюзій",
+      "url": "https://www.newindianexpress.com/world/2026/Dec/10/let-him-come-to-moscow-putin-invites-zelensky-for-direct-talks-guarantees-safety",
+      "domain": "newindianexpress.com",
+      "seenAt": "2026-12-10T15:00:00.000Z",
+      "sourceCountry": "India",
+      "image": "/news/a320202aa7278e25.webp",
+      "original": "Let him come to Moscow : Putin invites Zelensky for direct talks , guarantees safety",
       "title": {
-        "uk": "Туск після розмови з Сі про війну в Україні заявив, що не має ілюзій",
-        "en": "Tusk says he has no illusions after talking with Xi about the war in Ukraine",
-        "ru": "Туск после разговора с Си о войне на Украине заявил, что не испытывает иллюзий"
+        "uk": "«Нехай приїжджає до Москви»: Путін запросив Зеленського на прямі переговори, гарантувавши безпеку",
+        "en": "\"Let him come to Moscow\": Putin invites Zelensky for direct talks, guarantees safety",
+        "ru": "«Пусть приезжает в Москву»: Путин пригласил Зеленского на прямые переговоры, гарантировав безопасность"
+      }
+    },
+    {
+      "url": "http://www.dailyadvance.com/news/national/rubio-calls-zelenskyy-ungrateful-and-offers-a-grim-view-of-talks-on-the-russia-ukraine/article_b28a5fd9-162c-539d-baf8-6d2002f93edf.html",
+      "domain": "dailyadvance.com",
+      "seenAt": "2026-12-09T23:45:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/1e1c4b9cb914619a.webp",
+      "original": "Rubio calls Zelenskyy  ungrateful  and offers a grim view of talks on the Russia - Ukraine war",
+      "title": {
+        "uk": "Рубіо назвав Зеленського «невдячним» і висловив похмурий погляд на перспективи переговорів щодо війни між Росією та Україною",
+        "en": "Rubio calls Zelenskyy \"ungrateful\" and offers a grim view of talks on the Russia-Ukraine war",
+        "ru": "Рубио назвал Зеленского «неблагодарным» и пессимистично оценил перспективы переговоров по войне между Россией и Украиной"
+      }
+    },
+    {
+      "url": "https://www.eurointegration.com.ua/news/2026/12/10/7251800/",
+      "domain": "eurointegration.com.ua",
+      "seenAt": "2026-12-10T15:00:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/b1998c7dadca5f38.webp",
+      "original": "Держсекретар США : маємо виходити з того , що війна в Україні не стоїть на порозі завершення",
+      "title": {
+        "uk": "Держсекретар США: маємо виходити з того, що війна в Україні не стоїть на порозі завершення",
+        "en": "US Secretary of State: we must proceed from the assumption that the war in Ukraine is not on the verge of ending",
+        "ru": "Госсекретарь США: следует исходить из того, что война в Украине не стоит на пороге завершения"
       }
     },
     {
@@ -37,32 +62,21 @@
       "original": "Сирський вважає можливим припинення вогню у 2027 році",
       "title": {
         "uk": "Сирський вважає можливим припинення вогню у 2027 році",
-        "en": "Syrsky considers a ceasefire in 2027 possible",
+        "en": "Syrsky considers a ceasefire possible in 2027",
         "ru": "Сырский считает возможным прекращение огня в 2027 году"
       }
     },
     {
-      "url": "http://www.merkur.de/politik/ukraine-krieg-putins-winter-plan-geraet-laut-cia-ins-wanken-zr-94626247.html",
-      "domain": "merkur.de",
-      "seenAt": "2026-12-07T11:45:00.000Z",
-      "sourceCountry": "Germany",
-      "original": "Ukraine - Krieg : Putins Winter - Plan gerät laut CIA ins Wanken",
-      "title": {
-        "uk": "Війна в Україні: зимовий план Путіна, за даними ЦРУ, дає збій",
-        "en": "Ukraine war: Putin's winter plan is wavering, according to the CIA",
-        "ru": "Война на Украине: зимний план Путина, по данным ЦРУ, даёт сбой"
-      }
-    },
-    {
-      "url": "https://glavcom.ua/columns/igor_petrenko/navishcho-putin-vidkladaje-perehovori-do-vesni-1160533.html",
-      "domain": "glavcom.ua",
-      "seenAt": "2026-12-07T11:45:00.000Z",
+      "url": "https://focus.ua/voennye-novosti/777564-rossiya-prosit-kndr-o-novom-podkreplenii-zelenskiy-nazval-chislennost",
+      "domain": "focus.ua",
+      "seenAt": "2026-12-08T17:15:00.000Z",
       "sourceCountry": "Ukraine",
-      "original": "Навіщо Путін відкладає переговори до весни",
+      "image": "/news/d84e6fa5e53affee.webp",
+      "original": "Россия просит КНДР о новом подкреплении : Зеленский назвал численность",
       "title": {
-        "uk": "Навіщо Путін відкладає переговори до весни",
-        "en": "Why Putin is delaying negotiations until spring",
-        "ru": "Зачем Путин откладывает переговоры до весны"
+        "uk": "Росія просить КНДР про нове підкріплення: Зеленський назвав чисельність",
+        "en": "Russia requests new reinforcements from North Korea: Zelensky names the figures",
+        "ru": "Россия просит КНДР о новом подкреплении: Зеленский назвал численность"
       }
     },
     {
@@ -73,9 +87,9 @@
       "image": "/news/8564103dc83cf544.webp",
       "original": "Localized ceasefire takes effect at Ukraine Zaporizhzhia nuclear plant to restore power supply",
       "title": {
-        "uk": "Локальне припинення вогню набуло чинності на Запорізькій АЕС для відновлення електропостачання",
+        "uk": "На Запорізькій АЕС набуло чинності локальне перемир'я для відновлення електропостачання",
         "en": "Localized ceasefire takes effect at Ukraine's Zaporizhzhia nuclear plant to restore power supply",
-        "ru": "Локальное прекращение огня вступило в силу на Запорожской АЭС для восстановления электроснабжения"
+        "ru": "На Запорожской АЭС вступило в силу локальное перемирие для восстановления электроснабжения"
       }
     },
     {
@@ -86,47 +100,35 @@
       "image": "/news/878ca0611bd11e94.webp",
       "original": "600 , 000 Russian troops dead : Ukraine war bleeds Moscow military and economy , MI6 chief claims",
       "title": {
-        "uk": "600 000 загиблих російських військових: війна в Україні виснажує армію та економіку Москви — заява голови МІ-6",
+        "uk": "600 тисяч загиблих російських військових: війна в Україні виснажує армію та економіку Москви — голова МІ6",
         "en": "600,000 Russian troops dead: Ukraine war bleeds Moscow's military and economy, MI6 chief claims",
-        "ru": "600 000 погибших российских военных: война на Украине истощает армию и экономику Москвы — заявление главы МИ-6"
+        "ru": "600 000 погибших российских военных: война в Украине истощает армию и экономику Москвы — глава МИ-6"
       }
     },
     {
-      "url": "https://foreignpolicy.com/2026/12/02/nato-russia-hybrid-warfare-attacks-drones-bomb-threats-ukraine/",
-      "domain": "foreignpolicy.com",
-      "seenAt": "2026-12-03T01:30:00.000Z",
+      "url": "https://www.theepochtimes.com/world/ukraine-plans-to-boost-production-of-long-range-strike-drones-6134830",
+      "domain": "theepochtimes.com",
+      "seenAt": "2026-12-09T23:45:00.000Z",
       "sourceCountry": "United States",
-      "image": "/news/3a7eaea4b36f7c3a.webp",
-      "original": "NATO Foreign Ministers Divided on Russian Hybrid Attacks",
+      "image": "/news/e017f822c7d7ef7b.webp",
+      "original": "Ukraine Plans to Boost Production of Long - Range Strike Drones",
       "title": {
-        "uk": "Міністри закордонних справ НАТО розділилися щодо гібридних атак Росії",
-        "en": "NATO foreign ministers divided on Russian hybrid attacks",
-        "ru": "Министры иностранных дел НАТО разошлись во мнениях относительно гибридных атак России"
+        "uk": "Україна планує збільшити виробництво ударних дронів великої дальності",
+        "en": "Ukraine plans to boost production of long-range strike drones",
+        "ru": "Украина планирует нарастить производство ударных дронов большой дальности"
       }
     },
     {
-      "url": "http://www.jpost.com/international/internationalrussia-ukraine-war/article-917080",
-      "domain": "jpost.com",
-      "seenAt": "2026-12-04T02:30:00.000Z",
-      "sourceCountry": "Israel",
-      "image": "/news/b6839ef5d7f535a3.webp",
-      "original": "Russia not serious about peace talks with Ukraine , Marco Rubio warns",
+      "url": "https://www.thedailybeast.com/two-top-russian-scientists-working-on-putin-military-technology-among-six-killed-in-blast",
+      "domain": "thedailybeast.com",
+      "seenAt": "2026-12-10T15:00:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/f6ca2f1f1451d5c6.webp",
+      "original": "Two Top Russian Scientists Working on Putin Military Technology Among Six Killed in Blast",
       "title": {
-        "uk": "Росія несерйозно ставиться до мирних переговорів з Україною — попередження Марко Рубіо",
-        "en": "Russia not serious about peace talks with Ukraine, Marco Rubio warns",
-        "ru": "Россия несерьёзно относится к мирным переговорам с Украиной — предупреждение Марко Рубио"
-      }
-    },
-    {
-      "url": "https://www.hindustantimes.com/world-news/france-uk-co-host-talks-with-40-nations-regarding-russias-shadow-fleet-101796348324625.html",
-      "domain": "hindustantimes.com",
-      "seenAt": "2026-12-04T03:30:00.000Z",
-      "sourceCountry": "India",
-      "original": "France , united kingdom to co - host talks with 40 nations regarding Russia  shadow fleet",
-      "title": {
-        "uk": "Франція та Велика Британія проведуть переговори з 40 країнами щодо тіньового флоту Росії",
-        "en": "France and the United Kingdom to co-host talks with 40 nations on Russia's shadow fleet",
-        "ru": "Франция и Великобритания совместно проведут переговоры с 40 странами по теневому флоту России"
+        "uk": "Двоє провідних російських науковців, які працювали над військовими технологіями Путіна, загинули серед шести жертв вибуху",
+        "en": "Two top Russian scientists working on Putin's military technology among six killed in blast",
+        "ru": "Двое ведущих российских учёных, работавших над военными технологиями Путина, погибли среди шести жертв взрыва"
       }
     }
   ]
