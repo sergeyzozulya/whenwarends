@@ -9,22 +9,35 @@
       "sourceCountry": "United Kingdom",
       "original": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
       "title": {
-        "uk": "Путін підтвердив курс на продовження війни в Україні та висловив завуальовану ядерну погрозу на щорічній прес-конференції",
+        "uk": "Путін підтвердив продовження війни в Україні та зробив завуальовані ядерні погрози на щорічній прес-конференції",
         "en": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
-        "ru": "Путин подтвердил курс на продолжение войны в Украине и высказал завуалированную ядерную угрозу на ежегодной пресс-конференции"
+        "ru": "Путин подтвердил продолжение войны на Украине и сделал завуалированные ядерные угрозы на ежегодной пресс-конференции"
       }
     },
     {
-      "url": "https://www.newindianexpress.com/world/2026/Dec/10/let-him-come-to-moscow-putin-invites-zelensky-for-direct-talks-guarantees-safety",
-      "domain": "newindianexpress.com",
-      "seenAt": "2026-12-10T15:00:00.000Z",
-      "sourceCountry": "India",
-      "image": "/news/a320202aa7278e25.webp",
-      "original": "Let him come to Moscow : Putin invites Zelensky for direct talks , guarantees safety",
+      "url": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
+      "domain": "foxnews.com",
+      "seenAt": "2026-12-12T01:30:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/41ed040567ff218c.webp",
+      "original": "Zelenskyy invites Trump to visit Ukraine during 50 - minute call on war",
       "title": {
-        "uk": "«Нехай приїжджає до Москви»: Путін запросив Зеленського на прямі переговори, гарантувавши безпеку",
-        "en": "\"Let him come to Moscow\": Putin invites Zelensky for direct talks, guarantees safety",
-        "ru": "«Пусть приезжает в Москву»: Путин пригласил Зеленского на прямые переговоры, гарантировав безопасность"
+        "uk": "Зеленський запросив Трампа відвідати Україну під час 50-хвилинної розмови про війну",
+        "en": "Zelenskyy invites Trump to visit Ukraine during 50-minute call on war",
+        "ru": "Зеленский пригласил Трампа посетить Украину в ходе 50-минутного разговора о войне"
+      }
+    },
+    {
+      "url": "https://www.wvgazettemail.com/ap/international/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-an/article_79090ca4-6d9c-5bae-8253-21e6522d786f.html",
+      "domain": "wvgazettemail.com",
+      "seenAt": "2026-12-12T01:30:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/1a1c79a493e1eb88.webp",
+      "original": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+      "title": {
+        "uk": "Вибух автомобіля у Києві вбив старшого українського командира — росіяни назвали це запізнілою відповіддю",
+        "en": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+        "ru": "Взрыв автомобиля в Киеве убил старшего украинского командира — россияне назвали это запоздалым ответом"
       }
     },
     {
@@ -35,22 +48,9 @@
       "image": "/news/1e1c4b9cb914619a.webp",
       "original": "Rubio calls Zelenskyy  ungrateful  and offers a grim view of talks on the Russia - Ukraine war",
       "title": {
-        "uk": "Рубіо назвав Зеленського «невдячним» і висловив похмурий погляд на перспективи переговорів щодо війни між Росією та Україною",
-        "en": "Rubio calls Zelenskyy \"ungrateful\" and offers a grim view of talks on the Russia-Ukraine war",
-        "ru": "Рубио назвал Зеленского «неблагодарным» и пессимистично оценил перспективы переговоров по войне между Россией и Украиной"
-      }
-    },
-    {
-      "url": "https://www.eurointegration.com.ua/news/2026/12/10/7251800/",
-      "domain": "eurointegration.com.ua",
-      "seenAt": "2026-12-10T15:00:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/b1998c7dadca5f38.webp",
-      "original": "Держсекретар США : маємо виходити з того , що війна в Україні не стоїть на порозі завершення",
-      "title": {
-        "uk": "Держсекретар США: маємо виходити з того, що війна в Україні не стоїть на порозі завершення",
-        "en": "US Secretary of State: we must proceed from the assumption that the war in Ukraine is not on the verge of ending",
-        "ru": "Госсекретарь США: следует исходить из того, что война в Украине не стоит на пороге завершения"
+        "uk": "Рубіо назвав Зеленського «невдячним» і змалював похмуру картину переговорів щодо російсько-української війни",
+        "en": "Rubio calls Zelenskyy 'ungrateful' and offers a grim view of talks on the Russia-Ukraine war",
+        "ru": "Рубио назвал Зеленского «неблагодарным» и дал мрачную оценку перспективам переговоров по российско-украинской войне"
       }
     },
     {
@@ -75,60 +75,59 @@
       "original": "Россия просит КНДР о новом подкреплении : Зеленский назвал численность",
       "title": {
         "uk": "Росія просить КНДР про нове підкріплення: Зеленський назвав чисельність",
-        "en": "Russia requests new reinforcements from North Korea: Zelensky names the figures",
+        "en": "Russia asks North Korea for new reinforcements: Zelenskyy named the numbers",
         "ru": "Россия просит КНДР о новом подкреплении: Зеленский назвал численность"
       }
     },
     {
-      "url": "https://aa.com.tr/en/russia-ukraine-war/localized-ceasefire-takes-effect-at-ukraines-zaporizhzhia-nuclear-plant-to-restore-power-supply/4148847",
-      "domain": "aa.com.tr",
-      "seenAt": "2026-12-05T12:30:00.000Z",
-      "sourceCountry": "Turkey",
-      "image": "/news/8564103dc83cf544.webp",
-      "original": "Localized ceasefire takes effect at Ukraine Zaporizhzhia nuclear plant to restore power supply",
-      "title": {
-        "uk": "На Запорізькій АЕС набуло чинності локальне перемир'я для відновлення електропостачання",
-        "en": "Localized ceasefire takes effect at Ukraine's Zaporizhzhia nuclear plant to restore power supply",
-        "ru": "На Запорожской АЭС вступило в силу локальное перемирие для восстановления электроснабжения"
-      }
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/world/europe/600000-russian-troops-dead-ukraine-war-bleeds-moscows-military-and-economy-mi6-chief-claims/articleshow/136479504.cms",
-      "domain": "timesofindia.indiatimes.com",
-      "seenAt": "2026-12-05T12:30:00.000Z",
-      "sourceCountry": "India",
-      "image": "/news/878ca0611bd11e94.webp",
-      "original": "600 , 000 Russian troops dead : Ukraine war bleeds Moscow military and economy , MI6 chief claims",
-      "title": {
-        "uk": "600 тисяч загиблих російських військових: війна в Україні виснажує армію та економіку Москви — голова МІ6",
-        "en": "600,000 Russian troops dead: Ukraine war bleeds Moscow's military and economy, MI6 chief claims",
-        "ru": "600 000 погибших российских военных: война в Украине истощает армию и экономику Москвы — глава МИ-6"
-      }
-    },
-    {
-      "url": "https://www.theepochtimes.com/world/ukraine-plans-to-boost-production-of-long-range-strike-drones-6134830",
-      "domain": "theepochtimes.com",
-      "seenAt": "2026-12-09T23:45:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/e017f822c7d7ef7b.webp",
-      "original": "Ukraine Plans to Boost Production of Long - Range Strike Drones",
-      "title": {
-        "uk": "Україна планує збільшити виробництво ударних дронів великої дальності",
-        "en": "Ukraine plans to boost production of long-range strike drones",
-        "ru": "Украина планирует нарастить производство ударных дронов большой дальности"
-      }
-    },
-    {
-      "url": "https://www.thedailybeast.com/two-top-russian-scientists-working-on-putin-military-technology-among-six-killed-in-blast",
-      "domain": "thedailybeast.com",
+      "url": "https://www.eurointegration.com.ua/news/2026/12/10/7251800/",
+      "domain": "eurointegration.com.ua",
       "seenAt": "2026-12-10T15:00:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/f6ca2f1f1451d5c6.webp",
-      "original": "Two Top Russian Scientists Working on Putin Military Technology Among Six Killed in Blast",
+      "sourceCountry": "Ukraine",
+      "image": "/news/b1998c7dadca5f38.webp",
+      "original": "Держсекретар США : маємо виходити з того , що війна в Україні не стоїть на порозі завершення",
       "title": {
-        "uk": "Двоє провідних російських науковців, які працювали над військовими технологіями Путіна, загинули серед шести жертв вибуху",
-        "en": "Two top Russian scientists working on Putin's military technology among six killed in blast",
-        "ru": "Двое ведущих российских учёных, работавших над военными технологиями Путина, погибли среди шести жертв взрыва"
+        "uk": "Держсекретар США: маємо виходити з того, що війна в Україні не стоїть на порозі завершення",
+        "en": "US Secretary of State: we must proceed from the assumption that the war in Ukraine is not on the verge of ending",
+        "ru": "Госсекретарь США: нужно исходить из того, что война на Украине не стоит на пороге завершения"
+      }
+    },
+    {
+      "url": "https://kp.ua/ua/politics/a740078-nimechchina-hotuje-operatsiji-v-ukrajini-ta-peredavatime-kijevu-rozviddani-po-tsiljakh-u-rosiji-zmi",
+      "domain": "kp.ua",
+      "seenAt": "2026-12-07T11:45:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/66dc8c8b89b929ee.webp",
+      "original": "Німеччина готує операції в Україні та передаватиме Києву розвіддані по цілях у Росії , ЗМІ",
+      "title": {
+        "uk": "Німеччина готує операції в Україні та передаватиме Києву розвіддані по цілях у Росії — ЗМІ",
+        "en": "Germany prepares operations in Ukraine and will share intelligence on targets in Russia with Kyiv — media",
+        "ru": "Германия готовит операции на Украине и будет передавать Киеву разведданные по целям в России — СМИ"
+      }
+    },
+    {
+      "url": "https://glavred.info/world/krupneyshiy-obmen-plennymi-mezhdu-ukrainoy-i-rf-uitkoff-nazval-sroki-10820273.html",
+      "domain": "glavred.info",
+      "seenAt": "2026-12-12T01:30:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/36b4d1b0863d0dd9.webp",
+      "original": "Обмен пленными - Уиткофф назвал вероятные сроки",
+      "title": {
+        "uk": "Обмін полоненими — Вітков назвав імовірні строки",
+        "en": "Prisoner exchange — Witkoff named likely timeline",
+        "ru": "Обмен пленными — Уиткофф назвал вероятные сроки"
+      }
+    },
+    {
+      "url": "https://glavcom.ua/world/world-politics/konhresvumen-ssha-anonsuvala-rezoljutsiju-shchodo-pripinennja-uchasti-krajini-u-vijni-v-ukrajini-1161003.html",
+      "domain": "glavcom.ua",
+      "seenAt": "2026-12-09T06:30:00.000Z",
+      "sourceCountry": "Ukraine",
+      "original": "Конгресвумен США анонсувала резолюцію про припинення участі країни у війні в Україні",
+      "title": {
+        "uk": "Конгресвумен США анонсувала резолюцію про припинення участі країни у війні в Україні",
+        "en": "US congresswoman announces resolution to end American participation in the war in Ukraine",
+        "ru": "Конгрессвумен США анонсировала резолюцию о прекращении участия страны в войне на Украине"
       }
     }
   ]
