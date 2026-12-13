@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "source": "gdelt",
   "articles": [
     {
@@ -9,9 +9,21 @@
       "sourceCountry": "United Kingdom",
       "original": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
       "title": {
-        "uk": "Путін підтвердив продовження війни в Україні та зробив завуальовані ядерні погрози на щорічній прес-конференції",
+        "uk": "Путін підтверджує продовження війни проти України та завуальовано погрожує ядерною зброєю на щорічній прес-конференції",
         "en": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
-        "ru": "Путин подтвердил продолжение войны на Украине и сделал завуалированные ядерные угрозы на ежегодной пресс-конференции"
+        "ru": "Путин подтверждает курс на продолжение войны против Украины и завуалированно угрожает ядерным оружием на ежегодной пресс-конференции"
+      }
+    },
+    {
+      "url": "https://glavcom.ua/world/world-politics/tramp-vstanoviv-dedlajn-mirnoji-uhodi-ta-vidmoviv-ukrajini-v-novikh-patriot-1161909.html",
+      "domain": "glavcom.ua",
+      "seenAt": "2026-12-13T03:00:00.000Z",
+      "sourceCountry": "Ukraine",
+      "original": "Трамп встановив дедлайн мирної угоди та відмовив Україні в нових Patriot",
+      "title": {
+        "uk": "Трамп встановив дедлайн мирної угоди та відмовив Україні в нових Patriot",
+        "en": "Trump sets deadline for peace deal and refuses Ukraine new Patriot systems",
+        "ru": "Трамп установил дедлайн мирного соглашения и отказал Украине в новых Patriot"
       }
     },
     {
@@ -24,20 +36,32 @@
       "title": {
         "uk": "Зеленський запросив Трампа відвідати Україну під час 50-хвилинної розмови про війну",
         "en": "Zelenskyy invites Trump to visit Ukraine during 50-minute call on war",
-        "ru": "Зеленский пригласил Трампа посетить Украину в ходе 50-минутного разговора о войне"
+        "ru": "Зеленский пригласил Трампа посетить Украину во время 50-минутного разговора о войне"
       }
     },
     {
-      "url": "https://www.wvgazettemail.com/ap/international/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-an/article_79090ca4-6d9c-5bae-8253-21e6522d786f.html",
-      "domain": "wvgazettemail.com",
-      "seenAt": "2026-12-12T01:30:00.000Z",
+      "url": "https://www.whec.com/ap-top-news/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/",
+      "domain": "whec.com",
+      "seenAt": "2026-12-13T16:45:00.000Z",
       "sourceCountry": "United States",
-      "image": "/news/1a1c79a493e1eb88.webp",
-      "original": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+      "image": "/news/78c427064240fb24.webp",
+      "original": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to  make a deal",
       "title": {
-        "uk": "Вибух автомобіля у Києві вбив старшого українського командира — росіяни назвали це запізнілою відповіддю",
-        "en": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
-        "ru": "Взрыв автомобиля в Киеве убил старшего украинского командира — россияне назвали это запоздалым ответом"
+        "uk": "Зеленський застерігає партнерів від повернення Росії, поки Трамп тисне на нього «укласти угоду»",
+        "en": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to make a deal",
+        "ru": "Зеленский предупреждает партнёров против возвращения России, пока Трамп давит на него с требованием «заключить сделку»"
+      }
+    },
+    {
+      "url": "https://www.5.ua/suspilstvo/ukraina-zustrichaie-zymu-z-naisylnishoiu-pozytsiieiu-na-fronti-reuters-387615.html",
+      "domain": "5.ua",
+      "seenAt": "2026-12-13T16:45:00.000Z",
+      "sourceCountry": "Ukraine",
+      "original": "Україна зустрічає зиму з найсильнішою позицією на фронті – Reuters",
+      "title": {
+        "uk": "Україна зустрічає зиму з найсильнішою позицією на фронті — Reuters",
+        "en": "Ukraine enters winter with its strongest front-line position — Reuters",
+        "ru": "Украина встречает зиму с самой сильной позицией на фронте — Reuters"
       }
     },
     {
@@ -48,35 +72,35 @@
       "image": "/news/1e1c4b9cb914619a.webp",
       "original": "Rubio calls Zelenskyy  ungrateful  and offers a grim view of talks on the Russia - Ukraine war",
       "title": {
-        "uk": "Рубіо назвав Зеленського «невдячним» і змалював похмуру картину переговорів щодо російсько-української війни",
+        "uk": "Рубіо назвав Зеленського «невдячним» і дав похмуру оцінку переговорам щодо російсько-української війни",
         "en": "Rubio calls Zelenskyy 'ungrateful' and offers a grim view of talks on the Russia-Ukraine war",
-        "ru": "Рубио назвал Зеленского «неблагодарным» и дал мрачную оценку перспективам переговоров по российско-украинской войне"
+        "ru": "Рубио назвал Зеленского «неблагодарным» и дал мрачную оценку переговорам по российско-украинской войне"
       }
     },
     {
-      "url": "https://www.ukrinform.ua/rubric-ato/4192538-sirskij-vvazae-mozlivim-pripinenna-vognu-u-2027-roci.html",
-      "domain": "ukrinform.ua",
-      "seenAt": "2026-12-07T11:45:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/a5904d3d25977093.webp",
-      "original": "Сирський вважає можливим припинення вогню у 2027 році",
-      "title": {
-        "uk": "Сирський вважає можливим припинення вогню у 2027 році",
-        "en": "Syrsky considers a ceasefire possible in 2027",
-        "ru": "Сырский считает возможным прекращение огня в 2027 году"
-      }
-    },
-    {
-      "url": "https://focus.ua/voennye-novosti/777564-rossiya-prosit-kndr-o-novom-podkreplenii-zelenskiy-nazval-chislennost",
-      "domain": "focus.ua",
+      "url": "https://zerkalo.az/rossiya-hochet-privlech-eshhe-50-000-voennyh-iz-severnoj-korei/",
+      "domain": "zerkalo.az",
       "seenAt": "2026-12-08T17:15:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/d84e6fa5e53affee.webp",
-      "original": "Россия просит КНДР о новом подкреплении : Зеленский назвал численность",
+      "sourceCountry": "Azerbaijan",
+      "image": "/news/0df40df7d93b5e2b.webp",
+      "original": "Россия хочет привлечь еще 50 000 военных из Северной Кореи",
       "title": {
-        "uk": "Росія просить КНДР про нове підкріплення: Зеленський назвав чисельність",
-        "en": "Russia asks North Korea for new reinforcements: Zelenskyy named the numbers",
-        "ru": "Россия просит КНДР о новом подкреплении: Зеленский назвал численность"
+        "uk": "Росія хоче залучити ще 50 000 військових з Північної Кореї",
+        "en": "Russia wants to recruit another 50,000 troops from North Korea",
+        "ru": "Россия хочет привлечь ещё 50 000 военных из Северной Кореи"
+      }
+    },
+    {
+      "url": "https://www.wvgazettemail.com/ap/international/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-an/article_79090ca4-6d9c-5bae-8253-21e6522d786f.html",
+      "domain": "wvgazettemail.com",
+      "seenAt": "2026-12-12T01:30:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/1a1c79a493e1eb88.webp",
+      "original": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+      "title": {
+        "uk": "Вибух автомобіля в Києві вбив старшого українського командира в атаці, яку росіяни назвали давно назрілою відповіддю",
+        "en": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+        "ru": "Взрыв автомобиля в Киеве убил старшего украинского командира в атаке, которую россияне назвали давно назревшим ответом"
       }
     },
     {
@@ -89,45 +113,20 @@
       "title": {
         "uk": "Держсекретар США: маємо виходити з того, що війна в Україні не стоїть на порозі завершення",
         "en": "US Secretary of State: we must proceed from the assumption that the war in Ukraine is not on the verge of ending",
-        "ru": "Госсекретарь США: нужно исходить из того, что война на Украине не стоит на пороге завершения"
+        "ru": "Госсекретарь США: нужно исходить из того, что война в Украине не стоит на пороге завершения"
       }
     },
     {
-      "url": "https://kp.ua/ua/politics/a740078-nimechchina-hotuje-operatsiji-v-ukrajini-ta-peredavatime-kijevu-rozviddani-po-tsiljakh-u-rosiji-zmi",
-      "domain": "kp.ua",
-      "seenAt": "2026-12-07T11:45:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/66dc8c8b89b929ee.webp",
-      "original": "Німеччина готує операції в Україні та передаватиме Києву розвіддані по цілях у Росії , ЗМІ",
+      "url": "https://www.thedailybeast.com/two-top-russian-scientists-working-on-putin-military-technology-among-six-killed-in-blast",
+      "domain": "thedailybeast.com",
+      "seenAt": "2026-12-10T15:00:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/f6ca2f1f1451d5c6.webp",
+      "original": "Two Top Russian Scientists Working on Putin Military Technology Among Six Killed in Blast",
       "title": {
-        "uk": "Німеччина готує операції в Україні та передаватиме Києву розвіддані по цілях у Росії — ЗМІ",
-        "en": "Germany prepares operations in Ukraine and will share intelligence on targets in Russia with Kyiv — media",
-        "ru": "Германия готовит операции на Украине и будет передавать Киеву разведданные по целям в России — СМИ"
-      }
-    },
-    {
-      "url": "https://glavred.info/world/krupneyshiy-obmen-plennymi-mezhdu-ukrainoy-i-rf-uitkoff-nazval-sroki-10820273.html",
-      "domain": "glavred.info",
-      "seenAt": "2026-12-12T01:30:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/36b4d1b0863d0dd9.webp",
-      "original": "Обмен пленными - Уиткофф назвал вероятные сроки",
-      "title": {
-        "uk": "Обмін полоненими — Вітков назвав імовірні строки",
-        "en": "Prisoner exchange — Witkoff named likely timeline",
-        "ru": "Обмен пленными — Уиткофф назвал вероятные сроки"
-      }
-    },
-    {
-      "url": "https://glavcom.ua/world/world-politics/konhresvumen-ssha-anonsuvala-rezoljutsiju-shchodo-pripinennja-uchasti-krajini-u-vijni-v-ukrajini-1161003.html",
-      "domain": "glavcom.ua",
-      "seenAt": "2026-12-09T06:30:00.000Z",
-      "sourceCountry": "Ukraine",
-      "original": "Конгресвумен США анонсувала резолюцію про припинення участі країни у війні в Україні",
-      "title": {
-        "uk": "Конгресвумен США анонсувала резолюцію про припинення участі країни у війні в Україні",
-        "en": "US congresswoman announces resolution to end American participation in the war in Ukraine",
-        "ru": "Конгрессвумен США анонсировала резолюцию о прекращении участия страны в войне на Украине"
+        "uk": "Двоє провідних російських вчених, які працювали над військовими технологіями Путіна, загинули серед шести жертв вибуху",
+        "en": "Two top Russian scientists working on Putin's military technology among six killed in blast",
+        "ru": "Двое ведущих российских учёных, работавших над военными технологиями Путина, погибли среди шести жертв взрыва"
       }
     }
   ]
