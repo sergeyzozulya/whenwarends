@@ -1,7 +1,71 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-15",
   "source": "gdelt",
   "articles": [
+    {
+      "url": "https://www.dw.com/en/g20-summit-germanys-merz-calls-out-russia-over-ukraine-war/live-80214236",
+      "domain": "dw.com",
+      "seenAt": "2026-12-15T03:30:00.000Z",
+      "sourceCountry": "Germany",
+      "image": "/news/9a50a67714586086.webp",
+      "original": "G20 Summit : Germany Merz calls out Russia over Ukraine war",
+      "title": {
+        "uk": "Саміт G20: Мерц засудив Росію за війну в Україні",
+        "en": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
+        "ru": "Саммит G20: Мерц осудил Россию за войну в Украине"
+      }
+    },
+    {
+      "url": "https://en.apa.az/america/trump-announces-three-ceasefire-agreements-between-russia-and-ukraine-542175",
+      "domain": "en.apa.az",
+      "seenAt": "2026-12-14T17:45:00.000Z",
+      "sourceCountry": "Azerbaijan",
+      "image": "/news/51d9f87246ca5123.webp",
+      "original": "Trump announces three ceasefire agreements between Russia and Ukraine",
+      "title": {
+        "uk": "Трамп оголосив про три угоди про припинення вогню між Росією та Україною",
+        "en": "Trump announces three ceasefire agreements between Russia and Ukraine",
+        "ru": "Трамп объявил о трёх соглашениях о прекращении огня между Россией и Украиной"
+      }
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms",
+      "domain": "timesofindia.indiatimes.com",
+      "seenAt": "2026-12-14T17:45:00.000Z",
+      "sourceCountry": "India",
+      "image": "/news/72e62cea42b92ff6.webp",
+      "original": "Not an invasion : Putin defends Ukraine conflict , blasts western sanctions at G20 summit",
+      "title": {
+        "uk": "«Не вторгнення»: Путін захищає конфлікт в Україні та критикує західні санкції на саміті G20",
+        "en": "Not an invasion: Putin defends Ukraine conflict, blasts western sanctions at G20 summit",
+        "ru": "«Не вторжение»: Путин защищает конфликт в Украине и критикует западные санкции на саммите G20"
+      }
+    },
+    {
+      "url": "https://www.ledauphine.com/defense-guerre-conflit/2026/12/14/l-onu-alerte-sur-une-envolee-des-victimes-civiles-dans-le-pays",
+      "domain": "ledauphine.com",
+      "seenAt": "2026-12-14T17:45:00.000Z",
+      "sourceCountry": "France",
+      "image": "/news/9e8ca2a2e530c0ec.webp",
+      "original": "Guerre en Ukraine . LONU alerte sur une envolée des victimes civiles dans le pays",
+      "title": {
+        "uk": "Війна в Україні: ООН б'є на сполох через різкий зріст числа цивільних жертв",
+        "en": "War in Ukraine: UN sounds alarm over surge in civilian casualties",
+        "ru": "Война в Украине: ООН бьёт тревогу из-за резкого роста числа жертв среди мирного населения"
+      }
+    },
+    {
+      "url": "http://www.fnp.de/politik/russland-weitet-angriffe-aus-britische-warnung-vor-2027-zr-94637349.html",
+      "domain": "fnp.de",
+      "seenAt": "2026-12-14T17:45:00.000Z",
+      "sourceCountry": "Germany",
+      "original": "Russland weitet Angriffe aus : Britische Warnung vor 2027",
+      "title": {
+        "uk": "Росія розширює атаки: британське попередження щодо 2027 року",
+        "en": "Russia expands attacks: British warning ahead of 2027",
+        "ru": "Россия расширяет атаки: британское предупреждение о 2027 годе"
+      }
+    },
     {
       "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
       "domain": "theguardian.com",
@@ -9,21 +73,9 @@
       "sourceCountry": "United Kingdom",
       "original": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
       "title": {
-        "uk": "Путін підтверджує продовження війни проти України та завуальовано погрожує ядерною зброєю на щорічній прес-конференції",
+        "uk": "Путін підтвердив курс на продовження війни в Україні та зробив завуальовану ядерну погрозу на щорічній прес-конференції",
         "en": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
-        "ru": "Путин подтверждает курс на продолжение войны против Украины и завуалированно угрожает ядерным оружием на ежегодной пресс-конференции"
-      }
-    },
-    {
-      "url": "https://glavcom.ua/world/world-politics/tramp-vstanoviv-dedlajn-mirnoji-uhodi-ta-vidmoviv-ukrajini-v-novikh-patriot-1161909.html",
-      "domain": "glavcom.ua",
-      "seenAt": "2026-12-13T03:00:00.000Z",
-      "sourceCountry": "Ukraine",
-      "original": "Трамп встановив дедлайн мирної угоди та відмовив Україні в нових Patriot",
-      "title": {
-        "uk": "Трамп встановив дедлайн мирної угоди та відмовив Україні в нових Patriot",
-        "en": "Trump sets deadline for peace deal and refuses Ukraine new Patriot systems",
-        "ru": "Трамп установил дедлайн мирного соглашения и отказал Украине в новых Patriot"
+        "ru": "Путин подтвердил курс на продолжение войны в Украине и сделал завуалированную ядерную угрозу на ежегодной пресс-конференции"
       }
     },
     {
@@ -36,20 +88,7 @@
       "title": {
         "uk": "Зеленський запросив Трампа відвідати Україну під час 50-хвилинної розмови про війну",
         "en": "Zelenskyy invites Trump to visit Ukraine during 50-minute call on war",
-        "ru": "Зеленский пригласил Трампа посетить Украину во время 50-минутного разговора о войне"
-      }
-    },
-    {
-      "url": "https://www.whec.com/ap-top-news/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/",
-      "domain": "whec.com",
-      "seenAt": "2026-12-13T16:45:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/78c427064240fb24.webp",
-      "original": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to  make a deal",
-      "title": {
-        "uk": "Зеленський застерігає партнерів від повернення Росії, поки Трамп тисне на нього «укласти угоду»",
-        "en": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to make a deal",
-        "ru": "Зеленский предупреждает партнёров против возвращения России, пока Трамп давит на него с требованием «заключить сделку»"
+        "ru": "Зеленский пригласил Трампа посетить Украину в ходе 50-минутного разговора о войне"
       }
     },
     {
@@ -60,73 +99,34 @@
       "original": "Україна зустрічає зиму з найсильнішою позицією на фронті – Reuters",
       "title": {
         "uk": "Україна зустрічає зиму з найсильнішою позицією на фронті — Reuters",
-        "en": "Ukraine enters winter with its strongest front-line position — Reuters",
-        "ru": "Украина встречает зиму с самой сильной позицией на фронте — Reuters"
+        "en": "Ukraine enters winter in its strongest front-line position — Reuters",
+        "ru": "Украина встречает зиму с наилучшей позицией на фронте — Reuters"
       }
     },
     {
-      "url": "http://www.dailyadvance.com/news/national/rubio-calls-zelenskyy-ungrateful-and-offers-a-grim-view-of-talks-on-the-russia-ukraine/article_b28a5fd9-162c-539d-baf8-6d2002f93edf.html",
-      "domain": "dailyadvance.com",
-      "seenAt": "2026-12-09T23:45:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/1e1c4b9cb914619a.webp",
-      "original": "Rubio calls Zelenskyy  ungrateful  and offers a grim view of talks on the Russia - Ukraine war",
-      "title": {
-        "uk": "Рубіо назвав Зеленського «невдячним» і дав похмуру оцінку переговорам щодо російсько-української війни",
-        "en": "Rubio calls Zelenskyy 'ungrateful' and offers a grim view of talks on the Russia-Ukraine war",
-        "ru": "Рубио назвал Зеленского «неблагодарным» и дал мрачную оценку переговорам по российско-украинской войне"
-      }
-    },
-    {
-      "url": "https://zerkalo.az/rossiya-hochet-privlech-eshhe-50-000-voennyh-iz-severnoj-korei/",
-      "domain": "zerkalo.az",
+      "url": "https://focus.ua/voennye-novosti/777564-rossiya-prosit-kndr-o-novom-podkreplenii-zelenskiy-nazval-chislennost",
+      "domain": "focus.ua",
       "seenAt": "2026-12-08T17:15:00.000Z",
-      "sourceCountry": "Azerbaijan",
-      "image": "/news/0df40df7d93b5e2b.webp",
-      "original": "Россия хочет привлечь еще 50 000 военных из Северной Кореи",
-      "title": {
-        "uk": "Росія хоче залучити ще 50 000 військових з Північної Кореї",
-        "en": "Russia wants to recruit another 50,000 troops from North Korea",
-        "ru": "Россия хочет привлечь ещё 50 000 военных из Северной Кореи"
-      }
-    },
-    {
-      "url": "https://www.wvgazettemail.com/ap/international/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-an/article_79090ca4-6d9c-5bae-8253-21e6522d786f.html",
-      "domain": "wvgazettemail.com",
-      "seenAt": "2026-12-12T01:30:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/1a1c79a493e1eb88.webp",
-      "original": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
-      "title": {
-        "uk": "Вибух автомобіля в Києві вбив старшого українського командира в атаці, яку росіяни назвали давно назрілою відповіддю",
-        "en": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
-        "ru": "Взрыв автомобиля в Киеве убил старшего украинского командира в атаке, которую россияне назвали давно назревшим ответом"
-      }
-    },
-    {
-      "url": "https://www.eurointegration.com.ua/news/2026/12/10/7251800/",
-      "domain": "eurointegration.com.ua",
-      "seenAt": "2026-12-10T15:00:00.000Z",
       "sourceCountry": "Ukraine",
-      "image": "/news/b1998c7dadca5f38.webp",
-      "original": "Держсекретар США : маємо виходити з того , що війна в Україні не стоїть на порозі завершення",
+      "image": "/news/d84e6fa5e53affee.webp",
+      "original": "Россия просит КНДР о новом подкреплении : Зеленский назвал численность",
       "title": {
-        "uk": "Держсекретар США: маємо виходити з того, що війна в Україні не стоїть на порозі завершення",
-        "en": "US Secretary of State: we must proceed from the assumption that the war in Ukraine is not on the verge of ending",
-        "ru": "Госсекретарь США: нужно исходить из того, что война в Украине не стоит на пороге завершения"
+        "uk": "Росія просить КНДР про нове підкріплення: Зеленський назвав чисельність",
+        "en": "Russia requests new reinforcements from North Korea: Zelensky names the figures",
+        "ru": "Россия просит КНДР о новом подкреплении: Зеленский назвал численность"
       }
     },
     {
-      "url": "https://www.thedailybeast.com/two-top-russian-scientists-working-on-putin-military-technology-among-six-killed-in-blast",
-      "domain": "thedailybeast.com",
-      "seenAt": "2026-12-10T15:00:00.000Z",
+      "url": "http://www.goskagit.com/news/world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/article_ae991a8a-b143-5429-ad21-7698a0a6e194.html",
+      "domain": "goskagit.com",
+      "seenAt": "2026-12-14T17:45:00.000Z",
       "sourceCountry": "United States",
-      "image": "/news/f6ca2f1f1451d5c6.webp",
-      "original": "Two Top Russian Scientists Working on Putin Military Technology Among Six Killed in Blast",
+      "image": "/news/ed8aa91f08416955.webp",
+      "original": "British leader says Russia was behind a cyberattack on the united kingdom energy sector in June",
       "title": {
-        "uk": "Двоє провідних російських вчених, які працювали над військовими технологіями Путіна, загинули серед шести жертв вибуху",
-        "en": "Two top Russian scientists working on Putin's military technology among six killed in blast",
-        "ru": "Двое ведущих российских учёных, работавших над военными технологиями Путина, погибли среди шести жертв взрыва"
+        "uk": "Британський лідер заявив, що Росія стоїть за кібератакою на енергетичний сектор Великої Британії у червні",
+        "en": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+        "ru": "Британский лидер заявил, что Россия стоит за кибератакой на энергетический сектор Великобритании в июне"
       }
     }
   ]
