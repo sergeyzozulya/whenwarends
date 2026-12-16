@@ -3,55 +3,67 @@
   "source": "gdelt",
   "articles": [
     {
-      "url": "https://www.dw.com/uk/oon-vtrati-sered-civilnih-v-ukraini-najvisi-z-2022-roku/a-80226445",
-      "domain": "dw.com",
-      "seenAt": "2026-12-15T11:45:00.000Z",
-      "sourceCountry": "Germany",
-      "image": "/news/002b45a6a96c6dfd.webp",
-      "original": "ООН : Втрати серед цивільних в Україні - найвищі з 2022 року",
-      "title": {
-        "uk": "ООН: Втрати серед цивільних в Україні — найвищі з 2022 року",
-        "en": "UN: Civilian casualties in Ukraine are highest since 2022",
-        "ru": "ООН: Потери среди мирного населения Украины — самые высокие с 2022 года"
-      }
-    },
-    {
-      "url": "https://www.bendigoadvertiser.com.au/story/9410051/ukraine-and-russia-to-hold-largest-ever-prisoner-swap/",
-      "domain": "bendigoadvertiser.com.au",
-      "seenAt": "2026-12-15T11:45:00.000Z",
-      "sourceCountry": "Australia",
-      "image": "/news/e8c4078340b39b6d.webp",
-      "original": "Ukraine and Russia to hold largest - ever prisoner swap",
-      "title": {
-        "uk": "Україна та Росія проведуть найбільший в історії обмін полоненими",
-        "en": "Ukraine and Russia to hold largest-ever prisoner swap",
-        "ru": "Украина и Россия проведут крупнейший в истории обмен пленными"
-      }
-    },
-    {
-      "url": "https://www.dw.com/en/g20-summit-germanys-merz-calls-out-russia-over-ukraine-war/live-80214236",
-      "domain": "dw.com",
-      "seenAt": "2026-12-15T03:30:00.000Z",
-      "sourceCountry": "Germany",
-      "image": "/news/9a50a67714586086.webp",
-      "original": "G20 Summit : Germany Merz calls out Russia over Ukraine war",
-      "title": {
-        "uk": "Саміт G20: Мерц закликав Росію відповісти за війну в Україні",
-        "en": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
-        "ru": "Саммит G20: Мерц призвал Россию ответить за войну в Украине"
-      }
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms",
-      "domain": "timesofindia.indiatimes.com",
-      "seenAt": "2026-12-14T17:45:00.000Z",
+      "url": "https://www.thehindubusinessline.com/news/world/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/article71820846.ece",
+      "domain": "thehindubusinessline.com",
+      "seenAt": "2026-12-16T05:30:00.000Z",
       "sourceCountry": "India",
-      "image": "/news/72e62cea42b92ff6.webp",
-      "original": "Not an invasion : Putin defends Ukraine conflict , blasts western sanctions at G20 summit",
+      "image": "/news/747798cdc1b7e7f8.webp",
+      "original": "Zelenskiy says he would be willing to step down if Russia ends the war",
       "title": {
-        "uk": "«Не вторгнення»: Путін виправдовує конфлікт в Україні та критикує західні санкції на саміті G20",
-        "en": "Not an invasion: Putin defends Ukraine conflict, blasts western sanctions at G20 summit",
-        "ru": "«Не вторжение»: Путин защищает конфликт на Украине и критикует западные санкции на саммите G20"
+        "uk": "Зеленський заявив, що готовий піти у відставку, якщо Росія припинить війну",
+        "en": "Zelenskyy says he would be willing to step down if Russia ends the war",
+        "ru": "Зеленский заявил, что готов уйти в отставку, если Россия прекратит войну"
+      }
+    },
+    {
+      "url": "https://tsn.ua/politika/kreml-zahovoryv-pro-myr-ale-putin-hotuye-inshyy-stsenariy-shcho-prykhovuye-dyktator-i-iaki-novi-tsili-vyznachyv-3245135.html",
+      "domain": "tsn.ua",
+      "seenAt": "2026-12-16T07:30:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/b5dd75399364cdcd.webp",
+      "original": "Мирні переговори - Кремль висунув нові вимоги до України , в ISW викрили наміри Путіна Політика",
+      "title": {
+        "uk": "Мирні переговори: Кремль висунув нові вимоги до України, в ISW викрили наміри Путіна",
+        "en": "Peace talks: Kremlin puts forward new demands to Ukraine; ISW exposes Putin's intentions",
+        "ru": "Мирные переговоры: Кремль выдвинул новые требования к Украине, в ISW раскрыли намерения Путина"
+      }
+    },
+    {
+      "url": "https://www.madata.gr/epikairotita/world/1001615-bloomberg-schedio-poytin-gia-pliri-katalipsi-toy-ntonmpas-se-6-mines-kai-meta-na-exetasei-lixi-toy-polemoy.html",
+      "domain": "madata.gr",
+      "seenAt": "2026-12-16T05:30:00.000Z",
+      "sourceCountry": "Greece",
+      "image": "/news/519a42f4ee61d777.webp",
+      "original": "Bloomberg : Σχέδιο Πούτιν για πλήρη κατάληψη του Ντονμπάς σε 6 μήνες και μετά να εξετάσει λήξη του πολέμου",
+      "title": {
+        "uk": "Bloomberg: план Путіна — повністю захопити Донбас за 6 місяців, а потім розглянути закінчення війни",
+        "en": "Bloomberg: Putin's plan to fully capture Donbas in 6 months and then consider ending the war",
+        "ru": "Bloomberg: план Путина — полностью захватить Донбасс за 6 месяцев, а затем рассмотреть завершение войны"
+      }
+    },
+    {
+      "url": "http://www.floridastatesman.com/news/279506608/i-believe-putin-wants-peace-deal-zelenskyy-doesnt-says-trump",
+      "domain": "floridastatesman.com",
+      "seenAt": "2026-12-16T05:30:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/3f3cc675eb1a882f.webp",
+      "original": "I believe Putin wants peace deal , Zelenskyy doesnt , says Trump",
+      "title": {
+        "uk": "Трамп заявив, що вірить: Путін хоче мирної угоди, а Зеленський — ні",
+        "en": "I believe Putin wants a peace deal, Zelenskyy doesn't, says Trump",
+        "ru": "Трамп заявил, что верит: Путин хочет мирного соглашения, а Зеленский — нет"
+      }
+    },
+    {
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/france-inter-sur-le-terrain/reportage-france-inter-sur-le-terrain-du-mercredi-16-decembre-2026-3077973",
+      "domain": "radiofrance.fr",
+      "seenAt": "2026-12-16T05:30:00.000Z",
+      "sourceCountry": "France",
+      "original": "LUkraine et la Russie ont échangé 500 prisonniers de guerre chacun dans le cadre dun accord",
+      "title": {
+        "uk": "Україна та Росія обмінялися по 500 військовополонених в рамках угоди",
+        "en": "Ukraine and Russia each exchanged 500 prisoners of war under an agreement",
+        "ru": "Украина и Россия обменялись по 500 военнопленных в рамках соглашения"
       }
     },
     {
@@ -68,53 +80,42 @@
       }
     },
     {
-      "url": "https://news.israelinfo.co.il/150948",
-      "domain": "news.israelinfo.co.il",
-      "seenAt": "2026-12-14T17:45:00.000Z",
-      "sourceCountry": "Israel",
-      "image": "/news/8b071e34b6ffeafb.webp",
-      "original": "Британская разведка прогнозирует увеличение российских операций против НАТО",
+      "url": "https://www.dw.com/uk/oon-vtrati-sered-civilnih-v-ukraini-najvisi-z-2022-roku/a-80226445",
+      "domain": "dw.com",
+      "seenAt": "2026-12-15T11:45:00.000Z",
+      "sourceCountry": "Germany",
+      "image": "/news/002b45a6a96c6dfd.webp",
+      "original": "ООН : Втрати серед цивільних в Україні - найвищі з 2022 року",
       "title": {
-        "uk": "Британська розвідка прогнозує збільшення російських операцій проти НАТО",
-        "en": "British intelligence forecasts increase in Russian operations against NATO",
-        "ru": "Британская разведка прогнозирует увеличение российских операций против НАТО"
+        "uk": "ООН: втрати серед цивільних в Україні — найвищі з 2022 року",
+        "en": "UN: Civilian casualties in Ukraine are the highest since 2022",
+        "ru": "ООН: потери среди мирного населения Украины — наибольшие с 2022 года"
       }
     },
     {
-      "url": "https://www.aol.co.uk/articles/donald-trump-erupts-zelensky-tense-014900000.html",
-      "domain": "aol.co.uk",
-      "seenAt": "2026-12-13T03:00:00.000Z",
-      "sourceCountry": "United Kingdom",
-      "image": "/news/d88d7f3c46ec6936.webp",
-      "original": "Donald Trump erupts at Zelensky in tense 50 - minute phone call as he demands  go to Moscow",
+      "url": "https://index.hu/kulfold/2026/12/16/oroszorszag-ukrajna-haboru-kalinyingrad-litvania-emberiseg-elleni-buncselekmeny-fogolycsere/",
+      "domain": "index.hu",
+      "seenAt": "2026-12-16T07:30:00.000Z",
+      "sourceCountry": "Hungary",
+      "image": "/news/57371168781c5fe4.webp",
+      "original": "Index - Külföld - Az ENSZ vizsgálóbizottsága szerint az ukrán gyermekek eloroszosítása emberiség elleni bűncselekmény",
       "title": {
-        "uk": "Дональд Трамп розгнівався на Зеленського під час напруженої 50-хвилинної телефонної розмови, вимагаючи «їхати до Москви»",
-        "en": "Donald Trump erupts at Zelensky in tense 50-minute phone call as he demands 'go to Moscow'",
-        "ru": "Дональд Трамп вспылил на Зеленского во время напряжённого 50-минутного телефонного разговора, требуя «ехать в Москву»"
+        "uk": "Слідча комісія ООН вважає русифікацію українських дітей злочином проти людяності",
+        "en": "UN investigation committee says the Russification of Ukrainian children is a crime against humanity",
+        "ru": "Следственная комиссия ООН считает русификацию украинских детей преступлением против человечности"
       }
     },
     {
-      "url": "https://www.5.ua/suspilstvo/ukraina-zustrichaie-zymu-z-naisylnishoiu-pozytsiieiu-na-fronti-reuters-387615.html",
-      "domain": "5.ua",
-      "seenAt": "2026-12-13T16:45:00.000Z",
-      "sourceCountry": "Ukraine",
-      "original": "Україна зустрічає зиму з найсильнішою позицією на фронті – Reuters",
+      "url": "https://www.dw.com/en/g20-summit-germanys-merz-calls-out-russia-over-ukraine-war/live-80214236",
+      "domain": "dw.com",
+      "seenAt": "2026-12-15T03:30:00.000Z",
+      "sourceCountry": "Germany",
+      "image": "/news/9a50a67714586086.webp",
+      "original": "G20 Summit : Germany Merz calls out Russia over Ukraine war",
       "title": {
-        "uk": "Україна зустрічає зиму з найсильнішою позицією на фронті — Reuters",
-        "en": "Ukraine enters winter with its strongest front-line position — Reuters",
-        "ru": "Украина встречает зиму с наиболее сильными позициями на фронте — Reuters"
-      }
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
-      "domain": "theguardian.com",
-      "seenAt": "2026-12-10T15:00:00.000Z",
-      "sourceCountry": "United Kingdom",
-      "original": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
-      "title": {
-        "uk": "Путін підтвердив продовження війни в Україні та зробив завуальовану ядерну погрозу на щорічній прес-конференції",
-        "en": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
-        "ru": "Путин подтвердил продолжение войны в Украине и сделал завуалированную ядерную угрозу на ежегодной пресс-конференции"
+        "uk": "Саміт G20: Мерц засуджує Росію через війну в Україні",
+        "en": "G20 summit: Germany's Merz calls out Russia over the Ukraine war",
+        "ru": "Саммит G20: Мерц осуждает Россию за войну в Украине"
       }
     },
     {
@@ -125,9 +126,9 @@
       "image": "/news/1a1c79a493e1eb88.webp",
       "original": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
       "title": {
-        "uk": "Вибух автомобіля у Києві вбив старшого українського командира — росіяни назвали це «давно належною відповіддю»",
-        "en": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
-        "ru": "Взрыв автомобиля в Киеве убил старшего украинского командира — россияне назвали это «давно назревшим ответом»"
+        "uk": "Вибух автомобіля в Києві вбив старшого українського командира — Росія назвала це «запізнілою відповіддю»",
+        "en": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians call an overdue response",
+        "ru": "Взрыв автомобиля в Киеве убил старшего украинского командира — Россия назвала это «запоздалым ответом»"
       }
     }
   ]
