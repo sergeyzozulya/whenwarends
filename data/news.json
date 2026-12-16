@@ -1,7 +1,33 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "source": "gdelt",
   "articles": [
+    {
+      "url": "https://www.dw.com/uk/oon-vtrati-sered-civilnih-v-ukraini-najvisi-z-2022-roku/a-80226445",
+      "domain": "dw.com",
+      "seenAt": "2026-12-15T11:45:00.000Z",
+      "sourceCountry": "Germany",
+      "image": "/news/002b45a6a96c6dfd.webp",
+      "original": "ООН : Втрати серед цивільних в Україні - найвищі з 2022 року",
+      "title": {
+        "uk": "ООН: Втрати серед цивільних в Україні — найвищі з 2022 року",
+        "en": "UN: Civilian casualties in Ukraine are highest since 2022",
+        "ru": "ООН: Потери среди мирного населения Украины — самые высокие с 2022 года"
+      }
+    },
+    {
+      "url": "https://www.bendigoadvertiser.com.au/story/9410051/ukraine-and-russia-to-hold-largest-ever-prisoner-swap/",
+      "domain": "bendigoadvertiser.com.au",
+      "seenAt": "2026-12-15T11:45:00.000Z",
+      "sourceCountry": "Australia",
+      "image": "/news/e8c4078340b39b6d.webp",
+      "original": "Ukraine and Russia to hold largest - ever prisoner swap",
+      "title": {
+        "uk": "Україна та Росія проведуть найбільший в історії обмін полоненими",
+        "en": "Ukraine and Russia to hold largest-ever prisoner swap",
+        "ru": "Украина и Россия проведут крупнейший в истории обмен пленными"
+      }
+    },
     {
       "url": "https://www.dw.com/en/g20-summit-germanys-merz-calls-out-russia-over-ukraine-war/live-80214236",
       "domain": "dw.com",
@@ -10,9 +36,22 @@
       "image": "/news/9a50a67714586086.webp",
       "original": "G20 Summit : Germany Merz calls out Russia over Ukraine war",
       "title": {
-        "uk": "Саміт G20: Мерц засудив Росію за війну в Україні",
+        "uk": "Саміт G20: Мерц закликав Росію відповісти за війну в Україні",
         "en": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
-        "ru": "Саммит G20: Мерц осудил Россию за войну в Украине"
+        "ru": "Саммит G20: Мерц призвал Россию ответить за войну в Украине"
+      }
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms",
+      "domain": "timesofindia.indiatimes.com",
+      "seenAt": "2026-12-14T17:45:00.000Z",
+      "sourceCountry": "India",
+      "image": "/news/72e62cea42b92ff6.webp",
+      "original": "Not an invasion : Putin defends Ukraine conflict , blasts western sanctions at G20 summit",
+      "title": {
+        "uk": "«Не вторгнення»: Путін виправдовує конфлікт в Україні та критикує західні санкції на саміті G20",
+        "en": "Not an invasion: Putin defends Ukraine conflict, blasts western sanctions at G20 summit",
+        "ru": "«Не вторжение»: Путин защищает конфликт на Украине и критикует западные санкции на саммите G20"
       }
     },
     {
@@ -29,66 +68,29 @@
       }
     },
     {
-      "url": "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms",
-      "domain": "timesofindia.indiatimes.com",
+      "url": "https://news.israelinfo.co.il/150948",
+      "domain": "news.israelinfo.co.il",
       "seenAt": "2026-12-14T17:45:00.000Z",
-      "sourceCountry": "India",
-      "image": "/news/72e62cea42b92ff6.webp",
-      "original": "Not an invasion : Putin defends Ukraine conflict , blasts western sanctions at G20 summit",
+      "sourceCountry": "Israel",
+      "image": "/news/8b071e34b6ffeafb.webp",
+      "original": "Британская разведка прогнозирует увеличение российских операций против НАТО",
       "title": {
-        "uk": "«Не вторгнення»: Путін захищає конфлікт в Україні та критикує західні санкції на саміті G20",
-        "en": "Not an invasion: Putin defends Ukraine conflict, blasts western sanctions at G20 summit",
-        "ru": "«Не вторжение»: Путин защищает конфликт в Украине и критикует западные санкции на саммите G20"
+        "uk": "Британська розвідка прогнозує збільшення російських операцій проти НАТО",
+        "en": "British intelligence forecasts increase in Russian operations against NATO",
+        "ru": "Британская разведка прогнозирует увеличение российских операций против НАТО"
       }
     },
     {
-      "url": "https://www.ledauphine.com/defense-guerre-conflit/2026/12/14/l-onu-alerte-sur-une-envolee-des-victimes-civiles-dans-le-pays",
-      "domain": "ledauphine.com",
-      "seenAt": "2026-12-14T17:45:00.000Z",
-      "sourceCountry": "France",
-      "image": "/news/9e8ca2a2e530c0ec.webp",
-      "original": "Guerre en Ukraine . LONU alerte sur une envolée des victimes civiles dans le pays",
-      "title": {
-        "uk": "Війна в Україні: ООН б'є на сполох через різкий зріст числа цивільних жертв",
-        "en": "War in Ukraine: UN sounds alarm over surge in civilian casualties",
-        "ru": "Война в Украине: ООН бьёт тревогу из-за резкого роста числа жертв среди мирного населения"
-      }
-    },
-    {
-      "url": "http://www.fnp.de/politik/russland-weitet-angriffe-aus-britische-warnung-vor-2027-zr-94637349.html",
-      "domain": "fnp.de",
-      "seenAt": "2026-12-14T17:45:00.000Z",
-      "sourceCountry": "Germany",
-      "original": "Russland weitet Angriffe aus : Britische Warnung vor 2027",
-      "title": {
-        "uk": "Росія розширює атаки: британське попередження щодо 2027 року",
-        "en": "Russia expands attacks: British warning ahead of 2027",
-        "ru": "Россия расширяет атаки: британское предупреждение о 2027 годе"
-      }
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
-      "domain": "theguardian.com",
-      "seenAt": "2026-12-10T15:00:00.000Z",
+      "url": "https://www.aol.co.uk/articles/donald-trump-erupts-zelensky-tense-014900000.html",
+      "domain": "aol.co.uk",
+      "seenAt": "2026-12-13T03:00:00.000Z",
       "sourceCountry": "United Kingdom",
-      "original": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+      "image": "/news/d88d7f3c46ec6936.webp",
+      "original": "Donald Trump erupts at Zelensky in tense 50 - minute phone call as he demands  go to Moscow",
       "title": {
-        "uk": "Путін підтвердив курс на продовження війни в Україні та зробив завуальовану ядерну погрозу на щорічній прес-конференції",
-        "en": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
-        "ru": "Путин подтвердил курс на продолжение войны в Украине и сделал завуалированную ядерную угрозу на ежегодной пресс-конференции"
-      }
-    },
-    {
-      "url": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
-      "domain": "foxnews.com",
-      "seenAt": "2026-12-12T01:30:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/41ed040567ff218c.webp",
-      "original": "Zelenskyy invites Trump to visit Ukraine during 50 - minute call on war",
-      "title": {
-        "uk": "Зеленський запросив Трампа відвідати Україну під час 50-хвилинної розмови про війну",
-        "en": "Zelenskyy invites Trump to visit Ukraine during 50-minute call on war",
-        "ru": "Зеленский пригласил Трампа посетить Украину в ходе 50-минутного разговора о войне"
+        "uk": "Дональд Трамп розгнівався на Зеленського під час напруженої 50-хвилинної телефонної розмови, вимагаючи «їхати до Москви»",
+        "en": "Donald Trump erupts at Zelensky in tense 50-minute phone call as he demands 'go to Moscow'",
+        "ru": "Дональд Трамп вспылил на Зеленского во время напряжённого 50-минутного телефонного разговора, требуя «ехать в Москву»"
       }
     },
     {
@@ -99,34 +101,33 @@
       "original": "Україна зустрічає зиму з найсильнішою позицією на фронті – Reuters",
       "title": {
         "uk": "Україна зустрічає зиму з найсильнішою позицією на фронті — Reuters",
-        "en": "Ukraine enters winter in its strongest front-line position — Reuters",
-        "ru": "Украина встречает зиму с наилучшей позицией на фронте — Reuters"
+        "en": "Ukraine enters winter with its strongest front-line position — Reuters",
+        "ru": "Украина встречает зиму с наиболее сильными позициями на фронте — Reuters"
       }
     },
     {
-      "url": "https://focus.ua/voennye-novosti/777564-rossiya-prosit-kndr-o-novom-podkreplenii-zelenskiy-nazval-chislennost",
-      "domain": "focus.ua",
-      "seenAt": "2026-12-08T17:15:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/d84e6fa5e53affee.webp",
-      "original": "Россия просит КНДР о новом подкреплении : Зеленский назвал численность",
+      "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+      "domain": "theguardian.com",
+      "seenAt": "2026-12-10T15:00:00.000Z",
+      "sourceCountry": "United Kingdom",
+      "original": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
       "title": {
-        "uk": "Росія просить КНДР про нове підкріплення: Зеленський назвав чисельність",
-        "en": "Russia requests new reinforcements from North Korea: Zelensky names the figures",
-        "ru": "Россия просит КНДР о новом подкреплении: Зеленский назвал численность"
+        "uk": "Путін підтвердив продовження війни в Україні та зробив завуальовану ядерну погрозу на щорічній прес-конференції",
+        "en": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+        "ru": "Путин подтвердил продолжение войны в Украине и сделал завуалированную ядерную угрозу на ежегодной пресс-конференции"
       }
     },
     {
-      "url": "http://www.goskagit.com/news/world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/article_ae991a8a-b143-5429-ad21-7698a0a6e194.html",
-      "domain": "goskagit.com",
-      "seenAt": "2026-12-14T17:45:00.000Z",
+      "url": "https://www.wvgazettemail.com/ap/international/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-an/article_79090ca4-6d9c-5bae-8253-21e6522d786f.html",
+      "domain": "wvgazettemail.com",
+      "seenAt": "2026-12-12T01:30:00.000Z",
       "sourceCountry": "United States",
-      "image": "/news/ed8aa91f08416955.webp",
-      "original": "British leader says Russia was behind a cyberattack on the united kingdom energy sector in June",
+      "image": "/news/1a1c79a493e1eb88.webp",
+      "original": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
       "title": {
-        "uk": "Британський лідер заявив, що Росія стоїть за кібератакою на енергетичний сектор Великої Британії у червні",
-        "en": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
-        "ru": "Британский лидер заявил, что Россия стоит за кибератакой на энергетический сектор Великобритании в июне"
+        "uk": "Вибух автомобіля у Києві вбив старшого українського командира — росіяни назвали це «давно належною відповіддю»",
+        "en": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+        "ru": "Взрыв автомобиля в Киеве убил старшего украинского командира — россияне назвали это «давно назревшим ответом»"
       }
     }
   ]
