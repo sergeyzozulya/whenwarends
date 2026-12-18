@@ -1,19 +1,7 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "source": "gdelt",
   "articles": [
-    {
-      "url": "https://news.bigmir.net/ua/ukraine/10483223-1002-ukrayintsi-vdoma-najbilshij-obmin-polonenimi",
-      "domain": "news.bigmir.net",
-      "seenAt": "2026-12-17T10:00:00.000Z",
-      "sourceCountry": "United States",
-      "original": "1002 українці вдома . Найбільший обмін полоненими",
-      "title": {
-        "uk": "1002 українці вдома. Найбільший обмін полоненими",
-        "en": "1,002 Ukrainians home: the largest prisoner exchange",
-        "ru": "1002 украинца дома. Крупнейший обмен военнопленными"
-      }
-    },
     {
       "url": "https://www.thehindubusinessline.com/news/world/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/article71820846.ece",
       "domain": "thehindubusinessline.com",
@@ -23,8 +11,20 @@
       "original": "Zelenskiy says he would be willing to step down if Russia ends the war",
       "title": {
         "uk": "Зеленський заявив, що готовий піти у відставку, якщо Росія завершить війну",
-        "en": "Zelensky says he would be willing to step down if Russia ends the war",
+        "en": "Zelenskyy says he would be willing to step down if Russia ends the war",
         "ru": "Зеленский заявил, что готов уйти в отставку, если Россия завершит войну"
+      }
+    },
+    {
+      "url": "https://news.bigmir.net/ua/ukraine/10483223-1002-ukrayintsi-vdoma-najbilshij-obmin-polonenimi",
+      "domain": "news.bigmir.net",
+      "seenAt": "2026-12-17T10:00:00.000Z",
+      "sourceCountry": "United States",
+      "original": "1002 українці вдома . Найбільший обмін полоненими",
+      "title": {
+        "uk": "1002 українці вдома: найбільший обмін полоненими",
+        "en": "1,002 Ukrainians home: The largest prisoner exchange",
+        "ru": "1002 украинца дома: крупнейший обмен военнопленными"
       }
     },
     {
@@ -35,22 +35,9 @@
       "image": "/news/3f3cc675eb1a882f.webp",
       "original": "I believe Putin wants peace deal , Zelenskyy doesnt , says Trump",
       "title": {
-        "uk": "Трамп заявив: я вважаю, що Путін хоче мирної угоди, а Зеленський — ні",
-        "en": "I believe Putin wants a peace deal, Zelensky doesn't, says Trump",
-        "ru": "Трамп заявил: я считаю, что Путин хочет мирного соглашения, а Зеленский — нет"
-      }
-    },
-    {
-      "url": "https://tsn.ua/politika/u-ssha-zrobyly-nespodivanu-zaiavu-pro-terytorialni-postupky-shcho-zaproponuvaly-kremliu-3246231.html",
-      "domain": "tsn.ua",
-      "seenAt": "2026-12-17T10:00:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/fa0a8019f87f6cb8.webp",
-      "original": "Територіальні поступки - у США зробили неочікувану заяву - що запропонували Кремлю Політика",
-      "title": {
-        "uk": "Територіальні поступки: у США зробили неочікувану заяву про те, що запропонували Кремлю",
-        "en": "Territorial concessions: US makes unexpected statement about what was proposed to the Kremlin",
-        "ru": "Территориальные уступки: в США сделали неожиданное заявление о том, что предложили Кремлю"
+        "uk": "Трамп заявив, що Путін хоче мирної угоди, а Зеленський — ні",
+        "en": "Trump says he believes Putin wants a peace deal, Zelenskyy doesn't",
+        "ru": "Трамп заявил, что Путин хочет мирного соглашения, а Зеленский — нет"
       }
     },
     {
@@ -67,16 +54,16 @@
       }
     },
     {
-      "url": "https://www.madata.gr/epikairotita/world/1001615-bloomberg-schedio-poytin-gia-pliri-katalipsi-toy-ntonmpas-se-6-mines-kai-meta-na-exetasei-lixi-toy-polemoy.html",
-      "domain": "madata.gr",
-      "seenAt": "2026-12-16T05:30:00.000Z",
-      "sourceCountry": "Greece",
-      "image": "/news/519a42f4ee61d777.webp",
-      "original": "Bloomberg : Σχέδιο Πούτιν για πλήρη κατάληψη του Ντονμπάς σε 6 μήνες και μετά να εξετάσει λήξη του πολέμου",
+      "url": "https://tsn.ua/politika/u-ssha-zrobyly-nespodivanu-zaiavu-pro-terytorialni-postupky-shcho-zaproponuvaly-kremliu-3246231.html",
+      "domain": "tsn.ua",
+      "seenAt": "2026-12-17T10:00:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/fa0a8019f87f6cb8.webp",
+      "original": "Територіальні поступки - у США зробили неочікувану заяву - що запропонували Кремлю Політика",
       "title": {
-        "uk": "Bloomberg: план Путіна — повністю захопити Донбас за 6 місяців, а потім розглянути завершення війни",
-        "en": "Bloomberg: Putin's plan to fully capture Donbas in 6 months then consider ending the war",
-        "ru": "Bloomberg: план Путина — полностью захватить Донбасс за 6 месяцев, после чего рассмотреть окончание войны"
+        "uk": "Територіальні поступки: у США зробили неочікувану заяву — що запропонували Кремлю",
+        "en": "Territorial concessions: US makes unexpected statement — what was proposed to the Kremlin",
+        "ru": "Территориальные уступки: в США сделали неожиданное заявление — что предложили Кремлю"
       }
     },
     {
@@ -88,47 +75,59 @@
       "original": "ООН : Втрати серед цивільних в Україні - найвищі з 2022 року",
       "title": {
         "uk": "ООН: втрати серед цивільних в Україні — найвищі з 2022 року",
-        "en": "UN: civilian casualties in Ukraine at highest level since 2022",
-        "ru": "ООН: потери среди мирного населения Украины — наибольшие с 2022 года"
+        "en": "UN: Civilian casualties in Ukraine at their highest since 2022",
+        "ru": "ООН: потери среди мирного населения Украины — наивысшие с 2022 года"
       }
     },
     {
-      "url": "https://tsn.ua/svit/naynebezpechnishyy-period-za-42-roky-nimetskyy-heneral-poperedyv-pro-zahrozu-vid-putina-3246239.html",
-      "domain": "tsn.ua",
-      "seenAt": "2026-12-17T10:00:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/01beb220f600530f.webp",
-      "original": "Загроза нападу Росії на Європу генерал Броєр попередив про небезпечні зміни Світ",
+      "url": "https://www.digi24.ro/stiri/externe/o-retea-secreta-de-informatii-din-europa-perturba-masinaria-de-razboi-a-lui-putin-ce-este-operatiunea-legoland-4081403",
+      "domain": "digi24.ro",
+      "seenAt": "2026-12-16T05:30:00.000Z",
+      "sourceCountry": "Romania",
+      "original": "O rețea secretă de informații din Europa perturbă mașinăria de război a lui Putin . Ce este Operațiunea Legoland",
       "title": {
-        "uk": "Загроза нападу Росії на Європу: генерал Броєр попередив про небезпечні зміни",
-        "en": "Threat of Russian attack on Europe: General Broyer warns of dangerous shifts",
-        "ru": "Угроза нападения России на Европу: генерал Бройер предупредил об опасных изменениях"
+        "uk": "Таємна розвідувальна мережа Європи підриває воєнну машину Путіна: що таке операція «Леголенд»",
+        "en": "Europe's secret intelligence network disrupts Putin's war machine: What is Operation Legoland",
+        "ru": "Тайная разведывательная сеть Европы подрывает военную машину Путина: что такое операция «Леголенд»"
       }
     },
     {
-      "url": "https://news.bigmir.net/ua/ukraine/10483242-zsu-zvilnili-chotiri-sela-na-donechchini-isw",
-      "domain": "news.bigmir.net",
-      "seenAt": "2026-12-17T10:00:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/acd5af8480385100.webp",
-      "original": "ЗСУ звільнили чотири села на Донеччині - ISW",
+      "url": "https://www.madata.gr/epikairotita/world/1001615-bloomberg-schedio-poytin-gia-pliri-katalipsi-toy-ntonmpas-se-6-mines-kai-meta-na-exetasei-lixi-toy-polemoy.html",
+      "domain": "madata.gr",
+      "seenAt": "2026-12-16T05:30:00.000Z",
+      "sourceCountry": "Greece",
+      "image": "/news/519a42f4ee61d777.webp",
+      "original": "Bloomberg : Σχέδιο Πούτιν για πλήρη κατάληψη του Ντονμπάς σε 6 μήνες και μετά να εξετάσει λήξη του πολέμου",
       "title": {
-        "uk": "ЗСУ звільнили чотири села на Донеччині — ISW",
-        "en": "Ukrainian forces liberate four villages in Donetsk region — ISW",
-        "ru": "ВСУ освободили четыре села в Донецкой области — ISW"
+        "uk": "Bloomberg: план Путіна — повністю захопити Донбас за 6 місяців, після чого розглянути завершення війни",
+        "en": "Bloomberg: Putin's plan is to fully seize Donbas in 6 months, then consider ending the war",
+        "ru": "Bloomberg: план Путина — полностью захватить Донбасс за 6 месяцев, после чего рассмотреть завершение войны"
       }
     },
     {
-      "url": "https://www.expressen.se/nyheter/varlden/europas-hemliga-sabotageoperationer-mot-putin/",
-      "domain": "expressen.se",
-      "seenAt": "2026-12-17T10:00:00.000Z",
-      "sourceCountry": "Sweden",
-      "image": "/news/6f19923827bd1888.webp",
-      "original": "Europas hemliga sabotageoperationer mot Putin",
+      "url": "https://wiadomosci.gazeta.pl/swiat/7,198077,33184162,panstwowa-firma-badawcza-pyta-rosjan-o-uzycie-broni-jadrowej.html",
+      "domain": "wiadomosci.gazeta.pl",
+      "seenAt": "2026-12-16T21:15:00.000Z",
+      "sourceCountry": "Poland",
+      "image": "/news/92b06f32d95f7de2.webp",
+      "original": "Państwowa firma badawcza pyta Rosjan o użycie broni jądrowej w Ukrainie",
       "title": {
-        "uk": "Таємні операції саботажу Європи проти Путіна",
-        "en": "Europe's secret sabotage operations against Putin",
-        "ru": "Тайные операции саботажа Европы против Путина"
+        "uk": "Державна дослідницька компанія опитує росіян щодо застосування ядерної зброї в Україні",
+        "en": "State research firm asks Russians about nuclear weapons use in Ukraine",
+        "ru": "Государственная исследовательская компания опрашивает россиян о применении ядерного оружия на Украине"
+      }
+    },
+    {
+      "url": "http://www.jpost.com/defense-and-tech/article-918497",
+      "domain": "jpost.com",
+      "seenAt": "2026-12-17T10:00:00.000Z",
+      "sourceCountry": "Israel",
+      "image": "/news/58393178e5d6fc43.webp",
+      "original": "Israel eases defense export licenses to Ukraine",
+      "title": {
+        "uk": "Ізраїль пом'якшує ліцензії на експорт оборонної продукції до України",
+        "en": "Israel eases defense export licenses to Ukraine",
+        "ru": "Израиль смягчает лицензии на экспорт оборонной продукции для Украины"
       }
     }
   ]
