@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "source": "gdelt",
   "articles": [
     {
@@ -10,9 +10,9 @@
       "image": "/news/747798cdc1b7e7f8.webp",
       "original": "Zelenskiy says he would be willing to step down if Russia ends the war",
       "title": {
-        "uk": "Зеленський заявив, що готовий піти у відставку, якщо Росія завершить війну",
+        "uk": "Зеленський каже, що готовий піти у відставку, якщо Росія покладе край війні",
         "en": "Zelenskyy says he would be willing to step down if Russia ends the war",
-        "ru": "Зеленский заявил, что готов уйти в отставку, если Россия завершит войну"
+        "ru": "Зеленский заявил, что готов уйти в отставку, если Россия положит конец войне"
       }
     },
     {
@@ -23,21 +23,47 @@
       "original": "1002 українці вдома . Найбільший обмін полоненими",
       "title": {
         "uk": "1002 українці вдома: найбільший обмін полоненими",
-        "en": "1,002 Ukrainians home: The largest prisoner exchange",
+        "en": "1,002 Ukrainians home: the largest prisoner exchange",
         "ru": "1002 украинца дома: крупнейший обмен военнопленными"
       }
     },
     {
-      "url": "http://www.floridastatesman.com/news/279506608/i-believe-putin-wants-peace-deal-zelenskyy-doesnt-says-trump",
-      "domain": "floridastatesman.com",
-      "seenAt": "2026-12-16T05:30:00.000Z",
+      "url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281",
+      "domain": "channelnewsasia.com",
+      "seenAt": "2026-12-19T01:00:00.000Z",
       "sourceCountry": "United States",
-      "image": "/news/3f3cc675eb1a882f.webp",
-      "original": "I believe Putin wants peace deal , Zelenskyy doesnt , says Trump",
+      "image": "/news/beba33d79d4b3d2a.webp",
+      "original": "Ukraine hits Crimea bridge to Russia with fresh strike",
       "title": {
-        "uk": "Трамп заявив, що Путін хоче мирної угоди, а Зеленський — ні",
-        "en": "Trump says he believes Putin wants a peace deal, Zelenskyy doesn't",
-        "ru": "Трамп заявил, что Путин хочет мирного соглашения, а Зеленский — нет"
+        "uk": "Україна завдала нового удару по Кримському мосту",
+        "en": "Ukraine hits Crimea bridge to Russia with fresh strike",
+        "ru": "Украина нанесла новый удар по Крымскому мосту"
+      }
+    },
+    {
+      "url": "https://en.apa.az/america/trump-announces-three-ceasefire-agreements-between-russia-and-ukraine-542175",
+      "domain": "en.apa.az",
+      "seenAt": "2026-12-14T17:45:00.000Z",
+      "sourceCountry": "Azerbaijan",
+      "image": "/news/51d9f87246ca5123.webp",
+      "original": "Trump announces three ceasefire agreements between Russia and Ukraine",
+      "title": {
+        "uk": "Трамп оголосив про три угоди про припинення вогню між Росією та Україною",
+        "en": "Trump announces three ceasefire agreements between Russia and Ukraine",
+        "ru": "Трамп объявил о трёх соглашениях о прекращении огня между Россией и Украиной"
+      }
+    },
+    {
+      "url": "https://news.bigmir.net/ua/ukraine/10483224-zelenskij-tramp-staje-na-storonu-putina",
+      "domain": "news.bigmir.net",
+      "seenAt": "2026-12-17T10:00:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/b6900fbaa4b6f1d8.webp",
+      "original": "Зеленський : Трамп стає на сторону Путіна",
+      "title": {
+        "uk": "Зеленський: Трамп стає на сторону Путіна",
+        "en": "Zelensky: Trump is taking Putin's side",
+        "ru": "Зеленский: Трамп встаёт на сторону Путина"
       }
     },
     {
@@ -76,45 +102,20 @@
       "title": {
         "uk": "ООН: втрати серед цивільних в Україні — найвищі з 2022 року",
         "en": "UN: Civilian casualties in Ukraine at their highest since 2022",
-        "ru": "ООН: потери среди мирного населения Украины — наивысшие с 2022 года"
+        "ru": "ООН: потери среди мирных жителей Украины — наибольшие с 2022 года"
       }
     },
     {
-      "url": "https://www.digi24.ro/stiri/externe/o-retea-secreta-de-informatii-din-europa-perturba-masinaria-de-razboi-a-lui-putin-ce-este-operatiunea-legoland-4081403",
-      "domain": "digi24.ro",
-      "seenAt": "2026-12-16T05:30:00.000Z",
-      "sourceCountry": "Romania",
-      "original": "O rețea secretă de informații din Europa perturbă mașinăria de război a lui Putin . Ce este Operațiunea Legoland",
+      "url": "https://www.expressen.se/nyheter/varlden/europas-hemliga-sabotageoperationer-mot-putin/",
+      "domain": "expressen.se",
+      "seenAt": "2026-12-17T10:00:00.000Z",
+      "sourceCountry": "Sweden",
+      "image": "/news/6f19923827bd1888.webp",
+      "original": "Europas hemliga sabotageoperationer mot Putin",
       "title": {
-        "uk": "Таємна розвідувальна мережа Європи підриває воєнну машину Путіна: що таке операція «Леголенд»",
-        "en": "Europe's secret intelligence network disrupts Putin's war machine: What is Operation Legoland",
-        "ru": "Тайная разведывательная сеть Европы подрывает военную машину Путина: что такое операция «Леголенд»"
-      }
-    },
-    {
-      "url": "https://www.madata.gr/epikairotita/world/1001615-bloomberg-schedio-poytin-gia-pliri-katalipsi-toy-ntonmpas-se-6-mines-kai-meta-na-exetasei-lixi-toy-polemoy.html",
-      "domain": "madata.gr",
-      "seenAt": "2026-12-16T05:30:00.000Z",
-      "sourceCountry": "Greece",
-      "image": "/news/519a42f4ee61d777.webp",
-      "original": "Bloomberg : Σχέδιο Πούτιν για πλήρη κατάληψη του Ντονμπάς σε 6 μήνες και μετά να εξετάσει λήξη του πολέμου",
-      "title": {
-        "uk": "Bloomberg: план Путіна — повністю захопити Донбас за 6 місяців, після чого розглянути завершення війни",
-        "en": "Bloomberg: Putin's plan is to fully seize Donbas in 6 months, then consider ending the war",
-        "ru": "Bloomberg: план Путина — полностью захватить Донбасс за 6 месяцев, после чего рассмотреть завершение войны"
-      }
-    },
-    {
-      "url": "https://wiadomosci.gazeta.pl/swiat/7,198077,33184162,panstwowa-firma-badawcza-pyta-rosjan-o-uzycie-broni-jadrowej.html",
-      "domain": "wiadomosci.gazeta.pl",
-      "seenAt": "2026-12-16T21:15:00.000Z",
-      "sourceCountry": "Poland",
-      "image": "/news/92b06f32d95f7de2.webp",
-      "original": "Państwowa firma badawcza pyta Rosjan o użycie broni jądrowej w Ukrainie",
-      "title": {
-        "uk": "Державна дослідницька компанія опитує росіян щодо застосування ядерної зброї в Україні",
-        "en": "State research firm asks Russians about nuclear weapons use in Ukraine",
-        "ru": "Государственная исследовательская компания опрашивает россиян о применении ядерного оружия на Украине"
+        "uk": "Таємні диверсійні операції Європи проти Путіна",
+        "en": "Europe's secret sabotage operations against Putin",
+        "ru": "Тайные диверсионные операции Европы против Путина"
       }
     },
     {
@@ -125,9 +126,9 @@
       "image": "/news/58393178e5d6fc43.webp",
       "original": "Israel eases defense export licenses to Ukraine",
       "title": {
-        "uk": "Ізраїль пом'якшує ліцензії на експорт оборонної продукції до України",
+        "uk": "Ізраїль пом'якшує ліцензування оборонного експорту до України",
         "en": "Israel eases defense export licenses to Ukraine",
-        "ru": "Израиль смягчает лицензии на экспорт оборонной продукции для Украины"
+        "ru": "Израиль смягчает лицензирование оборонного экспорта на Украину"
       }
     }
   ]
