@@ -1,7 +1,20 @@
 {
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "source": "gdelt",
   "articles": [
+    {
+      "url": "https://www.ukrinform.ua/rubric-polytics/4197168-rubio-vvazae-so-rosia-ta-ukraina-poki-ne-gotovi-uklasti-ugodu-pro-zaversenna-vijni.html",
+      "domain": "ukrinform.ua",
+      "seenAt": "2026-12-20T12:15:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/88fe2ce8b727e48c.webp",
+      "original": "Рубіо вважає , що Росія та Україна поки не готові укласти угоду про завершення війни",
+      "title": {
+        "uk": "Рубіо вважає, що Росія та Україна поки не готові укласти угоду про завершення війни",
+        "en": "Rubio believes Russia and Ukraine are not yet ready to conclude a deal to end the war",
+        "ru": "Рубио считает, что Россия и Украина пока не готовы заключить соглашение о завершении войны"
+      }
+    },
     {
       "url": "https://www.thehindubusinessline.com/news/world/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/article71820846.ece",
       "domain": "thehindubusinessline.com",
@@ -10,9 +23,22 @@
       "image": "/news/747798cdc1b7e7f8.webp",
       "original": "Zelenskiy says he would be willing to step down if Russia ends the war",
       "title": {
-        "uk": "Зеленський каже, що готовий піти у відставку, якщо Росія покладе край війні",
-        "en": "Zelenskyy says he would be willing to step down if Russia ends the war",
-        "ru": "Зеленский заявил, что готов уйти в отставку, если Россия положит конец войне"
+        "uk": "Зеленський заявив, що готовий піти у відставку, якщо Росія завершить війну",
+        "en": "Zelensky says he would be willing to step down if Russia ends the war",
+        "ru": "Зеленский заявил, что готов уйти в отставку, если Россия завершит войну"
+      }
+    },
+    {
+      "url": "https://tsn.ua/politika/kreml-zahovoryv-pro-myr-ale-putin-hotuye-inshyy-stsenariy-shcho-prykhovuye-dyktator-i-iaki-novi-tsili-vyznachyv-3245135.html",
+      "domain": "tsn.ua",
+      "seenAt": "2026-12-16T07:30:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/b5dd75399364cdcd.webp",
+      "original": "Мирні переговори - Кремль висунув нові вимоги до України , в ISW викрили наміри Путіна Політика",
+      "title": {
+        "uk": "Мирні переговори: Кремль висунув нові вимоги до України, в ISW викрили наміри Путіна",
+        "en": "Peace talks: the Kremlin put forward new demands on Ukraine, ISW exposed Putin's intentions",
+        "ru": "Мирные переговоры: Кремль выдвинул новые требования к Украине, в ISW раскрыли намерения Путина"
       }
     },
     {
@@ -35,61 +61,9 @@
       "image": "/news/beba33d79d4b3d2a.webp",
       "original": "Ukraine hits Crimea bridge to Russia with fresh strike",
       "title": {
-        "uk": "Україна завдала нового удару по Кримському мосту",
+        "uk": "Україна завдала нового удару по мосту між Росією та Кримом",
         "en": "Ukraine hits Crimea bridge to Russia with fresh strike",
-        "ru": "Украина нанесла новый удар по Крымскому мосту"
-      }
-    },
-    {
-      "url": "https://en.apa.az/america/trump-announces-three-ceasefire-agreements-between-russia-and-ukraine-542175",
-      "domain": "en.apa.az",
-      "seenAt": "2026-12-14T17:45:00.000Z",
-      "sourceCountry": "Azerbaijan",
-      "image": "/news/51d9f87246ca5123.webp",
-      "original": "Trump announces three ceasefire agreements between Russia and Ukraine",
-      "title": {
-        "uk": "Трамп оголосив про три угоди про припинення вогню між Росією та Україною",
-        "en": "Trump announces three ceasefire agreements between Russia and Ukraine",
-        "ru": "Трамп объявил о трёх соглашениях о прекращении огня между Россией и Украиной"
-      }
-    },
-    {
-      "url": "https://news.bigmir.net/ua/ukraine/10483224-zelenskij-tramp-staje-na-storonu-putina",
-      "domain": "news.bigmir.net",
-      "seenAt": "2026-12-17T10:00:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/b6900fbaa4b6f1d8.webp",
-      "original": "Зеленський : Трамп стає на сторону Путіна",
-      "title": {
-        "uk": "Зеленський: Трамп стає на сторону Путіна",
-        "en": "Zelensky: Trump is taking Putin's side",
-        "ru": "Зеленский: Трамп встаёт на сторону Путина"
-      }
-    },
-    {
-      "url": "https://tsn.ua/politika/kreml-zahovoryv-pro-myr-ale-putin-hotuye-inshyy-stsenariy-shcho-prykhovuye-dyktator-i-iaki-novi-tsili-vyznachyv-3245135.html",
-      "domain": "tsn.ua",
-      "seenAt": "2026-12-16T07:30:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/b5dd75399364cdcd.webp",
-      "original": "Мирні переговори - Кремль висунув нові вимоги до України , в ISW викрили наміри Путіна Політика",
-      "title": {
-        "uk": "Мирні переговори: Кремль висунув нові вимоги до України, в ISW викрили наміри Путіна",
-        "en": "Peace talks: Kremlin puts forward new demands to Ukraine, ISW exposes Putin's intentions",
-        "ru": "Мирные переговоры: Кремль выдвинул новые требования к Украине, в ISW раскрыли намерения Путина"
-      }
-    },
-    {
-      "url": "https://tsn.ua/politika/u-ssha-zrobyly-nespodivanu-zaiavu-pro-terytorialni-postupky-shcho-zaproponuvaly-kremliu-3246231.html",
-      "domain": "tsn.ua",
-      "seenAt": "2026-12-17T10:00:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/fa0a8019f87f6cb8.webp",
-      "original": "Територіальні поступки - у США зробили неочікувану заяву - що запропонували Кремлю Політика",
-      "title": {
-        "uk": "Територіальні поступки: у США зробили неочікувану заяву — що запропонували Кремлю",
-        "en": "Territorial concessions: US makes unexpected statement — what was proposed to the Kremlin",
-        "ru": "Территориальные уступки: в США сделали неожиданное заявление — что предложили Кремлю"
+        "ru": "Украина нанесла новый удар по мосту между Россией и Крымом"
       }
     },
     {
@@ -101,21 +75,47 @@
       "original": "ООН : Втрати серед цивільних в Україні - найвищі з 2022 року",
       "title": {
         "uk": "ООН: втрати серед цивільних в Україні — найвищі з 2022 року",
-        "en": "UN: Civilian casualties in Ukraine at their highest since 2022",
-        "ru": "ООН: потери среди мирных жителей Украины — наибольшие с 2022 года"
+        "en": "UN: civilian casualties in Ukraine are the highest since 2022",
+        "ru": "ООН: потери среди гражданского населения Украины — наивысшие с 2022 года"
       }
     },
     {
-      "url": "https://www.expressen.se/nyheter/varlden/europas-hemliga-sabotageoperationer-mot-putin/",
-      "domain": "expressen.se",
+      "url": "https://tsn.ua/politika/u-ssha-zrobyly-nespodivanu-zaiavu-pro-terytorialni-postupky-shcho-zaproponuvaly-kremliu-3246231.html",
+      "domain": "tsn.ua",
       "seenAt": "2026-12-17T10:00:00.000Z",
-      "sourceCountry": "Sweden",
-      "image": "/news/6f19923827bd1888.webp",
-      "original": "Europas hemliga sabotageoperationer mot Putin",
+      "sourceCountry": "Ukraine",
+      "image": "/news/fa0a8019f87f6cb8.webp",
+      "original": "Територіальні поступки - у США зробили неочікувану заяву - що запропонували Кремлю Політика",
       "title": {
-        "uk": "Таємні диверсійні операції Європи проти Путіна",
-        "en": "Europe's secret sabotage operations against Putin",
-        "ru": "Тайные диверсионные операции Европы против Путина"
+        "uk": "Територіальні поступки: у США зробили неочікувану заяву — що запропонували Кремлю",
+        "en": "Territorial concessions: the US made an unexpected statement — what was proposed to the Kremlin",
+        "ru": "Территориальные уступки: в США сделали неожиданное заявление — что предложили Кремлю"
+      }
+    },
+    {
+      "url": "https://24tv.ua/geopolitics/ru/novye-udary-ukrainy-po-rossii-skryvajut-ot-ssha-chego-bojatsja_n3229692",
+      "domain": "24tv.ua",
+      "seenAt": "2026-12-20T12:15:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/e064241da12a0e8c.webp",
+      "original": "Новые удары Украины по России скрывают от США – чего боятся разведки Европы",
+      "title": {
+        "uk": "Нові удари України по Росії приховують від США — чого бояться розвідки Європи",
+        "en": "New Ukrainian strikes on Russia are being hidden from the US — what European intelligence agencies fear",
+        "ru": "Новые удары Украины по России скрывают от США — чего боятся разведки Европы"
+      }
+    },
+    {
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45663191-rosja-traci-niemal-1900-zolnierzy-w-ciagu-doby-kijow-podaje-najnowszy-bilans-wojny",
+      "domain": "rp.pl",
+      "seenAt": "2026-12-20T12:15:00.000Z",
+      "sourceCountry": "Poland",
+      "image": "/news/bc942932152c4a22.webp",
+      "original": "Rosja nie szczędzi ludzi na froncie . Kolejne tysiące zabitych i rannych każdego miesiąca",
+      "title": {
+        "uk": "Росія не шкодує людей на фронті: тисячі вбитих і поранених щомісяця",
+        "en": "Russia is not sparing its troops on the front: thousands killed and wounded every month",
+        "ru": "Россия не жалеет людей на фронте: тысячи убитых и раненых каждый месяц"
       }
     },
     {
@@ -126,9 +126,9 @@
       "image": "/news/58393178e5d6fc43.webp",
       "original": "Israel eases defense export licenses to Ukraine",
       "title": {
-        "uk": "Ізраїль пом'якшує ліцензування оборонного експорту до України",
+        "uk": "Ізраїль пом'якшив ліцензування оборонного експорту до України",
         "en": "Israel eases defense export licenses to Ukraine",
-        "ru": "Израиль смягчает лицензирование оборонного экспорта на Украину"
+        "ru": "Израиль смягчил условия лицензирования оборонного экспорта на Украину"
       }
     }
   ]
