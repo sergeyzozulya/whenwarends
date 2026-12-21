@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-20",
+  "asOf": "2026-12-21",
   "source": "gdelt",
   "articles": [
     {
@@ -12,7 +12,19 @@
       "title": {
         "uk": "Рубіо вважає, що Росія та Україна поки не готові укласти угоду про завершення війни",
         "en": "Rubio believes Russia and Ukraine are not yet ready to conclude a deal to end the war",
-        "ru": "Рубио считает, что Россия и Украина пока не готовы заключить соглашение о завершении войны"
+        "ru": "Рубио считает, что Россия и Украина пока не готовы заключить соглашение об окончании войны"
+      }
+    },
+    {
+      "url": "https://www.bfm.ru/news/627568",
+      "domain": "bfm.ru",
+      "seenAt": "2026-12-21T13:15:00.000Z",
+      "sourceCountry": "Russia",
+      "original": "WSJ : Кушнер предложил вернуть поставки российского газа в ЕС через Украину",
+      "title": {
+        "uk": "WSJ: Кушнер запропонував відновити постачання російського газу до ЄС через Україну",
+        "en": "WSJ: Kushner proposed resuming Russian gas supplies to the EU through Ukraine",
+        "ru": "WSJ: Кушнер предложил возобновить поставки российского газа в ЕС через Украину"
       }
     },
     {
@@ -23,22 +35,22 @@
       "image": "/news/747798cdc1b7e7f8.webp",
       "original": "Zelenskiy says he would be willing to step down if Russia ends the war",
       "title": {
-        "uk": "Зеленський заявив, що готовий піти у відставку, якщо Росія завершить війну",
+        "uk": "Зеленський заявив, що готовий піти у відставку, якщо Росія припинить війну",
         "en": "Zelensky says he would be willing to step down if Russia ends the war",
         "ru": "Зеленский заявил, что готов уйти в отставку, если Россия завершит войну"
       }
     },
     {
-      "url": "https://tsn.ua/politika/kreml-zahovoryv-pro-myr-ale-putin-hotuye-inshyy-stsenariy-shcho-prykhovuye-dyktator-i-iaki-novi-tsili-vyznachyv-3245135.html",
-      "domain": "tsn.ua",
-      "seenAt": "2026-12-16T07:30:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/b5dd75399364cdcd.webp",
-      "original": "Мирні переговори - Кремль висунув нові вимоги до України , в ISW викрили наміри Путіна Політика",
+      "url": "https://www.wral.com/news/ap/1c181-russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/",
+      "domain": "wral.com",
+      "seenAt": "2026-12-20T17:45:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/1cb24a20272b8ae5.webp",
+      "original": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
       "title": {
-        "uk": "Мирні переговори: Кремль висунув нові вимоги до України, в ISW викрили наміри Путіна",
-        "en": "Peace talks: the Kremlin put forward new demands on Ukraine, ISW exposed Putin's intentions",
-        "ru": "Мирные переговоры: Кремль выдвинул новые требования к Украине, в ISW раскрыли намерения Путина"
+        "uk": "Росія вбила 4 людей в Україні, поки Київ атакував Керченський міст у Криму 200 дронами та ракетами",
+        "en": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
+        "ru": "Россия убила 4 человека в Украине, пока Киев атаковал Керченский мост в Крыму 200 дронами и ракетами"
       }
     },
     {
@@ -54,81 +66,67 @@
       }
     },
     {
-      "url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281",
-      "domain": "channelnewsasia.com",
-      "seenAt": "2026-12-19T01:00:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/beba33d79d4b3d2a.webp",
-      "original": "Ukraine hits Crimea bridge to Russia with fresh strike",
-      "title": {
-        "uk": "Україна завдала нового удару по мосту між Росією та Кримом",
-        "en": "Ukraine hits Crimea bridge to Russia with fresh strike",
-        "ru": "Украина нанесла новый удар по мосту между Россией и Крымом"
-      }
-    },
-    {
-      "url": "https://www.dw.com/uk/oon-vtrati-sered-civilnih-v-ukraini-najvisi-z-2022-roku/a-80226445",
-      "domain": "dw.com",
-      "seenAt": "2026-12-15T11:45:00.000Z",
-      "sourceCountry": "Germany",
-      "image": "/news/002b45a6a96c6dfd.webp",
-      "original": "ООН : Втрати серед цивільних в Україні - найвищі з 2022 року",
-      "title": {
-        "uk": "ООН: втрати серед цивільних в Україні — найвищі з 2022 року",
-        "en": "UN: civilian casualties in Ukraine are the highest since 2022",
-        "ru": "ООН: потери среди гражданского населения Украины — наивысшие с 2022 года"
-      }
-    },
-    {
-      "url": "https://tsn.ua/politika/u-ssha-zrobyly-nespodivanu-zaiavu-pro-terytorialni-postupky-shcho-zaproponuvaly-kremliu-3246231.html",
-      "domain": "tsn.ua",
-      "seenAt": "2026-12-17T10:00:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/fa0a8019f87f6cb8.webp",
-      "original": "Територіальні поступки - у США зробили неочікувану заяву - що запропонували Кремлю Політика",
-      "title": {
-        "uk": "Територіальні поступки: у США зробили неочікувану заяву — що запропонували Кремлю",
-        "en": "Territorial concessions: the US made an unexpected statement — what was proposed to the Kremlin",
-        "ru": "Территориальные уступки: в США сделали неожиданное заявление — что предложили Кремлю"
-      }
-    },
-    {
-      "url": "https://24tv.ua/geopolitics/ru/novye-udary-ukrainy-po-rossii-skryvajut-ot-ssha-chego-bojatsja_n3229692",
-      "domain": "24tv.ua",
-      "seenAt": "2026-12-20T12:15:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/e064241da12a0e8c.webp",
-      "original": "Новые удары Украины по России скрывают от США – чего боятся разведки Европы",
-      "title": {
-        "uk": "Нові удари України по Росії приховують від США — чого бояться розвідки Європи",
-        "en": "New Ukrainian strikes on Russia are being hidden from the US — what European intelligence agencies fear",
-        "ru": "Новые удары Украины по России скрывают от США — чего боятся разведки Европы"
-      }
-    },
-    {
-      "url": "https://www.rp.pl/konflikty-zbrojne/art45663191-rosja-traci-niemal-1900-zolnierzy-w-ciagu-doby-kijow-podaje-najnowszy-bilans-wojny",
-      "domain": "rp.pl",
-      "seenAt": "2026-12-20T12:15:00.000Z",
+      "url": "https://forsal.pl/swiat/bezpieczenstwo/artykuly/11420959,cia-ostrzega-przed-zamiarami-rosji-mozliwy-atak-na-jeden-z-krajow-nato.html",
+      "domain": "forsal.pl",
+      "seenAt": "2026-12-21T13:15:00.000Z",
       "sourceCountry": "Poland",
-      "image": "/news/bc942932152c4a22.webp",
-      "original": "Rosja nie szczędzi ludzi na froncie . Kolejne tysiące zabitych i rannych każdego miesiąca",
+      "image": "/news/0d6a631c002981b9.webp",
+      "original": "CIA ostrzega przed zamiarami Rosji . Możliwy atak na jeden z krajów NATO",
       "title": {
-        "uk": "Росія не шкодує людей на фронті: тисячі вбитих і поранених щомісяця",
-        "en": "Russia is not sparing its troops on the front: thousands killed and wounded every month",
-        "ru": "Россия не жалеет людей на фронте: тысячи убитых и раненых каждый месяц"
+        "uk": "ЦРУ попереджає про наміри Росії: можливий напад на одну з країн НАТО",
+        "en": "CIA warns of Russia's intentions: possible attack on a NATO member state",
+        "ru": "ЦРУ предупреждает о намерениях России: возможное нападение на одну из стран НАТО"
       }
     },
     {
-      "url": "http://www.jpost.com/defense-and-tech/article-918497",
-      "domain": "jpost.com",
-      "seenAt": "2026-12-17T10:00:00.000Z",
-      "sourceCountry": "Israel",
-      "image": "/news/58393178e5d6fc43.webp",
-      "original": "Israel eases defense export licenses to Ukraine",
+      "url": "https://h.ua/2026/12/20/senat-ssha-ne-uhvalyv-oboronnyi-zakonoproiekt-dopomoha-ukraini",
+      "domain": "h.ua",
+      "seenAt": "2026-12-20T17:45:00.000Z",
+      "sourceCountry": "Ukraine",
+      "original": "Сенат США не ухвалив NDAA : 56 голосів замість 60 · h . ua",
       "title": {
-        "uk": "Ізраїль пом'якшив ліцензування оборонного експорту до України",
-        "en": "Israel eases defense export licenses to Ukraine",
-        "ru": "Израиль смягчил условия лицензирования оборонного экспорта на Украину"
+        "uk": "Сенат США не ухвалив NDAA: 56 голосів замість 60",
+        "en": "US Senate fails to pass NDAA: 56 votes instead of 60 required",
+        "ru": "Сенат США не принял NDAA: 56 голосов вместо необходимых 60"
+      }
+    },
+    {
+      "url": "https://www.mirror.co.uk/news/world-news/russia-gru-moscow-ukraine-serbia-37998894",
+      "domain": "mirror.co.uk",
+      "seenAt": "2026-12-21T13:15:00.000Z",
+      "sourceCountry": "United Kingdom",
+      "image": "/news/983f9499a1856a57.webp",
+      "original": "Putin  Novichok  spook unit in frame for Serbia explosives factory blast that killed 17 and injured 1 , 700",
+      "title": {
+        "uk": "Підрозділ Путіна «Новачок» підозрюється у вибуху на сербському заводі вибухівки, де загинули 17 осіб і постраждали 1700",
+        "en": "Putin's 'Novichok' spy unit suspected in Serbia explosives factory blast that killed 17 and injured 1,700",
+        "ru": "Разведывательное подразделение Путина «Новичок» подозревается во взрыве на заводе взрывчатки в Сербии, унёсшем 17 жизней и ранившем 1700 человек"
+      }
+    },
+    {
+      "url": "https://www.idnes.cz/zpravy/zahranicni/jsou-americane-stale-spojenci-evropane-jim-taji-cast-informaci-o-ukrajine.A261221_095502_zahranicni_kha",
+      "domain": "idnes.cz",
+      "seenAt": "2026-12-21T13:15:00.000Z",
+      "sourceCountry": "Czech Republic",
+      "image": "/news/cfcccf7a52a7bdf0.webp",
+      "original": "Evropané se bojí úniku k Putinovi . Američanům tají informace",
+      "title": {
+        "uk": "Європейці бояться витоку до Путіна і приховують інформацію від американців",
+        "en": "Europeans fear leaks to Putin and hide information from Americans",
+        "ru": "Европейцы боятся утечек к Путину и скрывают информацию от американцев"
+      }
+    },
+    {
+      "url": "https://online-news.it/ucraina-zaluzhny-presenta-le-dimissioni-da-ambasciatore-a-londra-si-riapre-il-dibattito-sul-suo-futuro-politico/",
+      "domain": "online-news.it",
+      "seenAt": "2026-12-19T01:00:00.000Z",
+      "sourceCountry": "Italy",
+      "image": "/news/006adf1eded93861.webp",
+      "original": "Ucraina , Zaluzhny presenta le dimissioni da ambasciatore a Londra : si riapre il dibattito sul suo futuro politico",
+      "title": {
+        "uk": "Залужний подає у відставку з посади посла в Лондоні: відновилися дискусії про його політичне майбутнє",
+        "en": "Zaluzhny submits resignation as ambassador to London, debate over his political future reopens",
+        "ru": "Залужный подаёт в отставку с поста посла в Лондоне, возобновились дискуссии о его политическом будущем"
       }
     }
   ]
