@@ -1,7 +1,32 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-23",
   "source": "gdelt",
   "articles": [
+    {
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-truce-strikes-b3107395.html",
+      "domain": "independent.co.uk",
+      "seenAt": "2026-12-23T14:30:00.000Z",
+      "sourceCountry": "United Kingdom",
+      "image": "/news/d39878874d2943ff.webp",
+      "original": "Ukraine - Russia war latest : Moscow launches massive ballistic barrage hours before Christmas ceasefire",
+      "title": {
+        "uk": "Останні новини про війну Україна–Росія: Москва завдала масованого балістичного удару за кілька годин до різдвяного перемир'я",
+        "en": "Ukraine-Russia war latest: Moscow launches massive ballistic barrage hours before Christmas ceasefire",
+        "ru": "Последние новости войны Украина–Россия: Москва нанесла массированный баллистический удар за несколько часов до рождественского перемирия"
+      }
+    },
+    {
+      "url": "https://gordonua.com/ukr/section-worldnews/news-kushner-vyidvynul-evrope-ultymatum-sdelka-s-rf-yly-ssha-ne-dadut-harantyy-bezopasnosty-ukrayne-22-12-2026.html",
+      "domain": "gordonua.com",
+      "seenAt": "2026-12-21T23:30:00.000Z",
+      "sourceCountry": "Ukraine",
+      "original": "Кушнер висунув Європі ультиматум : угода з РФ , інакше США не нададуть гарантії безпеки Україні",
+      "title": {
+        "uk": "Кушнер висунув Європі ультиматум: угода з РФ, інакше США не нададуть гарантії безпеки Україні",
+        "en": "Kushner issued Europe an ultimatum: deal with Russia or the US won't provide Ukraine with security guarantees",
+        "ru": "Кушнер выдвинул Европе ультиматум: сделка с РФ, иначе США не предоставят Украине гарантии безопасности"
+      }
+    },
     {
       "url": "https://www.ukrinform.ua/rubric-polytics/4197168-rubio-vvazae-so-rosia-ta-ukraina-poki-ne-gotovi-uklasti-ugodu-pro-zaversenna-vijni.html",
       "domain": "ukrinform.ua",
@@ -16,78 +41,54 @@
       }
     },
     {
-      "url": "https://www.bfm.ru/news/627568",
-      "domain": "bfm.ru",
-      "seenAt": "2026-12-21T13:15:00.000Z",
-      "sourceCountry": "Russia",
-      "original": "WSJ : Кушнер предложил вернуть поставки российского газа в ЕС через Украину",
-      "title": {
-        "uk": "WSJ: Кушнер запропонував відновити постачання російського газу до ЄС через Україну",
-        "en": "WSJ: Kushner proposed resuming Russian gas supplies to the EU through Ukraine",
-        "ru": "WSJ: Кушнер предложил возобновить поставки российского газа в ЕС через Украину"
-      }
-    },
-    {
-      "url": "https://www.thehindubusinessline.com/news/world/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/article71820846.ece",
-      "domain": "thehindubusinessline.com",
-      "seenAt": "2026-12-16T05:30:00.000Z",
-      "sourceCountry": "India",
-      "image": "/news/747798cdc1b7e7f8.webp",
-      "original": "Zelenskiy says he would be willing to step down if Russia ends the war",
-      "title": {
-        "uk": "Зеленський заявив, що готовий піти у відставку, якщо Росія припинить війну",
-        "en": "Zelensky says he would be willing to step down if Russia ends the war",
-        "ru": "Зеленский заявил, что готов уйти в отставку, если Россия завершит войну"
-      }
-    },
-    {
-      "url": "https://www.wral.com/news/ap/1c181-russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/",
-      "domain": "wral.com",
-      "seenAt": "2026-12-20T17:45:00.000Z",
+      "url": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
+      "domain": "foreignpolicy.com",
+      "seenAt": "2026-12-21T23:15:00.000Z",
       "sourceCountry": "United States",
-      "image": "/news/1cb24a20272b8ae5.webp",
-      "original": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
+      "image": "/news/4216a16fcd53cb87.webp",
+      "original": "Ukraine Takes Down Putin Bridge to Crimea With Missiles",
       "title": {
-        "uk": "Росія вбила 4 людей в Україні, поки Київ атакував Керченський міст у Криму 200 дронами та ракетами",
-        "en": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
-        "ru": "Россия убила 4 человека в Украине, пока Киев атаковал Керченский мост в Крыму 200 дронами и ракетами"
+        "uk": "Україна знищила міст Путіна до Криму ракетами",
+        "en": "Ukraine takes down Putin's bridge to Crimea with missiles",
+        "ru": "Украина разрушила мост Путина в Крым ракетами"
       }
     },
     {
-      "url": "https://news.bigmir.net/ua/ukraine/10483223-1002-ukrayintsi-vdoma-najbilshij-obmin-polonenimi",
-      "domain": "news.bigmir.net",
-      "seenAt": "2026-12-17T10:00:00.000Z",
+      "url": "http://www.reflector.com/news/national/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_82781c85-ceee-5260-b7c3-09fb0e595a93.html",
+      "domain": "reflector.com",
+      "seenAt": "2026-12-22T18:15:00.000Z",
       "sourceCountry": "United States",
-      "original": "1002 українці вдома . Найбільший обмін полоненими",
+      "image": "/news/5a254d98bdaaecf7.webp",
+      "original": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
       "title": {
-        "uk": "1002 українці вдома: найбільший обмін полоненими",
-        "en": "1,002 Ukrainians home: the largest prisoner exchange",
-        "ru": "1002 украинца дома: крупнейший обмен военнопленными"
+        "uk": "Зеленський заявив про перший успішний удар по російській цілі українською балістичною ракетою",
+        "en": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+        "ru": "Зеленский заявил о первом успешном ударе по российской цели украинской баллистической ракетой"
       }
     },
     {
-      "url": "https://forsal.pl/swiat/bezpieczenstwo/artykuly/11420959,cia-ostrzega-przed-zamiarami-rosji-mozliwy-atak-na-jeden-z-krajow-nato.html",
-      "domain": "forsal.pl",
-      "seenAt": "2026-12-21T13:15:00.000Z",
-      "sourceCountry": "Poland",
-      "image": "/news/0d6a631c002981b9.webp",
-      "original": "CIA ostrzega przed zamiarami Rosji . Możliwy atak na jeden z krajów NATO",
-      "title": {
-        "uk": "ЦРУ попереджає про наміри Росії: можливий напад на одну з країн НАТО",
-        "en": "CIA warns of Russia's intentions: possible attack on a NATO member state",
-        "ru": "ЦРУ предупреждает о намерениях России: возможное нападение на одну из стран НАТО"
-      }
-    },
-    {
-      "url": "https://h.ua/2026/12/20/senat-ssha-ne-uhvalyv-oboronnyi-zakonoproiekt-dopomoha-ukraini",
-      "domain": "h.ua",
-      "seenAt": "2026-12-20T17:45:00.000Z",
+      "url": "https://tsn.ua/ukrayina/myr-v-ukrayini-navesni-merts-dav-prohnoz-shchodo-zakinchennia-viyny-v-ukrayini-ta-nazvav-mozlyvi-daty-3249923.html",
+      "domain": "tsn.ua",
+      "seenAt": "2026-12-22T06:30:00.000Z",
       "sourceCountry": "Ukraine",
-      "original": "Сенат США не ухвалив NDAA : 56 голосів замість 60 · h . ua",
+      "image": "/news/ca2a76cfcf8a2d9d.webp",
+      "original": "Мерц дав прогноз щодо закінчення війни в Україні та назвав можливі дати Укрaїнa",
       "title": {
-        "uk": "Сенат США не ухвалив NDAA: 56 голосів замість 60",
-        "en": "US Senate fails to pass NDAA: 56 votes instead of 60 required",
-        "ru": "Сенат США не принял NDAA: 56 голосов вместо необходимых 60"
+        "uk": "Мерц дав прогноз щодо закінчення війни в Україні та назвав можливі дати",
+        "en": "Merz gave a forecast on when the war in Ukraine will end and named possible dates",
+        "ru": "Мерц дал прогноз об окончании войны в Украине и назвал возможные даты"
+      }
+    },
+    {
+      "url": "https://news.liga.net/war/news/frantsiya-gotovit-proizvodstvo-perehvatchikov-v-ukraine-no-ee-armiya-ne-budet-uchastvovat-v-voine",
+      "domain": "news.liga.net",
+      "seenAt": "2026-12-23T14:30:00.000Z",
+      "sourceCountry": "Ukraine",
+      "original": "Франция не будет отправлять военных в Украину – Вотрен | Новости Украины",
+      "title": {
+        "uk": "Франція не направлятиме військових в Україну — Вотрен",
+        "en": "France will not send troops to Ukraine — Vautrin",
+        "ru": "Франция не будет отправлять военных в Украину — Вотрен"
       }
     },
     {
@@ -98,35 +99,34 @@
       "image": "/news/983f9499a1856a57.webp",
       "original": "Putin  Novichok  spook unit in frame for Serbia explosives factory blast that killed 17 and injured 1 , 700",
       "title": {
-        "uk": "Підрозділ Путіна «Новачок» підозрюється у вибуху на сербському заводі вибухівки, де загинули 17 осіб і постраждали 1700",
-        "en": "Putin's 'Novichok' spy unit suspected in Serbia explosives factory blast that killed 17 and injured 1,700",
-        "ru": "Разведывательное подразделение Путина «Новичок» подозревается во взрыве на заводе взрывчатки в Сербии, унёсшем 17 жизней и ранившем 1700 человек"
+        "uk": "Підрозділ «Новічок» Путіна підозрюється у вибуху на сербському заводі вибухівки, що забрав 17 життів і поранив 1 700 осіб",
+        "en": "Putin's 'Novichok' spook unit in frame for Serbia explosives factory blast that killed 17 and injured 1,700",
+        "ru": "Подразделение «Новичок» Путина подозревается во взрыве на сербском заводе взрывчатки, унёсшем 17 жизней и ранившем 1 700 человек"
       }
     },
     {
-      "url": "https://www.idnes.cz/zpravy/zahranicni/jsou-americane-stale-spojenci-evropane-jim-taji-cast-informaci-o-ukrajine.A261221_095502_zahranicni_kha",
+      "url": "https://gordonua.com/ukr/section-worldnews/news-hlava-sluzhby-zovnishnoyi-rozvidky-rf-pryhrozyv-moldovi-ta-virmeniyi-doleyu-ukrayiny-21-12-2026.html",
+      "domain": "gordonua.com",
+      "seenAt": "2026-12-21T23:30:00.000Z",
+      "sourceCountry": "Ukraine",
+      "original": "Голова Служби зовнішньої розвідки РФ пригрозив Молдові й Вірменії долею України",
+      "title": {
+        "uk": "Голова Служби зовнішньої розвідки РФ пригрозив Молдові й Вірменії долею України",
+        "en": "Head of Russia's Foreign Intelligence Service threatened Moldova and Armenia with Ukraine's fate",
+        "ru": "Глава Службы внешней разведки РФ пригрозил Молдове и Армении судьбой Украины"
+      }
+    },
+    {
+      "url": "https://www.idnes.cz/zpravy/zahranicni/polsko-zmarilo-utok-na-sklad-v-gdansku-vini-z-nej-ruskou-gru.A261221_110701_zahranicni_ijan",
       "domain": "idnes.cz",
       "seenAt": "2026-12-21T13:15:00.000Z",
       "sourceCountry": "Czech Republic",
-      "image": "/news/cfcccf7a52a7bdf0.webp",
-      "original": "Evropané se bojí úniku k Putinovi . Američanům tají informace",
+      "image": "/news/53aa8ffaa2dd7530.webp",
+      "original": "Polsko zmařilo útok na sklad v Gdaňsku , viní z něj ruskou GRU",
       "title": {
-        "uk": "Європейці бояться витоку до Путіна і приховують інформацію від американців",
-        "en": "Europeans fear leaks to Putin and hide information from Americans",
-        "ru": "Европейцы боятся утечек к Путину и скрывают информацию от американцев"
-      }
-    },
-    {
-      "url": "https://online-news.it/ucraina-zaluzhny-presenta-le-dimissioni-da-ambasciatore-a-londra-si-riapre-il-dibattito-sul-suo-futuro-politico/",
-      "domain": "online-news.it",
-      "seenAt": "2026-12-19T01:00:00.000Z",
-      "sourceCountry": "Italy",
-      "image": "/news/006adf1eded93861.webp",
-      "original": "Ucraina , Zaluzhny presenta le dimissioni da ambasciatore a Londra : si riapre il dibattito sul suo futuro politico",
-      "title": {
-        "uk": "Залужний подає у відставку з посади посла в Лондоні: відновилися дискусії про його політичне майбутнє",
-        "en": "Zaluzhny submits resignation as ambassador to London, debate over his political future reopens",
-        "ru": "Залужный подаёт в отставку с поста посла в Лондоне, возобновились дискуссии о его политическом будущем"
+        "uk": "Польща зірвала атаку на склад у Гданську та звинуватила в ній російське ГРУ",
+        "en": "Poland foiled an attack on a warehouse in Gdansk, blaming Russia's GRU",
+        "ru": "Польша сорвала нападение на склад в Гданьске и обвинила в нём российское ГРУ"
       }
     }
   ]
