@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "source": "gdelt",
   "articles": [
     {
@@ -10,34 +10,35 @@
       "image": "/news/d39878874d2943ff.webp",
       "original": "Ukraine - Russia war latest : Moscow launches massive ballistic barrage hours before Christmas ceasefire",
       "title": {
-        "uk": "Останні новини про війну Україна–Росія: Москва завдала масованого балістичного удару за кілька годин до різдвяного перемир'я",
+        "uk": "Війна між Україною та Росією: Москва завдала масованого балістичного удару за кілька годин до різдвяного перемир'я",
         "en": "Ukraine-Russia war latest: Moscow launches massive ballistic barrage hours before Christmas ceasefire",
-        "ru": "Последние новости войны Украина–Россия: Москва нанесла массированный баллистический удар за несколько часов до рождественского перемирия"
+        "ru": "Война между Украиной и Россией: Москва нанесла массированный баллистический удар за несколько часов до рождественского перемирия"
       }
     },
     {
-      "url": "https://gordonua.com/ukr/section-worldnews/news-kushner-vyidvynul-evrope-ultymatum-sdelka-s-rf-yly-ssha-ne-dadut-harantyy-bezopasnosty-ukrayne-22-12-2026.html",
-      "domain": "gordonua.com",
+      "url": "https://www.kristeligt-dagblad.dk/udland/trump-forventer-overholdelse-af-vaabenhvile-mellem-ukraine-og-rusland",
+      "domain": "kristeligt-dagblad.dk",
+      "seenAt": "2026-12-24T01:15:00.000Z",
+      "sourceCountry": "Denmark",
+      "image": "/news/7f6600dd704d1ed2.webp",
+      "original": "Trump forventer overholdelse af våbenhvile mellem Ukraine og Rusland",
+      "title": {
+        "uk": "Трамп очікує дотримання перемир'я між Україною та Росією",
+        "en": "Trump expects compliance with the ceasefire between Ukraine and Russia",
+        "ru": "Трамп ожидает соблюдения перемирия между Украиной и Россией"
+      }
+    },
+    {
+      "url": "https://interfax.com.ua/news/general/1255938.html",
+      "domain": "interfax.com.ua",
       "seenAt": "2026-12-21T23:30:00.000Z",
       "sourceCountry": "Ukraine",
-      "original": "Кушнер висунув Європі ультиматум : угода з РФ , інакше США не нададуть гарантії безпеки Україні",
+      "image": "/news/80ef1a5e1c4b9310.webp",
+      "original": "США заявили Європі , що не розглядатимуть захист України без угоди з РФ щодо безпеки – ЗМІ",
       "title": {
-        "uk": "Кушнер висунув Європі ультиматум: угода з РФ, інакше США не нададуть гарантії безпеки Україні",
-        "en": "Kushner issued Europe an ultimatum: deal with Russia or the US won't provide Ukraine with security guarantees",
-        "ru": "Кушнер выдвинул Европе ультиматум: сделка с РФ, иначе США не предоставят Украине гарантии безопасности"
-      }
-    },
-    {
-      "url": "https://www.ukrinform.ua/rubric-polytics/4197168-rubio-vvazae-so-rosia-ta-ukraina-poki-ne-gotovi-uklasti-ugodu-pro-zaversenna-vijni.html",
-      "domain": "ukrinform.ua",
-      "seenAt": "2026-12-20T12:15:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/88fe2ce8b727e48c.webp",
-      "original": "Рубіо вважає , що Росія та Україна поки не готові укласти угоду про завершення війни",
-      "title": {
-        "uk": "Рубіо вважає, що Росія та Україна поки не готові укласти угоду про завершення війни",
-        "en": "Rubio believes Russia and Ukraine are not yet ready to conclude a deal to end the war",
-        "ru": "Рубио считает, что Россия и Украина пока не готовы заключить соглашение об окончании войны"
+        "uk": "США заявили Європі, що не розглядатимуть захист України без угоди з РФ щодо безпеки — ЗМІ",
+        "en": "US told Europe it will not consider protecting Ukraine without a security deal with Russia — media",
+        "ru": "США заявили Европе, что не будут рассматривать защиту Украины без соглашения с Россией о безопасности — СМИ"
       }
     },
     {
@@ -48,9 +49,9 @@
       "image": "/news/4216a16fcd53cb87.webp",
       "original": "Ukraine Takes Down Putin Bridge to Crimea With Missiles",
       "title": {
-        "uk": "Україна знищила міст Путіна до Криму ракетами",
-        "en": "Ukraine takes down Putin's bridge to Crimea with missiles",
-        "ru": "Украина разрушила мост Путина в Крым ракетами"
+        "uk": "Україна вдарила ракетами по Кримському мосту",
+        "en": "Ukraine takes down the Crimea bridge with missiles",
+        "ru": "Украина нанесла ракетный удар по Крымскому мосту"
       }
     },
     {
@@ -61,72 +62,74 @@
       "image": "/news/5a254d98bdaaecf7.webp",
       "original": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
       "title": {
-        "uk": "Зеленський заявив про перший успішний удар по російській цілі українською балістичною ракетою",
-        "en": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-        "ru": "Зеленский заявил о первом успешном ударе по российской цели украинской баллистической ракетой"
+        "uk": "Зеленський заявив про перший успішний удар по цілі в Росії українською балістичною ракетою",
+        "en": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+        "ru": "Зеленский заявил о первом успешном ударе по цели в России с применением украинской баллистической ракеты"
       }
     },
     {
-      "url": "https://tsn.ua/ukrayina/myr-v-ukrayini-navesni-merts-dav-prohnoz-shchodo-zakinchennia-viyny-v-ukrayini-ta-nazvav-mozlyvi-daty-3249923.html",
-      "domain": "tsn.ua",
-      "seenAt": "2026-12-22T06:30:00.000Z",
+      "url": "https://zn.ua/ukr/europe/finski-vinishchuvachi-zbili-nevidomij-objekt-jakij-zaletiv-iz-teritoriji-rosiji-ap.html",
+      "domain": "zn.ua",
+      "seenAt": "2026-12-24T01:15:00.000Z",
       "sourceCountry": "Ukraine",
-      "image": "/news/ca2a76cfcf8a2d9d.webp",
-      "original": "Мерц дав прогноз щодо закінчення війни в Україні та назвав можливі дати Укрaїнa",
+      "image": "/news/31ec65327abecc7d.webp",
+      "original": "Фінляндія збила невідомий об  єкт - він залетів із території Росії",
       "title": {
-        "uk": "Мерц дав прогноз щодо закінчення війни в Україні та назвав можливі дати",
-        "en": "Merz gave a forecast on when the war in Ukraine will end and named possible dates",
-        "ru": "Мерц дал прогноз об окончании войны в Украине и назвал возможные даты"
+        "uk": "Фінляндія збила невідомий об'єкт, що залетів із території Росії",
+        "en": "Finland shot down an unknown object that crossed from Russian territory",
+        "ru": "Финляндия сбила неизвестный объект, залетевший с территории России"
       }
     },
     {
-      "url": "https://news.liga.net/war/news/frantsiya-gotovit-proizvodstvo-perehvatchikov-v-ukraine-no-ee-armiya-ne-budet-uchastvovat-v-voine",
-      "domain": "news.liga.net",
-      "seenAt": "2026-12-23T14:30:00.000Z",
-      "sourceCountry": "Ukraine",
-      "original": "Франция не будет отправлять военных в Украину – Вотрен | Новости Украины",
+      "url": "https://www.tagesanzeiger.ch/geheimdienste-vermuten-russische-sabotage-bei-explosionen-992163940863",
+      "domain": "tagesanzeiger.ch",
+      "seenAt": "2026-12-24T01:15:00.000Z",
+      "sourceCountry": "Switzerland",
+      "image": "/news/ae92cacc3f3cef16.webp",
+      "original": "Serbien : Geheimdienste vermuten russische Sabotage",
       "title": {
-        "uk": "Франція не направлятиме військових в Україну — Вотрен",
-        "en": "France will not send troops to Ukraine — Vautrin",
-        "ru": "Франция не будет отправлять военных в Украину — Вотрен"
+        "uk": "Сербія: спецслужби підозрюють російський саботаж",
+        "en": "Serbia: intelligence agencies suspect Russian sabotage",
+        "ru": "Сербия: спецслужбы подозревают российский саботаж"
       }
     },
     {
-      "url": "https://www.mirror.co.uk/news/world-news/russia-gru-moscow-ukraine-serbia-37998894",
-      "domain": "mirror.co.uk",
-      "seenAt": "2026-12-21T13:15:00.000Z",
-      "sourceCountry": "United Kingdom",
-      "image": "/news/983f9499a1856a57.webp",
-      "original": "Putin  Novichok  spook unit in frame for Serbia explosives factory blast that killed 17 and injured 1 , 700",
+      "url": "https://www.schwaebische.de/politik/merz-vielleicht-im-fruehjahr-chance-auf-frieden-in-ukraine-5104066",
+      "domain": "schwaebische.de",
+      "seenAt": "2026-12-22T04:00:00.000Z",
+      "sourceCountry": "Germany",
+      "image": "/news/8bb1199126a1268c.webp",
+      "original": "Merz : Vielleicht im Frühjahr Chance auf Frieden in Ukraine",
       "title": {
-        "uk": "Підрозділ «Новічок» Путіна підозрюється у вибуху на сербському заводі вибухівки, що забрав 17 життів і поранив 1 700 осіб",
-        "en": "Putin's 'Novichok' spook unit in frame for Serbia explosives factory blast that killed 17 and injured 1,700",
-        "ru": "Подразделение «Новичок» Путина подозревается во взрыве на сербском заводе взрывчатки, унёсшем 17 жизней и ранившем 1 700 человек"
+        "uk": "Мерц: можливо, навесні з'явиться шанс на мир в Україні",
+        "en": "Merz: perhaps a chance for peace in Ukraine in spring",
+        "ru": "Мерц: возможно, весной появится шанс на мир в Украине"
       }
     },
     {
-      "url": "https://gordonua.com/ukr/section-worldnews/news-hlava-sluzhby-zovnishnoyi-rozvidky-rf-pryhrozyv-moldovi-ta-virmeniyi-doleyu-ukrayiny-21-12-2026.html",
-      "domain": "gordonua.com",
-      "seenAt": "2026-12-21T23:30:00.000Z",
-      "sourceCountry": "Ukraine",
-      "original": "Голова Служби зовнішньої розвідки РФ пригрозив Молдові й Вірменії долею України",
+      "url": "https://www.illawarramercury.com.au/story/9413900/spacex-slowed-starlink-in-ukraine-over-unauthorised-use/",
+      "domain": "illawarramercury.com.au",
+      "seenAt": "2026-12-24T01:15:00.000Z",
+      "sourceCountry": "Australia",
+      "image": "/news/363b25b63da997a7.webp",
+      "original": "SpaceX slowed Starlink in Ukraine over unauthorised use",
       "title": {
-        "uk": "Голова Служби зовнішньої розвідки РФ пригрозив Молдові й Вірменії долею України",
-        "en": "Head of Russia's Foreign Intelligence Service threatened Moldova and Armenia with Ukraine's fate",
-        "ru": "Глава Службы внешней разведки РФ пригрозил Молдове и Армении судьбой Украины"
+        "uk": "SpaceX обмежила швидкість Starlink в Україні через несанкціоноване використання",
+        "en": "SpaceX slowed Starlink in Ukraine over unauthorised use",
+        "ru": "SpaceX снизила скорость Starlink в Украине из-за несанкционированного использования"
       }
     },
     {
-      "url": "https://www.idnes.cz/zpravy/zahranicni/polsko-zmarilo-utok-na-sklad-v-gdansku-vini-z-nej-ruskou-gru.A261221_110701_zahranicni_ijan",
-      "domain": "idnes.cz",
-      "seenAt": "2026-12-21T13:15:00.000Z",
-      "sourceCountry": "Czech Republic",
-      "image": "/news/53aa8ffaa2dd7530.webp",
-      "original": "Polsko zmařilo útok na sklad v Gdaňsku , viní z něj ruskou GRU",
+      "url": "https://www.marinelink.com/news/russian-oil-revenue-set-drop-lowest-545326",
+      "domain": "marinelink.com",
+      "seenAt": "2026-12-23T21:15:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/3bf9f295c0ffa471.webp",
+      "original": "Russian Oil Revenue Set To Drop By 6 %, Lowest Since",
       "title": {
-        "uk": "Польща зірвала атаку на склад у Гданську та звинуватила в ній російське ГРУ",
-        "en": "Poland foiled an attack on a warehouse in Gdansk, blaming Russia's GRU",
-        "ru": "Польша сорвала нападение на склад в Гданьске и обвинила в нём российское ГРУ"
+        "uk": "Доходи Росії від нафти впадуть на 6% — найнижчий показник за останні роки",
+        "en": "Russian oil revenue set to drop by 6%, lowest in years",
+        "ru": "Доходы России от нефти упадут на 6% — наименьший показатель за последние годы"
       }
     }
   ]
