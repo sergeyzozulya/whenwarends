@@ -1,44 +1,107 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-26",
   "source": "gdelt",
   "articles": [
     {
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-truce-strikes-b3107395.html",
-      "domain": "independent.co.uk",
-      "seenAt": "2026-12-23T14:30:00.000Z",
-      "sourceCountry": "United Kingdom",
-      "image": "/news/d39878874d2943ff.webp",
-      "original": "Ukraine - Russia war latest : Moscow launches massive ballistic barrage hours before Christmas ceasefire",
+      "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+      "domain": "kcci.com",
+      "seenAt": "2026-12-26T06:30:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/b0481f2fa11fa590.webp",
+      "original": "Russian missiles pummel Ukraine as Christmas truce ends",
       "title": {
-        "uk": "Війна між Україною та Росією: Москва завдала масованого балістичного удару за кілька годин до різдвяного перемир'я",
-        "en": "Ukraine-Russia war latest: Moscow launches massive ballistic barrage hours before Christmas ceasefire",
-        "ru": "Война между Украиной и Россией: Москва нанесла массированный баллистический удар за несколько часов до рождественского перемирия"
+        "uk": "Росія завдала ракетних ударів по Україні після закінчення різдвяного перемир'я",
+        "en": "Russian missiles pummel Ukraine as Christmas truce ends",
+        "ru": "Россия нанесла ракетные удары по Украине после окончания рождественского перемирия"
       }
     },
     {
-      "url": "https://www.kristeligt-dagblad.dk/udland/trump-forventer-overholdelse-af-vaabenhvile-mellem-ukraine-og-rusland",
-      "domain": "kristeligt-dagblad.dk",
-      "seenAt": "2026-12-24T01:15:00.000Z",
-      "sourceCountry": "Denmark",
-      "image": "/news/7f6600dd704d1ed2.webp",
-      "original": "Trump forventer overholdelse af våbenhvile mellem Ukraine og Rusland",
-      "title": {
-        "uk": "Трамп очікує дотримання перемир'я між Україною та Росією",
-        "en": "Trump expects compliance with the ceasefire between Ukraine and Russia",
-        "ru": "Трамп ожидает соблюдения перемирия между Украиной и Россией"
-      }
-    },
-    {
-      "url": "https://interfax.com.ua/news/general/1255938.html",
-      "domain": "interfax.com.ua",
-      "seenAt": "2026-12-21T23:30:00.000Z",
+      "url": "https://vlasti.net/news/368925",
+      "domain": "vlasti.net",
+      "seenAt": "2026-12-26T06:30:00.000Z",
       "sourceCountry": "Ukraine",
-      "image": "/news/80ef1a5e1c4b9310.webp",
-      "original": "США заявили Європі , що не розглядатимуть захист України без угоди з РФ щодо безпеки – ЗМІ",
+      "original": "Понад 6 тисяч ударів дронами та 129 штурмів : Генштаб підбив підсумки 48 - годинного перемир  я / vlasti . net",
       "title": {
-        "uk": "США заявили Європі, що не розглядатимуть захист України без угоди з РФ щодо безпеки — ЗМІ",
-        "en": "US told Europe it will not consider protecting Ukraine without a security deal with Russia — media",
-        "ru": "США заявили Европе, что не будут рассматривать защиту Украины без соглашения с Россией о безопасности — СМИ"
+        "uk": "Понад 6 тисяч ударів дронами та 129 штурмів: Генштаб підбив підсумки 48-годинного перемир'я",
+        "en": "Over 6,000 drone strikes and 129 assaults: General Staff summarises 48-hour ceasefire",
+        "ru": "Более 6 тысяч ударов дронами и 129 штурмов: Генштаб подвёл итоги 48-часового перемирия"
+      }
+    },
+    {
+      "url": "https://www.clickorlando.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
+      "domain": "clickorlando.com",
+      "seenAt": "2026-12-25T12:00:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/d6481202e1c1ead4.webp",
+      "original": "Finnish president says downed object was likely a Russian cruise missile",
+      "title": {
+        "uk": "Президент Фінляндії заявив, що збитий об'єкт, імовірно, був російською крилатою ракетою",
+        "en": "Finnish president says downed object was likely a Russian cruise missile",
+        "ru": "Президент Финляндии заявил, что сбитый объект, вероятно, был российской крылатой ракетой"
+      }
+    },
+    {
+      "url": "https://www.kcci.com/article/trump-questions-suspected-russian-sabotage-serbia-blasts/74795019",
+      "domain": "kcci.com",
+      "seenAt": "2026-12-26T06:30:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/903f63777a70ac47.webp",
+      "original": "Trump questions suspected Russian sabotage behind Serbia blasts",
+      "title": {
+        "uk": "Трамп поставив під сумнів причетність Росії до вибухів на заводі в Сербії",
+        "en": "Trump questions suspected Russian sabotage behind Serbia blasts",
+        "ru": "Трамп усомнился в причастности России к взрывам на заводе в Сербии"
+      }
+    },
+    {
+      "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926",
+      "domain": "dw.com",
+      "seenAt": "2026-12-25T10:15:00.000Z",
+      "sourceCountry": "Germany",
+      "image": "/news/b955e156f268be17.webp",
+      "original": "Christmas ceasefire largely holding despite minor violations",
+      "title": {
+        "uk": "Різдвяне перемир'я здебільшого дотримується, попри незначні порушення",
+        "en": "Christmas ceasefire largely holding despite minor violations",
+        "ru": "Рождественское перемирие в основном соблюдается, несмотря на незначительные нарушения"
+      }
+    },
+    {
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45682011-belgia-przekazuje-ukrainie-10-mysliwcow-f-16-kijow-sam-zdecyduje-o-ich-wykorzystaniu",
+      "domain": "rp.pl",
+      "seenAt": "2026-12-24T16:45:00.000Z",
+      "sourceCountry": "Poland",
+      "image": "/news/c143b88ba32a5413.webp",
+      "original": "Belgia przekaże Ukrainie na własność 10 myśliwców F - 16",
+      "title": {
+        "uk": "Бельгія передасть Україні у власність 10 винищувачів F-16",
+        "en": "Belgium to transfer ownership of 10 F-16 fighters to Ukraine",
+        "ru": "Бельгия передаст Украине в собственность 10 истребителей F-16"
+      }
+    },
+    {
+      "url": "https://www.arabnews.com/world/ukraine-receives-251-bodies-in-swap-with-russia-3017672",
+      "domain": "arabnews.com",
+      "seenAt": "2026-12-24T16:00:00.000Z",
+      "sourceCountry": "Saudi Arabia",
+      "original": "Arab News | Ukraine receives 251 bodies in swap with Russia",
+      "title": {
+        "uk": "Україна отримала 251 тіло загиблих у обміні з Росією",
+        "en": "Ukraine receives 251 bodies in swap with Russia",
+        "ru": "Украина получила 251 тело погибших в обмене с Россией"
+      }
+    },
+    {
+      "url": "https://www.wsbradio.com/news/politics/spacex-says/AHM7CPWYLY4FRPGPWREMTLRRGU/",
+      "domain": "wsbradio.com",
+      "seenAt": "2026-12-24T01:15:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/1a7796113c6563f0.webp",
+      "original": "SpaceX says drone warfare use behind restrictions in Ukraine",
+      "title": {
+        "uk": "SpaceX заявила, що обмеження Starlink в Україні пов'язані з використанням у дронових атаках",
+        "en": "SpaceX says drone warfare use behind restrictions in Ukraine",
+        "ru": "SpaceX заявила, что ограничения Starlink на Украине связаны с применением в дроновых атаках"
       }
     },
     {
@@ -49,87 +112,22 @@
       "image": "/news/4216a16fcd53cb87.webp",
       "original": "Ukraine Takes Down Putin Bridge to Crimea With Missiles",
       "title": {
-        "uk": "Україна вдарила ракетами по Кримському мосту",
-        "en": "Ukraine takes down the Crimea bridge with missiles",
-        "ru": "Украина нанесла ракетный удар по Крымскому мосту"
+        "uk": "Україна вдарила ракетами по мосту Путіна до Криму",
+        "en": "Ukraine takes down Putin's bridge to Crimea with missiles",
+        "ru": "Украина нанесла ракетный удар по мосту Путина в Крым"
       }
     },
     {
-      "url": "http://www.reflector.com/news/national/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_82781c85-ceee-5260-b7c3-09fb0e595a93.html",
-      "domain": "reflector.com",
-      "seenAt": "2026-12-22T18:15:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/5a254d98bdaaecf7.webp",
-      "original": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-      "title": {
-        "uk": "Зеленський заявив про перший успішний удар по цілі в Росії українською балістичною ракетою",
-        "en": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-        "ru": "Зеленский заявил о первом успешном ударе по цели в России с применением украинской баллистической ракеты"
-      }
-    },
-    {
-      "url": "https://zn.ua/ukr/europe/finski-vinishchuvachi-zbili-nevidomij-objekt-jakij-zaletiv-iz-teritoriji-rosiji-ap.html",
-      "domain": "zn.ua",
-      "seenAt": "2026-12-24T01:15:00.000Z",
+      "url": "https://uainfo.org/blognews/1798118060-merts-zaklikav-prodovzhiti-rizdvyane-peremir-ya-v-ukrayini.html",
+      "domain": "uainfo.org",
+      "seenAt": "2026-12-24T16:00:00.000Z",
       "sourceCountry": "Ukraine",
-      "image": "/news/31ec65327abecc7d.webp",
-      "original": "Фінляндія збила невідомий об  єкт - він залетів із території Росії",
+      "image": "/news/e10b15f36dec8b51.webp",
+      "original": "Мерц закликав продовжити різдвяне перемир  я в Україні до 8 січня",
       "title": {
-        "uk": "Фінляндія збила невідомий об'єкт, що залетів із території Росії",
-        "en": "Finland shot down an unknown object that crossed from Russian territory",
-        "ru": "Финляндия сбила неизвестный объект, залетевший с территории России"
-      }
-    },
-    {
-      "url": "https://www.tagesanzeiger.ch/geheimdienste-vermuten-russische-sabotage-bei-explosionen-992163940863",
-      "domain": "tagesanzeiger.ch",
-      "seenAt": "2026-12-24T01:15:00.000Z",
-      "sourceCountry": "Switzerland",
-      "image": "/news/ae92cacc3f3cef16.webp",
-      "original": "Serbien : Geheimdienste vermuten russische Sabotage",
-      "title": {
-        "uk": "Сербія: спецслужби підозрюють російський саботаж",
-        "en": "Serbia: intelligence agencies suspect Russian sabotage",
-        "ru": "Сербия: спецслужбы подозревают российский саботаж"
-      }
-    },
-    {
-      "url": "https://www.schwaebische.de/politik/merz-vielleicht-im-fruehjahr-chance-auf-frieden-in-ukraine-5104066",
-      "domain": "schwaebische.de",
-      "seenAt": "2026-12-22T04:00:00.000Z",
-      "sourceCountry": "Germany",
-      "image": "/news/8bb1199126a1268c.webp",
-      "original": "Merz : Vielleicht im Frühjahr Chance auf Frieden in Ukraine",
-      "title": {
-        "uk": "Мерц: можливо, навесні з'явиться шанс на мир в Україні",
-        "en": "Merz: perhaps a chance for peace in Ukraine in spring",
-        "ru": "Мерц: возможно, весной появится шанс на мир в Украине"
-      }
-    },
-    {
-      "url": "https://www.illawarramercury.com.au/story/9413900/spacex-slowed-starlink-in-ukraine-over-unauthorised-use/",
-      "domain": "illawarramercury.com.au",
-      "seenAt": "2026-12-24T01:15:00.000Z",
-      "sourceCountry": "Australia",
-      "image": "/news/363b25b63da997a7.webp",
-      "original": "SpaceX slowed Starlink in Ukraine over unauthorised use",
-      "title": {
-        "uk": "SpaceX обмежила швидкість Starlink в Україні через несанкціоноване використання",
-        "en": "SpaceX slowed Starlink in Ukraine over unauthorised use",
-        "ru": "SpaceX снизила скорость Starlink в Украине из-за несанкционированного использования"
-      }
-    },
-    {
-      "url": "https://www.marinelink.com/news/russian-oil-revenue-set-drop-lowest-545326",
-      "domain": "marinelink.com",
-      "seenAt": "2026-12-23T21:15:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/3bf9f295c0ffa471.webp",
-      "original": "Russian Oil Revenue Set To Drop By 6 %, Lowest Since",
-      "title": {
-        "uk": "Доходи Росії від нафти впадуть на 6% — найнижчий показник за останні роки",
-        "en": "Russian oil revenue set to drop by 6%, lowest in years",
-        "ru": "Доходы России от нефти упадут на 6% — наименьший показатель за последние годы"
+        "uk": "Мерц закликав продовжити різдвяне перемир'я в Україні до 8 січня",
+        "en": "Merz calls to extend the Christmas ceasefire in Ukraine until 8 January",
+        "ru": "Мерц призвал продлить рождественское перемирие на Украине до 8 января"
       }
     }
   ]
