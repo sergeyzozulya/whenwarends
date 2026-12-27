@@ -1,18 +1,70 @@
 {
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-27",
   "source": "gdelt",
   "articles": [
     {
-      "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-      "domain": "kcci.com",
-      "seenAt": "2026-12-26T06:30:00.000Z",
+      "url": "https://www.ksat.com/news/world/2026/12/27/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/",
+      "domain": "ksat.com",
+      "seenAt": "2026-12-27T13:30:00.000Z",
       "sourceCountry": "United States",
-      "image": "/news/b0481f2fa11fa590.webp",
-      "original": "Russian missiles pummel Ukraine as Christmas truce ends",
+      "image": "/news/8911263da1dc6ecc.webp",
+      "original": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
       "title": {
-        "uk": "Росія завдала ракетних ударів по Україні після закінчення різдвяного перемир'я",
-        "en": "Russian missiles pummel Ukraine as Christmas truce ends",
-        "ru": "Россия нанесла ракетные удары по Украине после окончания рождественского перемирия"
+        "uk": "Російські удари вбили 10 людей в Україні, поки європейські країни повідомляють про падіння дронів та вторгнення",
+        "en": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+        "ru": "Российские атаки убили 10 человек в Украине, тогда как европейские страны сообщают о падении дронов и вторжениях"
+      }
+    },
+    {
+      "url": "https://www.clickondetroit.com/news/world/2026/12/27/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says/",
+      "domain": "clickondetroit.com",
+      "seenAt": "2026-12-27T10:45:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/5ceb5d24ff9c735f.webp",
+      "original": "Drone that crashed in southeastern Poland was likely Russian , Polish minister says",
+      "title": {
+        "uk": "Дрон, що впав на південному сході Польщі, імовірно був російським, заявив польський міністр",
+        "en": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+        "ru": "Дрон, упавший на юго-востоке Польши, вероятно, был российским, заявил польский министр"
+      }
+    },
+    {
+      "url": "https://www.dn.pt/internacional/rssia-anuncia-conquista-de-trs-cidades-na-ucrnia-aps-fim-do-cessar-fogo",
+      "domain": "dn.pt",
+      "seenAt": "2026-12-27T12:15:00.000Z",
+      "sourceCountry": "Portugal",
+      "image": "/news/e47207c122883e96.webp",
+      "original": "Rússia anuncia conquista de três cidades na Ucrânia após fim do cessar - fogo",
+      "title": {
+        "uk": "Росія заявила про захоплення трьох населених пунктів в Україні після закінчення перемир'я",
+        "en": "Russia announces capture of three towns in Ukraine after ceasefire ends",
+        "ru": "Россия объявила о захвате трёх населённых пунктов в Украине после окончания перемирия"
+      }
+    },
+    {
+      "url": "https://24tv.ua/analitiki-isw-poperedili-pro-masovani-udari-rosiyi-do-pislya_n3233705",
+      "domain": "24tv.ua",
+      "seenAt": "2026-12-27T05:30:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/11ca5b2b0a38eff3.webp",
+      "original": "Аналітики ISW попередили про масовані удари Росії до і після новорічного перемир  я",
+      "title": {
+        "uk": "Аналітики ISW попередили про масовані удари Росії до і після новорічного перемир'я",
+        "en": "ISW analysts warn of massive Russian strikes before and after New Year ceasefire",
+        "ru": "Аналитики ISW предупредили о массированных ударах России до и после новогоднего перемирия"
+      }
+    },
+    {
+      "url": "https://24tv.ua/peremirya-fronti-rosiya-peregrupovuye-viyska-gotuyetsya-do-novih_n3233807",
+      "domain": "24tv.ua",
+      "seenAt": "2026-12-27T10:00:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/a8cdba0d02604569.webp",
+      "original": "Перемир  я на фронті - Росія перегруповує війська та готується до нових наступів",
+      "title": {
+        "uk": "Перемир'я на фронті: Росія перегруповує війська та готується до нових наступів",
+        "en": "Ceasefire on the front: Russia regroups troops and prepares for new offensives",
+        "ru": "Перемирие на фронте: Россия перегруппировывает войска и готовится к новым наступлениям"
       }
     },
     {
@@ -23,34 +75,8 @@
       "original": "Понад 6 тисяч ударів дронами та 129 штурмів : Генштаб підбив підсумки 48 - годинного перемир  я / vlasti . net",
       "title": {
         "uk": "Понад 6 тисяч ударів дронами та 129 штурмів: Генштаб підбив підсумки 48-годинного перемир'я",
-        "en": "Over 6,000 drone strikes and 129 assaults: General Staff summarises 48-hour ceasefire",
+        "en": "Over 6,000 drone strikes and 129 assaults: General Staff summarizes 48-hour ceasefire",
         "ru": "Более 6 тысяч ударов дронами и 129 штурмов: Генштаб подвёл итоги 48-часового перемирия"
-      }
-    },
-    {
-      "url": "https://www.clickorlando.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
-      "domain": "clickorlando.com",
-      "seenAt": "2026-12-25T12:00:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/d6481202e1c1ead4.webp",
-      "original": "Finnish president says downed object was likely a Russian cruise missile",
-      "title": {
-        "uk": "Президент Фінляндії заявив, що збитий об'єкт, імовірно, був російською крилатою ракетою",
-        "en": "Finnish president says downed object was likely a Russian cruise missile",
-        "ru": "Президент Финляндии заявил, что сбитый объект, вероятно, был российской крылатой ракетой"
-      }
-    },
-    {
-      "url": "https://www.kcci.com/article/trump-questions-suspected-russian-sabotage-serbia-blasts/74795019",
-      "domain": "kcci.com",
-      "seenAt": "2026-12-26T06:30:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/903f63777a70ac47.webp",
-      "original": "Trump questions suspected Russian sabotage behind Serbia blasts",
-      "title": {
-        "uk": "Трамп поставив під сумнів причетність Росії до вибухів на заводі в Сербії",
-        "en": "Trump questions suspected Russian sabotage behind Serbia blasts",
-        "ru": "Трамп усомнился в причастности России к взрывам на заводе в Сербии"
       }
     },
     {
@@ -61,22 +87,35 @@
       "image": "/news/b955e156f268be17.webp",
       "original": "Christmas ceasefire largely holding despite minor violations",
       "title": {
-        "uk": "Різдвяне перемир'я здебільшого дотримується, попри незначні порушення",
+        "uk": "Різдвяне перемир'я здебільшого витримує попри незначні порушення",
         "en": "Christmas ceasefire largely holding despite minor violations",
-        "ru": "Рождественское перемирие в основном соблюдается, несмотря на незначительные нарушения"
+        "ru": "Рождественское перемирие в целом соблюдается, несмотря на незначительные нарушения"
       }
     },
     {
-      "url": "https://www.rp.pl/konflikty-zbrojne/art45682011-belgia-przekazuje-ukrainie-10-mysliwcow-f-16-kijow-sam-zdecyduje-o-ich-wykorzystaniu",
-      "domain": "rp.pl",
-      "seenAt": "2026-12-24T16:45:00.000Z",
-      "sourceCountry": "Poland",
-      "image": "/news/c143b88ba32a5413.webp",
-      "original": "Belgia przekaże Ukrainie na własność 10 myśliwców F - 16",
+      "url": "https://interfax.com.ua/news/general/1255938.html",
+      "domain": "interfax.com.ua",
+      "seenAt": "2026-12-21T23:30:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/80ef1a5e1c4b9310.webp",
+      "original": "США заявили Європі , що не розглядатимуть захист України без угоди з РФ щодо безпеки – ЗМІ",
       "title": {
-        "uk": "Бельгія передасть Україні у власність 10 винищувачів F-16",
-        "en": "Belgium to transfer ownership of 10 F-16 fighters to Ukraine",
-        "ru": "Бельгия передаст Украине в собственность 10 истребителей F-16"
+        "uk": "США заявили Європі, що не розглядатимуть захист України без угоди з РФ щодо безпеки",
+        "en": "US told Europe it will not consider defending Ukraine without a security deal with Russia",
+        "ru": "США заявили Европе, что не будут рассматривать защиту Украины без соглашения с РФ по безопасности"
+      }
+    },
+    {
+      "url": "https://aa.com.tr/en/europe/finland-calls-russia-top-security-threat-says-direct-talks-with-putin-needed/4172110",
+      "domain": "aa.com.tr",
+      "seenAt": "2026-12-26T23:30:00.000Z",
+      "sourceCountry": "Turkey",
+      "image": "/news/00f6a73513a19cc2.webp",
+      "original": "Finland calls Russia top  security threat , says direct talks with Putin needed",
+      "title": {
+        "uk": "Фінляндія назвала Росію головною загрозою безпеці та закликала до прямих переговорів з Путіним",
+        "en": "Finland calls Russia top security threat, says direct talks with Putin needed",
+        "ru": "Финляндия назвала Россию главной угрозой безопасности и заявила о необходимости прямых переговоров с Путиным"
       }
     },
     {
@@ -86,48 +125,9 @@
       "sourceCountry": "Saudi Arabia",
       "original": "Arab News | Ukraine receives 251 bodies in swap with Russia",
       "title": {
-        "uk": "Україна отримала 251 тіло загиблих у обміні з Росією",
+        "uk": "Україна отримала 251 тіло загиблих військових в обміні з Росією",
         "en": "Ukraine receives 251 bodies in swap with Russia",
-        "ru": "Украина получила 251 тело погибших в обмене с Россией"
-      }
-    },
-    {
-      "url": "https://www.wsbradio.com/news/politics/spacex-says/AHM7CPWYLY4FRPGPWREMTLRRGU/",
-      "domain": "wsbradio.com",
-      "seenAt": "2026-12-24T01:15:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/1a7796113c6563f0.webp",
-      "original": "SpaceX says drone warfare use behind restrictions in Ukraine",
-      "title": {
-        "uk": "SpaceX заявила, що обмеження Starlink в Україні пов'язані з використанням у дронових атаках",
-        "en": "SpaceX says drone warfare use behind restrictions in Ukraine",
-        "ru": "SpaceX заявила, что ограничения Starlink на Украине связаны с применением в дроновых атаках"
-      }
-    },
-    {
-      "url": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
-      "domain": "foreignpolicy.com",
-      "seenAt": "2026-12-21T23:15:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/4216a16fcd53cb87.webp",
-      "original": "Ukraine Takes Down Putin Bridge to Crimea With Missiles",
-      "title": {
-        "uk": "Україна вдарила ракетами по мосту Путіна до Криму",
-        "en": "Ukraine takes down Putin's bridge to Crimea with missiles",
-        "ru": "Украина нанесла ракетный удар по мосту Путина в Крым"
-      }
-    },
-    {
-      "url": "https://uainfo.org/blognews/1798118060-merts-zaklikav-prodovzhiti-rizdvyane-peremir-ya-v-ukrayini.html",
-      "domain": "uainfo.org",
-      "seenAt": "2026-12-24T16:00:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/e10b15f36dec8b51.webp",
-      "original": "Мерц закликав продовжити різдвяне перемир  я в Україні до 8 січня",
-      "title": {
-        "uk": "Мерц закликав продовжити різдвяне перемир'я в Україні до 8 січня",
-        "en": "Merz calls to extend the Christmas ceasefire in Ukraine until 8 January",
-        "ru": "Мерц призвал продлить рождественское перемирие на Украине до 8 января"
+        "ru": "Украина получила 251 тело погибших военных в обмене с Россией"
       }
     }
   ]
