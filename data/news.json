@@ -1,57 +1,94 @@
 {
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-29",
   "source": "gdelt",
   "articles": [
     {
-      "url": "https://www.ksat.com/news/world/2026/12/27/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/",
-      "domain": "ksat.com",
-      "seenAt": "2026-12-27T13:30:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/8911263da1dc6ecc.webp",
-      "original": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-      "title": {
-        "uk": "Російські удари вбили 10 людей в Україні, поки європейські країни повідомляють про падіння дронів та вторгнення",
-        "en": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-        "ru": "Российские атаки убили 10 человек в Украине, тогда как европейские страны сообщают о падении дронов и вторжениях"
-      }
-    },
-    {
-      "url": "https://www.clickondetroit.com/news/world/2026/12/27/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says/",
-      "domain": "clickondetroit.com",
-      "seenAt": "2026-12-27T10:45:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/5ceb5d24ff9c735f.webp",
-      "original": "Drone that crashed in southeastern Poland was likely Russian , Polish minister says",
-      "title": {
-        "uk": "Дрон, що впав на південному сході Польщі, імовірно був російським, заявив польський міністр",
-        "en": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-        "ru": "Дрон, упавший на юго-востоке Польши, вероятно, был российским, заявил польский министр"
-      }
-    },
-    {
-      "url": "https://www.dn.pt/internacional/rssia-anuncia-conquista-de-trs-cidades-na-ucrnia-aps-fim-do-cessar-fogo",
-      "domain": "dn.pt",
-      "seenAt": "2026-12-27T12:15:00.000Z",
-      "sourceCountry": "Portugal",
-      "image": "/news/e47207c122883e96.webp",
-      "original": "Rússia anuncia conquista de três cidades na Ucrânia após fim do cessar - fogo",
-      "title": {
-        "uk": "Росія заявила про захоплення трьох населених пунктів в Україні після закінчення перемир'я",
-        "en": "Russia announces capture of three towns in Ukraine after ceasefire ends",
-        "ru": "Россия объявила о захвате трёх населённых пунктов в Украине после окончания перемирия"
-      }
-    },
-    {
-      "url": "https://24tv.ua/analitiki-isw-poperedili-pro-masovani-udari-rosiyi-do-pislya_n3233705",
-      "domain": "24tv.ua",
-      "seenAt": "2026-12-27T05:30:00.000Z",
+      "url": "https://tsn.ua/svit/u-putina-zalyshyvsia-lyshe-odyn-variant-zakinchyty-viynu-ale-u-kremli-vysunuly-novi-ultymatumy-shcho-zamyslyly-3255031.html",
+      "domain": "tsn.ua",
+      "seenAt": "2026-12-29T06:00:00.000Z",
       "sourceCountry": "Ukraine",
-      "image": "/news/11ca5b2b0a38eff3.webp",
-      "original": "Аналітики ISW попередили про масовані удари Росії до і після новорічного перемир  я",
+      "image": "/news/13a686d3d4da6b91.webp",
+      "original": "Коли закінчиться війна в Україні – Москва відкинула пропозиції Зеленського і висунула свій ультиматум Світ",
       "title": {
-        "uk": "Аналітики ISW попередили про масовані удари Росії до і після новорічного перемир'я",
-        "en": "ISW analysts warn of massive Russian strikes before and after New Year ceasefire",
-        "ru": "Аналитики ISW предупредили о массированных ударах России до и после новогоднего перемирия"
+        "uk": "Коли закінчиться війна в Україні — Москва відкинула пропозиції Зеленського і висунула свій ультиматум",
+        "en": "When will the war in Ukraine end — Moscow rejected Zelensky's proposals and issued its own ultimatum",
+        "ru": "Когда закончится война в Украине — Москва отвергла предложения Зеленского и выдвинула свой ультиматум"
+      }
+    },
+    {
+      "url": "https://www.lbc.co.uk/article/russia-permanent-ceasefire-ukraine-5HjdpyF_2/",
+      "domain": "lbc.co.uk",
+      "seenAt": "2026-12-28T11:15:00.000Z",
+      "sourceCountry": "United Kingdom",
+      "original": "Russia wont agree to a permanent ceasefire with Ukraine , warns Kremlin , as strikes continue",
+      "title": {
+        "uk": "Росія не погодиться на постійне припинення вогню з Україною, попереджає Кремль, поки удари тривають",
+        "en": "Russia won't agree to a permanent ceasefire with Ukraine, warns Kremlin, as strikes continue",
+        "ru": "Россия не согласится на постоянное прекращение огня с Украиной, предупреждает Кремль, пока удары продолжаются"
+      }
+    },
+    {
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html",
+      "domain": "independent.co.uk",
+      "seenAt": "2026-12-28T11:15:00.000Z",
+      "sourceCountry": "United Kingdom",
+      "image": "/news/85fa22bd1e41b7c0.webp",
+      "original": "Ukraine - Russia war latest : Kyiv strikes Russian missile plant with own ballistic missiles , says Zelensky",
+      "title": {
+        "uk": "Війна України з Росією: Київ завдав удару по російському ракетному заводу власними балістичними ракетами, заявив Зеленський",
+        "en": "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
+        "ru": "Война Украины с Россией: Киев нанёс удар по российскому ракетному заводу собственными баллистическими ракетами, заявил Зеленский"
+      }
+    },
+    {
+      "url": "https://www.ksat.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/",
+      "domain": "ksat.com",
+      "seenAt": "2026-12-29T13:15:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/6b0903450be48da5.webp",
+      "original": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+      "title": {
+        "uk": "Росія та Україна готуються обміняти 700 військовополонених, тоді як Київ готується до масованого ракетного удару",
+        "en": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+        "ru": "Россия и Украина готовятся обменять 700 военнопленных, пока Киев готовится к масированному ракетному удару"
+      }
+    },
+    {
+      "url": "https://www.kyivpost.com/post/94109",
+      "domain": "kyivpost.com",
+      "seenAt": "2026-12-28T14:00:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/02f19266c0bfb8dd.webp",
+      "original": "New Year Ceasefire Between Ukraine and Russia Set to Begin Dec . 30",
+      "title": {
+        "uk": "Новорічне перемир'я між Україною та Росією має розпочатися 30 грудня",
+        "en": "New Year ceasefire between Ukraine and Russia set to begin Dec. 30",
+        "ru": "Новогоднее перемирие между Украиной и Россией намечено на 30 декабря"
+      }
+    },
+    {
+      "url": "https://www.unian.ua/world/fico-zustrivsya-z-putinim-shcho-govorili-pro-ukrajinu-13605732.html",
+      "domain": "unian.ua",
+      "seenAt": "2026-12-29T08:45:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/d6ba34f71517b02e.webp",
+      "original": "Фіцо зустрівся з Путіним - що говорили про Україну",
+      "title": {
+        "uk": "Фіцо зустрівся з Путіним — що говорили про Україну",
+        "en": "Fico met with Putin — what they discussed about Ukraine",
+        "ru": "Фицо встретился с Путиным — о чём говорили об Украине"
+      }
+    },
+    {
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319",
+      "domain": "cbc.ca",
+      "seenAt": "2026-12-27T21:15:00.000Z",
+      "sourceCountry": "Canada",
+      "original": "Russian attacks kill 12 in Ukraine as drone crashes , incursions reported in neighbouring countries",
+      "title": {
+        "uk": "Російські удари вбили 12 людей в Україні, у сусідніх країнах зафіксовано падіння дронів та вторгнення",
+        "en": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
+        "ru": "Российские удары унесли жизни 12 человек в Украине, в соседних странах зафиксированы падения дронов и вторжения"
       }
     },
     {
@@ -59,75 +96,37 @@
       "domain": "24tv.ua",
       "seenAt": "2026-12-27T10:00:00.000Z",
       "sourceCountry": "Ukraine",
-      "image": "/news/a8cdba0d02604569.webp",
       "original": "Перемир  я на фронті - Росія перегруповує війська та готується до нових наступів",
       "title": {
-        "uk": "Перемир'я на фронті: Росія перегруповує війська та готується до нових наступів",
-        "en": "Ceasefire on the front: Russia regroups troops and prepares for new offensives",
-        "ru": "Перемирие на фронте: Россия перегруппировывает войска и готовится к новым наступлениям"
+        "uk": "Перемир'я на фронті — Росія перегруповує війська та готується до нових наступів",
+        "en": "Ceasefire at the front — Russia regroups troops and prepares for new offensives",
+        "ru": "Перемирие на фронте — Россия перегруппировывает войска и готовится к новым наступлениям"
       }
     },
     {
-      "url": "https://vlasti.net/news/368925",
-      "domain": "vlasti.net",
-      "seenAt": "2026-12-26T06:30:00.000Z",
+      "url": "https://ua.korrespondent.net/ukraine/4940832-rosiia-za-rik-zdiisnyla-ponad-100-dii-proty-nato-i-yes-sybiha",
+      "domain": "ua.korrespondent.net",
+      "seenAt": "2026-12-28T05:45:00.000Z",
       "sourceCountry": "Ukraine",
-      "original": "Понад 6 тисяч ударів дронами та 129 штурмів : Генштаб підбив підсумки 48 - годинного перемир  я / vlasti . net",
+      "image": "/news/4aaa542f7a617f5a.webp",
+      "original": "Росія за рік здійснила понад 100 дій проти НАТО і ЄС - Сибіга",
       "title": {
-        "uk": "Понад 6 тисяч ударів дронами та 129 штурмів: Генштаб підбив підсумки 48-годинного перемир'я",
-        "en": "Over 6,000 drone strikes and 129 assaults: General Staff summarizes 48-hour ceasefire",
-        "ru": "Более 6 тысяч ударов дронами и 129 штурмов: Генштаб подвёл итоги 48-часового перемирия"
+        "uk": "Росія за рік здійснила понад 100 дій проти НАТО і ЄС — Сибіга",
+        "en": "Russia carried out more than 100 actions against NATO and the EU in a year — Sybiha",
+        "ru": "Россия за год совершила более 100 действий против НАТО и ЕС — Сибига"
       }
     },
     {
-      "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926",
-      "domain": "dw.com",
-      "seenAt": "2026-12-25T10:15:00.000Z",
-      "sourceCountry": "Germany",
-      "image": "/news/b955e156f268be17.webp",
-      "original": "Christmas ceasefire largely holding despite minor violations",
-      "title": {
-        "uk": "Різдвяне перемир'я здебільшого витримує попри незначні порушення",
-        "en": "Christmas ceasefire largely holding despite minor violations",
-        "ru": "Рождественское перемирие в целом соблюдается, несмотря на незначительные нарушения"
-      }
-    },
-    {
-      "url": "https://interfax.com.ua/news/general/1255938.html",
-      "domain": "interfax.com.ua",
-      "seenAt": "2026-12-21T23:30:00.000Z",
+      "url": "https://tsn.ua/ukrayina/vony-vkraly-nashi-zyttia-zelenskyy-zrobyv-vidvertu-zaiavu-pro-vidkhid-z-polityky-pislia-viyny-3255559.html",
+      "domain": "tsn.ua",
+      "seenAt": "2026-12-29T14:45:00.000Z",
       "sourceCountry": "Ukraine",
-      "image": "/news/80ef1a5e1c4b9310.webp",
-      "original": "США заявили Європі , що не розглядатимуть захист України без угоди з РФ щодо безпеки – ЗМІ",
+      "image": "/news/2e582f231a4c8378.webp",
+      "original": "Зеленський планує піти з політики після війни : подробиці Укрaїнa",
       "title": {
-        "uk": "США заявили Європі, що не розглядатимуть захист України без угоди з РФ щодо безпеки",
-        "en": "US told Europe it will not consider defending Ukraine without a security deal with Russia",
-        "ru": "США заявили Европе, что не будут рассматривать защиту Украины без соглашения с РФ по безопасности"
-      }
-    },
-    {
-      "url": "https://aa.com.tr/en/europe/finland-calls-russia-top-security-threat-says-direct-talks-with-putin-needed/4172110",
-      "domain": "aa.com.tr",
-      "seenAt": "2026-12-26T23:30:00.000Z",
-      "sourceCountry": "Turkey",
-      "image": "/news/00f6a73513a19cc2.webp",
-      "original": "Finland calls Russia top  security threat , says direct talks with Putin needed",
-      "title": {
-        "uk": "Фінляндія назвала Росію головною загрозою безпеці та закликала до прямих переговорів з Путіним",
-        "en": "Finland calls Russia top security threat, says direct talks with Putin needed",
-        "ru": "Финляндия назвала Россию главной угрозой безопасности и заявила о необходимости прямых переговоров с Путиным"
-      }
-    },
-    {
-      "url": "https://www.arabnews.com/world/ukraine-receives-251-bodies-in-swap-with-russia-3017672",
-      "domain": "arabnews.com",
-      "seenAt": "2026-12-24T16:00:00.000Z",
-      "sourceCountry": "Saudi Arabia",
-      "original": "Arab News | Ukraine receives 251 bodies in swap with Russia",
-      "title": {
-        "uk": "Україна отримала 251 тіло загиблих військових в обміні з Росією",
-        "en": "Ukraine receives 251 bodies in swap with Russia",
-        "ru": "Украина получила 251 тело погибших военных в обмене с Россией"
+        "uk": "Зеленський планує піти з політики після війни: подробиці",
+        "en": "Zelensky plans to leave politics after the war: details",
+        "ru": "Зеленский планирует уйти из политики после войны: подробности"
       }
     }
   ]

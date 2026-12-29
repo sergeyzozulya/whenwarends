@@ -195,7 +195,7 @@
     "current_price": 0.45944813646637495,
     "liquidity_usd": null,
     "liquidity_mana": 452,
-    "last_updated": "2026-12-28T18:47:13.036Z"
+    "last_updated": "2026-12-29T16:19:55.913Z"
   },
   {
     "market_id": "polymarket:2243897",
@@ -215,9 +215,9 @@
     "resolution_date": "2026-12-31T00:00:00.000Z",
     "category": "war_end",
     "current_price": 0.0035,
-    "liquidity_usd": 74676.48338,
+    "liquidity_usd": 81745.81971,
     "liquidity_mana": null,
-    "last_updated": "2026-12-28T18:47:12.232Z"
+    "last_updated": "2026-12-29T16:19:55.761Z"
   },
   {
     "market_id": "polymarket:2264328",
@@ -225,10 +225,10 @@
     "question": "Russia x Ukraine ceasefire by December 31, 2026?",
     "resolution_date": "2026-12-31T00:00:00.000Z",
     "category": "war_end",
-    "current_price": 0.005,
-    "liquidity_usd": 107985.44852626,
+    "current_price": 0.007,
+    "liquidity_usd": 211482.481013734,
     "liquidity_mana": null,
-    "last_updated": "2026-12-28T18:47:12.232Z"
+    "last_updated": "2026-12-29T16:19:55.761Z"
   },
   {
     "market_id": "manifold:EzZLpOlLCg",
@@ -250,7 +250,7 @@
     "current_price": 0.014866503466105376,
     "liquidity_usd": null,
     "liquidity_mana": 100,
-    "last_updated": "2026-12-28T18:47:13.036Z"
+    "last_updated": "2026-12-29T16:19:55.913Z"
   },
   {
     "market_id": "polymarket:6947944",
@@ -338,7 +338,7 @@
     "current_price": 0.02709444067075704,
     "liquidity_usd": null,
     "liquidity_mana": 1005,
-    "last_updated": "2026-12-28T18:47:13.036Z"
+    "last_updated": "2026-12-29T16:19:55.913Z"
   },
   {
     "market_id": "polymarket:4338144",
@@ -369,9 +369,9 @@
     "resolution_date": "2027-03-31T00:00:00.000Z",
     "category": "war_end",
     "current_price": 0.105,
-    "liquidity_usd": 123850.01345865,
+    "liquidity_usd": 274455.45868748,
     "liquidity_mana": null,
-    "last_updated": "2026-12-28T18:47:12.232Z"
+    "last_updated": "2026-12-29T16:19:55.761Z"
   },
   {
     "market_id": "polymarket:7372128",
@@ -435,9 +435,9 @@
     "resolution_date": "2027-06-30T00:00:00.000Z",
     "category": "war_end",
     "current_price": 0.105,
-    "liquidity_usd": 30943.39751862,
+    "liquidity_usd": 33407.20875466,
     "liquidity_mana": null,
-    "last_updated": "2026-12-28T18:47:12.232Z"
+    "last_updated": "2026-12-29T16:19:55.761Z"
   },
   {
     "market_id": "polymarket:7372129",
@@ -456,10 +456,10 @@
     "question": "Russia x Ukraine ceasefire by June 30, 2027?",
     "resolution_date": "2027-06-30T00:00:00.000Z",
     "category": "war_end",
-    "current_price": 0.175,
-    "liquidity_usd": 80979.08966636,
+    "current_price": 0.165,
+    "liquidity_usd": 70718.89164116,
     "liquidity_mana": null,
-    "last_updated": "2026-12-28T18:47:12.232Z"
+    "last_updated": "2026-12-29T16:19:55.761Z"
   },
   {
     "market_id": "polymarket:7710210",
@@ -545,9 +545,9 @@
     "resolution_date": "2027-12-31T00:00:00.000Z",
     "category": "war_end",
     "current_price": 0.335,
-    "liquidity_usd": 168667.0940788,
+    "liquidity_usd": 144333.2815,
     "liquidity_mana": null,
-    "last_updated": "2026-12-28T18:47:12.232Z"
+    "last_updated": "2026-12-29T16:19:55.761Z"
   },
   {
     "market_id": "polymarket:6638498",
@@ -555,10 +555,10 @@
     "question": "Ukraine signs peace deal with Russia by December 31, 2027?",
     "resolution_date": "2027-12-31T00:00:00.000Z",
     "category": "war_end",
-    "current_price": 0.27,
-    "liquidity_usd": 36317.07574984,
+    "current_price": 0.255,
+    "liquidity_usd": 29383.25351634,
     "liquidity_mana": null,
-    "last_updated": "2026-12-28T18:47:12.232Z"
+    "last_updated": "2026-12-29T16:19:55.761Z"
   },
   {
     "market_id": "polymarket:7394718",
