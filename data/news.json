@@ -1,30 +1,57 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-31",
   "source": "gdelt",
   "articles": [
     {
-      "url": "https://tsn.ua/svit/u-putina-zalyshyvsia-lyshe-odyn-variant-zakinchyty-viynu-ale-u-kremli-vysunuly-novi-ultymatumy-shcho-zamyslyly-3255031.html",
-      "domain": "tsn.ua",
-      "seenAt": "2026-12-29T06:00:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/13a686d3d4da6b91.webp",
-      "original": "Коли закінчиться війна в Україні – Москва відкинула пропозиції Зеленського і висунула свій ультиматум Світ",
+      "url": "https://aa.com.tr/en/politics/putin-trump-agreed-on-fresh-round-of-ukraine-peace-talks-in-uae-in-january-kremlin-says/4176090",
+      "domain": "aa.com.tr",
+      "seenAt": "2026-12-30T20:30:00.000Z",
+      "sourceCountry": "Turkey",
+      "image": "/news/bd8353eb3c358fc3.webp",
+      "original": "Putin , Trump agreed on fresh round of Ukraine peace talks in UAE in January , Kremlin says",
       "title": {
-        "uk": "Коли закінчиться війна в Україні — Москва відкинула пропозиції Зеленського і висунула свій ультиматум",
-        "en": "When will the war in Ukraine end — Moscow rejected Zelensky's proposals and issued its own ultimatum",
-        "ru": "Когда закончится война в Украине — Москва отвергла предложения Зеленского и выдвинула свой ультиматум"
+        "uk": "Путін і Трамп домовилися про новий раунд мирних переговорів щодо України в ОАЕ у січні, повідомляє Кремль",
+        "en": "Putin and Trump agreed on fresh round of Ukraine peace talks in UAE in January, Kremlin says",
+        "ru": "Путин и Трамп договорились о новом раунде мирных переговоров по Украине в ОАЭ в январе, заявляет Кремль"
       }
     },
     {
-      "url": "https://www.lbc.co.uk/article/russia-permanent-ceasefire-ukraine-5HjdpyF_2/",
-      "domain": "lbc.co.uk",
-      "seenAt": "2026-12-28T11:15:00.000Z",
-      "sourceCountry": "United Kingdom",
-      "original": "Russia wont agree to a permanent ceasefire with Ukraine , warns Kremlin , as strikes continue",
+      "url": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708",
+      "domain": "dw.com",
+      "seenAt": "2026-12-30T16:00:00.000Z",
+      "sourceCountry": "Germany",
+      "image": "/news/c71f782332398ab5.webp",
+      "original": "Trump has  strong feeling  Putin wants to end war in Ukraine",
       "title": {
-        "uk": "Росія не погодиться на постійне припинення вогню з Україною, попереджає Кремль, поки удари тривають",
-        "en": "Russia won't agree to a permanent ceasefire with Ukraine, warns Kremlin, as strikes continue",
-        "ru": "Россия не согласится на постоянное прекращение огня с Украиной, предупреждает Кремль, пока удары продолжаются"
+        "uk": "Трамп впевнений, що Путін хоче закінчити війну в Україні",
+        "en": "Trump has strong feeling Putin wants to end war in Ukraine",
+        "ru": "Трамп убеждён, что Путин хочет закончить войну в Украине"
+      }
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
+      "domain": "euronews.com",
+      "seenAt": "2026-12-31T00:00:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/609da562767eef5b.webp",
+      "original": "US - brokered New Year ceasefire between Russia and Ukraine comes into effect",
+      "title": {
+        "uk": "Новорічне перемир'я між Росією та Україною, досягнуте за посередництва США, набуло чинності",
+        "en": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
+        "ru": "Перемирие на Новый год между Россией и Украиной при посредничестве США вступило в силу"
+      }
+    },
+    {
+      "url": "https://www.taipeitimes.com/News/world/archives/2026/12/29/2003870277",
+      "domain": "taipeitimes.com",
+      "seenAt": "2026-12-28T17:00:00.000Z",
+      "sourceCountry": "Taiwan",
+      "image": "/news/4435bd00282a79c0.webp",
+      "original": "No permanent ceasefire : Russia - Taipei Times",
+      "title": {
+        "uk": "Росія відкидає постійне припинення вогню",
+        "en": "No permanent ceasefire: Russia",
+        "ru": "Россия отвергает постоянное прекращение огня"
       }
     },
     {
@@ -35,35 +62,22 @@
       "image": "/news/85fa22bd1e41b7c0.webp",
       "original": "Ukraine - Russia war latest : Kyiv strikes Russian missile plant with own ballistic missiles , says Zelensky",
       "title": {
-        "uk": "Війна України з Росією: Київ завдав удару по російському ракетному заводу власними балістичними ракетами, заявив Зеленський",
-        "en": "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
-        "ru": "Война Украины с Россией: Киев нанёс удар по российскому ракетному заводу собственными баллистическими ракетами, заявил Зеленский"
+        "uk": "Київ завдав удару по російському ракетному заводу власними балістичними ракетами, заявляє Зеленський",
+        "en": "Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
+        "ru": "Киев нанёс удар по российскому ракетному заводу собственными баллистическими ракетами, заявляет Зеленский"
       }
     },
     {
-      "url": "https://www.ksat.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/",
-      "domain": "ksat.com",
-      "seenAt": "2026-12-29T13:15:00.000Z",
-      "sourceCountry": "United States",
-      "image": "/news/6b0903450be48da5.webp",
-      "original": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+      "url": "https://www.mirror.co.uk/news/world-news/ukraine-war-latest-russia-missiles-38022375",
+      "domain": "mirror.co.uk",
+      "seenAt": "2026-12-30T10:00:00.000Z",
+      "sourceCountry": "United Kingdom",
+      "image": "/news/b254490da63e3aee.webp",
+      "original": "One dead as Russia launches ballistic missiles on Kyiv just hours before New Year ceasefire",
       "title": {
-        "uk": "Росія та Україна готуються обміняти 700 військовополонених, тоді як Київ готується до масованого ракетного удару",
-        "en": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
-        "ru": "Россия и Украина готовятся обменять 700 военнопленных, пока Киев готовится к масированному ракетному удару"
-      }
-    },
-    {
-      "url": "https://www.kyivpost.com/post/94109",
-      "domain": "kyivpost.com",
-      "seenAt": "2026-12-28T14:00:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/02f19266c0bfb8dd.webp",
-      "original": "New Year Ceasefire Between Ukraine and Russia Set to Begin Dec . 30",
-      "title": {
-        "uk": "Новорічне перемир'я між Україною та Росією має розпочатися 30 грудня",
-        "en": "New Year ceasefire between Ukraine and Russia set to begin Dec. 30",
-        "ru": "Новогоднее перемирие между Украиной и Россией намечено на 30 декабря"
+        "uk": "Один загиблий: Росія завдала удару балістичними ракетами по Києву за кілька годин до новорічного перемир'я",
+        "en": "One dead as Russia launches ballistic missiles on Kyiv just hours before New Year ceasefire",
+        "ru": "Один погибший: Россия нанесла удар баллистическими ракетами по Киеву за несколько часов до новогоднего перемирия"
       }
     },
     {
@@ -75,58 +89,46 @@
       "original": "Фіцо зустрівся з Путіним - що говорили про Україну",
       "title": {
         "uk": "Фіцо зустрівся з Путіним — що говорили про Україну",
-        "en": "Fico met with Putin — what they discussed about Ukraine",
-        "ru": "Фицо встретился с Путиным — о чём говорили об Украине"
+        "en": "Fico met with Putin — what was discussed about Ukraine",
+        "ru": "Фицо встретился с Путиным — что говорили об Украине"
       }
     },
     {
-      "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319",
+      "url": "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093",
       "domain": "cbc.ca",
-      "seenAt": "2026-12-27T21:15:00.000Z",
+      "seenAt": "2026-12-30T22:00:00.000Z",
       "sourceCountry": "Canada",
-      "original": "Russian attacks kill 12 in Ukraine as drone crashes , incursions reported in neighbouring countries",
+      "original": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire , prompting questions about peace",
       "title": {
-        "uk": "Російські удари вбили 12 людей в Україні, у сусідніх країнах зафіксовано падіння дронів та вторгнення",
-        "en": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
-        "ru": "Российские удары унесли жизни 12 человек в Украине, в соседних странах зафиксированы падения дронов и вторжения"
+        "uk": "Інтенсивні російські бомбардування в Україні передували другому перемир'ю і породили запитання щодо миру",
+        "en": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
+        "ru": "Интенсивные российские бомбардировки Украины предшествовали второму перемирию и поставили вопросы о мире"
       }
     },
     {
-      "url": "https://24tv.ua/peremirya-fronti-rosiya-peregrupovuye-viyska-gotuyetsya-do-novih_n3233807",
-      "domain": "24tv.ua",
-      "seenAt": "2026-12-27T10:00:00.000Z",
-      "sourceCountry": "Ukraine",
-      "original": "Перемир  я на фронті - Росія перегруповує війська та готується до нових наступів",
+      "url": "https://www.jpost.com:443/international/internationalrussia-ukraine-war/article-919708",
+      "domain": "jpost.com",
+      "seenAt": "2026-12-29T19:00:00.000Z",
+      "sourceCountry": "Israel",
+      "image": "/news/ae8ca24b0a50ff84.webp",
+      "original": "Belarus to facilitate final Russia - Ukraine POW exchange",
       "title": {
-        "uk": "Перемир'я на фронті — Росія перегруповує війська та готується до нових наступів",
-        "en": "Ceasefire at the front — Russia regroups troops and prepares for new offensives",
-        "ru": "Перемирие на фронте — Россия перегруппировывает войска и готовится к новым наступлениям"
+        "uk": "Білорусь сприятиме завершальному обміну полоненими між Росією та Україною",
+        "en": "Belarus to facilitate final Russia-Ukraine POW exchange",
+        "ru": "Белоруссия окажет содействие завершающему обмену военнопленными между Россией и Украиной"
       }
     },
     {
-      "url": "https://ua.korrespondent.net/ukraine/4940832-rosiia-za-rik-zdiisnyla-ponad-100-dii-proty-nato-i-yes-sybiha",
-      "domain": "ua.korrespondent.net",
-      "seenAt": "2026-12-28T05:45:00.000Z",
+      "url": "https://espreso.tv/svit-rf-vidnovlyue-stari-zlitno-posadkovi-smugi-bilya-kordoniv-nato-v-estonii-nazvali-metu-moskvi",
+      "domain": "espreso.tv",
+      "seenAt": "2026-12-30T15:30:00.000Z",
       "sourceCountry": "Ukraine",
-      "image": "/news/4aaa542f7a617f5a.webp",
-      "original": "Росія за рік здійснила понад 100 дій проти НАТО і ЄС - Сибіга",
+      "image": "/news/e8825aa6de55edee.webp",
+      "original": "Росія ремонтує військові злітно - посадкові смуги біля Естонії",
       "title": {
-        "uk": "Росія за рік здійснила понад 100 дій проти НАТО і ЄС — Сибіга",
-        "en": "Russia carried out more than 100 actions against NATO and the EU in a year — Sybiha",
-        "ru": "Россия за год совершила более 100 действий против НАТО и ЕС — Сибига"
-      }
-    },
-    {
-      "url": "https://tsn.ua/ukrayina/vony-vkraly-nashi-zyttia-zelenskyy-zrobyv-vidvertu-zaiavu-pro-vidkhid-z-polityky-pislia-viyny-3255559.html",
-      "domain": "tsn.ua",
-      "seenAt": "2026-12-29T14:45:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/2e582f231a4c8378.webp",
-      "original": "Зеленський планує піти з політики після війни : подробиці Укрaїнa",
-      "title": {
-        "uk": "Зеленський планує піти з політики після війни: подробиці",
-        "en": "Zelensky plans to leave politics after the war: details",
-        "ru": "Зеленский планирует уйти из политики после войны: подробности"
+        "uk": "Росія ремонтує військові злітно-посадкові смуги біля Естонії",
+        "en": "Russia is repairing military runways near Estonia",
+        "ru": "Россия ремонтирует военные взлётно-посадочные полосы вблизи Эстонии"
       }
     }
   ]
