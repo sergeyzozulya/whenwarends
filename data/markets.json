@@ -214,10 +214,10 @@
     "question": "Russia x Ukraine ceasefire by December 31, 2026?",
     "resolution_date": "2026-12-31T00:00:00.000Z",
     "category": "war_end",
-    "current_price": 0.0025,
-    "liquidity_usd": 85702.104086027,
+    "current_price": 0.002,
+    "liquidity_usd": 119099.262136027,
     "liquidity_mana": null,
-    "last_updated": "2026-12-31T16:09:10.266Z"
+    "last_updated": "2027-01-01T16:29:48.946Z"
   },
   {
     "market_id": "manifold:EzZLpOlLCg",
@@ -324,10 +324,10 @@
     "question": "Will the Russia-Ukraine war end before the end of 2026?",
     "resolution_date": "2027-02-01T04:59:00.000Z",
     "category": "war_end",
-    "current_price": 0.02709444067075704,
+    "current_price": 0.016397334027725904,
     "liquidity_usd": null,
     "liquidity_mana": 1005,
-    "last_updated": "2026-12-31T16:09:11.675Z"
+    "last_updated": "2027-01-01T16:29:49.209Z"
   },
   {
     "market_id": "polymarket:4338144",
@@ -357,10 +357,10 @@
     "question": "Russia x Ukraine ceasefire by March 31, 2027?",
     "resolution_date": "2027-03-31T00:00:00.000Z",
     "category": "war_end",
-    "current_price": 0.105,
-    "liquidity_usd": 178784.74118742,
+    "current_price": 0.095,
+    "liquidity_usd": 207158.10702173,
     "liquidity_mana": null,
-    "last_updated": "2026-12-31T16:09:10.266Z"
+    "last_updated": "2027-01-01T16:29:48.946Z"
   },
   {
     "market_id": "polymarket:7372128",
@@ -423,10 +423,10 @@
     "question": "Ukraine signs peace deal with Russia by June 30, 2027?",
     "resolution_date": "2027-06-30T00:00:00.000Z",
     "category": "war_end",
-    "current_price": 0.11,
-    "liquidity_usd": 37667.2929551,
+    "current_price": 0.115,
+    "liquidity_usd": 47205.71606302,
     "liquidity_mana": null,
-    "last_updated": "2026-12-31T16:09:10.266Z"
+    "last_updated": "2027-01-01T16:29:48.946Z"
   },
   {
     "market_id": "polymarket:7372129",
@@ -445,10 +445,10 @@
     "question": "Russia x Ukraine ceasefire by June 30, 2027?",
     "resolution_date": "2027-06-30T00:00:00.000Z",
     "category": "war_end",
-    "current_price": 0.175,
-    "liquidity_usd": 87090.45828537,
+    "current_price": 0.165,
+    "liquidity_usd": 104705.19616549,
     "liquidity_mana": null,
-    "last_updated": "2026-12-31T16:09:10.266Z"
+    "last_updated": "2027-01-01T16:29:48.946Z"
   },
   {
     "market_id": "polymarket:7710210",
@@ -514,7 +514,7 @@
     "current_price": 0.45944813646637495,
     "liquidity_usd": null,
     "liquidity_mana": 452,
-    "last_updated": "2026-12-31T16:09:11.675Z"
+    "last_updated": "2027-01-01T16:29:49.209Z"
   },
   {
     "market_id": "polymarket:4338142",
@@ -544,10 +544,10 @@
     "question": "Russia x Ukraine ceasefire by December 31, 2027?",
     "resolution_date": "2027-12-31T00:00:00.000Z",
     "category": "war_end",
-    "current_price": 0.345,
-    "liquidity_usd": 182219.57883555,
+    "current_price": 0.35,
+    "liquidity_usd": 146110.79404119,
     "liquidity_mana": null,
-    "last_updated": "2026-12-31T16:09:10.266Z"
+    "last_updated": "2027-01-01T16:29:48.946Z"
   },
   {
     "market_id": "polymarket:6638498",
@@ -555,10 +555,10 @@
     "question": "Ukraine signs peace deal with Russia by December 31, 2027?",
     "resolution_date": "2027-12-31T00:00:00.000Z",
     "category": "war_end",
-    "current_price": 0.245,
-    "liquidity_usd": 41158.96290454,
+    "current_price": 0.235,
+    "liquidity_usd": 53922.89740062,
     "liquidity_mana": null,
-    "last_updated": "2026-12-31T16:09:10.266Z"
+    "last_updated": "2027-01-01T16:29:48.946Z"
   },
   {
     "market_id": "polymarket:7394718",
@@ -570,5 +570,16 @@
     "liquidity_usd": 64817.7129,
     "liquidity_mana": null,
     "last_updated": "2026-12-11T01:18:39.244Z"
+  },
+  {
+    "market_id": "manifold:2UQlPlIgg8",
+    "source": "manifold",
+    "question": "Will there be a ceasefire in Sudan before a ceasefire in Ukraine (by end of Dec 31, 2027)?",
+    "resolution_date": "2027-12-31T23:59:00.000Z",
+    "category": "war_end",
+    "current_price": 0.14110812221980357,
+    "liquidity_usd": null,
+    "liquidity_mana": 100,
+    "last_updated": "2027-01-01T16:29:49.209Z"
   }
 ]

@@ -1,7 +1,33 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "source": "gdelt",
   "articles": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o",
+      "domain": "bbc.co.uk",
+      "seenAt": "2027-01-01T16:00:00.000Z",
+      "sourceCountry": "United Kingdom",
+      "image": "/news/7cf60a69c91b722e.webp",
+      "original": "Russian attacks kill six in Ukraine during new year ceasefire , Kyiv says",
+      "title": {
+        "uk": "Російські удари вбили шістьох в Україні під час новорічного перемир'я, повідомляє Київ",
+        "en": "Russian attacks kill six in Ukraine during New Year ceasefire, Kyiv says",
+        "ru": "Российские удары убили шестерых на Украине во время новогоднего перемирия, сообщает Киев"
+      }
+    },
+    {
+      "url": "https://www.ibtimes.com/russia-ukraine-new-year-ceasefire-violations-3811486",
+      "domain": "ibtimes.com",
+      "seenAt": "2027-01-01T13:45:00.000Z",
+      "sourceCountry": "United States",
+      "image": "/news/e08dba818f817d37.webp",
+      "original": "Trump Brokered A 48 - Hour Russia - Ukraine Truce . Both Sides Now Allege Nearly 10 , 000 Violations .",
+      "title": {
+        "uk": "Трамп сприяв 48-годинному перемир'ю між Росією та Україною. Обидві сторони заявляють про майже 10 000 порушень",
+        "en": "Trump brokered a 48-hour Russia-Ukraine truce. Both sides now allege nearly 10,000 violations.",
+        "ru": "Трамп выступил посредником в 48-часовом перемирии между Россией и Украиной. Обе стороны заявляют о почти 10 000 нарушений"
+      }
+    },
     {
       "url": "https://aa.com.tr/en/politics/putin-trump-agreed-on-fresh-round-of-ukraine-peace-talks-in-uae-in-january-kremlin-says/4176090",
       "domain": "aa.com.tr",
@@ -11,8 +37,8 @@
       "original": "Putin , Trump agreed on fresh round of Ukraine peace talks in UAE in January , Kremlin says",
       "title": {
         "uk": "Путін і Трамп домовилися про новий раунд мирних переговорів щодо України в ОАЕ у січні, повідомляє Кремль",
-        "en": "Putin and Trump agreed on fresh round of Ukraine peace talks in UAE in January, Kremlin says",
-        "ru": "Путин и Трамп договорились о новом раунде мирных переговоров по Украине в ОАЭ в январе, заявляет Кремль"
+        "en": "Putin and Trump agreed on a fresh round of Ukraine peace talks in UAE in January, Kremlin says",
+        "ru": "Путин и Трамп договорились о новом раунде мирных переговоров по Украине в ОАЭ в январе, сообщает Кремль"
       }
     },
     {
@@ -23,61 +49,60 @@
       "image": "/news/c71f782332398ab5.webp",
       "original": "Trump has  strong feeling  Putin wants to end war in Ukraine",
       "title": {
-        "uk": "Трамп впевнений, що Путін хоче закінчити війну в Україні",
-        "en": "Trump has strong feeling Putin wants to end war in Ukraine",
-        "ru": "Трамп убеждён, что Путин хочет закончить войну в Украине"
+        "uk": "Трамп має «сильне відчуття», що Путін хоче закінчити війну в Україні",
+        "en": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
+        "ru": "Трамп испытывает «сильное ощущение», что Путин хочет завершить войну на Украине"
       }
     },
     {
-      "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
-      "domain": "euronews.com",
-      "seenAt": "2026-12-31T00:00:00.000Z",
+      "url": "https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address",
+      "domain": "foxnews.com",
+      "seenAt": "2026-12-31T17:45:00.000Z",
       "sourceCountry": "United States",
-      "image": "/news/609da562767eef5b.webp",
-      "original": "US - brokered New Year ceasefire between Russia and Ukraine comes into effect",
+      "image": "/news/5bcb9094012ff5e8.webp",
+      "original": "Putin vows victory in Ukraine New Year address as ceasefire takes effect",
       "title": {
-        "uk": "Новорічне перемир'я між Росією та Україною, досягнуте за посередництва США, набуло чинності",
-        "en": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
-        "ru": "Перемирие на Новый год между Россией и Украиной при посредничестве США вступило в силу"
+        "uk": "Путін пообіцяв перемогу у новорічному зверненні щодо України на фоні набуття чинності перемир'ям",
+        "en": "Putin vows victory in Ukraine New Year address as ceasefire takes effect",
+        "ru": "Путин пообещал победу в новогоднем обращении по Украине на фоне вступления в силу перемирия"
       }
     },
     {
-      "url": "https://www.taipeitimes.com/News/world/archives/2026/12/29/2003870277",
-      "domain": "taipeitimes.com",
-      "seenAt": "2026-12-28T17:00:00.000Z",
-      "sourceCountry": "Taiwan",
-      "image": "/news/4435bd00282a79c0.webp",
-      "original": "No permanent ceasefire : Russia - Taipei Times",
+      "url": "https://24tv.ua/lavrov-vidkinuv-trivale-pripinennya-vognyu-ukrayini-otsinka-isw_n3235153",
+      "domain": "24tv.ua",
+      "seenAt": "2026-12-29T12:00:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/dc5b8dd897ff1348.webp",
+      "original": "Лавров відкинув тривале припинення вогню в Україні",
       "title": {
-        "uk": "Росія відкидає постійне припинення вогню",
-        "en": "No permanent ceasefire: Russia",
-        "ru": "Россия отвергает постоянное прекращение огня"
+        "uk": "Лавров відкинув тривале припинення вогню в Україні",
+        "en": "Lavrov rejected a long-term ceasefire in Ukraine",
+        "ru": "Лавров отверг длительное прекращение огня на Украине"
       }
     },
     {
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html",
-      "domain": "independent.co.uk",
-      "seenAt": "2026-12-28T11:15:00.000Z",
-      "sourceCountry": "United Kingdom",
-      "image": "/news/85fa22bd1e41b7c0.webp",
-      "original": "Ukraine - Russia war latest : Kyiv strikes Russian missile plant with own ballistic missiles , says Zelensky",
+      "url": "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093",
+      "domain": "cbc.ca",
+      "seenAt": "2026-12-30T22:00:00.000Z",
+      "sourceCountry": "Canada",
+      "original": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire , prompting questions about peace",
       "title": {
-        "uk": "Київ завдав удару по російському ракетному заводу власними балістичними ракетами, заявляє Зеленський",
-        "en": "Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
-        "ru": "Киев нанёс удар по российскому ракетному заводу собственными баллистическими ракетами, заявляет Зеленский"
+        "uk": "Інтенсивне російське бомбардування України передує другому перемир'ю, породжуючи запитання щодо миру",
+        "en": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
+        "ru": "Интенсивная российская бомбардировка Украины предшествует второму перемирию, вызывая вопросы о мире"
       }
     },
     {
-      "url": "https://www.mirror.co.uk/news/world-news/ukraine-war-latest-russia-missiles-38022375",
-      "domain": "mirror.co.uk",
-      "seenAt": "2026-12-30T10:00:00.000Z",
-      "sourceCountry": "United Kingdom",
-      "image": "/news/b254490da63e3aee.webp",
-      "original": "One dead as Russia launches ballistic missiles on Kyiv just hours before New Year ceasefire",
+      "url": "https://lb.ua/news/2027/01/01/792456_zelenskiy_ukrayina_pogodilas_b.html",
+      "domain": "lb.ua",
+      "seenAt": "2027-01-01T09:15:00.000Z",
+      "sourceCountry": "Ukraine",
+      "image": "/news/9dfee3c0bca3042e.webp",
+      "original": "Зеленський дав інтервю про умови для припинення вогню та допомогу країнам Балтії",
       "title": {
-        "uk": "Один загиблий: Росія завдала удару балістичними ракетами по Києву за кілька годин до новорічного перемир'я",
-        "en": "One dead as Russia launches ballistic missiles on Kyiv just hours before New Year ceasefire",
-        "ru": "Один погибший: Россия нанесла удар баллистическими ракетами по Киеву за несколько часов до новогоднего перемирия"
+        "uk": "Зеленський дав інтерв'ю про умови для припинення вогню та допомогу країнам Балтії",
+        "en": "Zelensky gave an interview about conditions for a ceasefire and assistance to Baltic states",
+        "ru": "Зеленский дал интервью об условиях для прекращения огня и помощи странам Балтии"
       }
     },
     {
@@ -89,46 +114,21 @@
       "original": "Фіцо зустрівся з Путіним - що говорили про Україну",
       "title": {
         "uk": "Фіцо зустрівся з Путіним — що говорили про Україну",
-        "en": "Fico met with Putin — what was discussed about Ukraine",
-        "ru": "Фицо встретился с Путиным — что говорили об Украине"
+        "en": "Fico met with Putin — what they discussed about Ukraine",
+        "ru": "Фицо встретился с Путиным — о чём говорили по Украине"
       }
     },
     {
-      "url": "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093",
-      "domain": "cbc.ca",
-      "seenAt": "2026-12-30T22:00:00.000Z",
-      "sourceCountry": "Canada",
-      "original": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire , prompting questions about peace",
+      "url": "https://www.storm.mg/article/11196490",
+      "domain": "storm.mg",
+      "seenAt": "2026-12-31T11:15:00.000Z",
+      "sourceCountry": "Madagascar",
+      "image": "/news/72e09edebde2eee0.webp",
+      "original": "無人機與機器人改寫俄烏消耗戰 ！ BBC分析烏克蘭前線優勢 ： 有助抵消俄軍人力 | BBC News 中文 | 新聞",
       "title": {
-        "uk": "Інтенсивні російські бомбардування в Україні передували другому перемир'ю і породили запитання щодо миру",
-        "en": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
-        "ru": "Интенсивные российские бомбардировки Украины предшествовали второму перемирию и поставили вопросы о мире"
-      }
-    },
-    {
-      "url": "https://www.jpost.com:443/international/internationalrussia-ukraine-war/article-919708",
-      "domain": "jpost.com",
-      "seenAt": "2026-12-29T19:00:00.000Z",
-      "sourceCountry": "Israel",
-      "image": "/news/ae8ca24b0a50ff84.webp",
-      "original": "Belarus to facilitate final Russia - Ukraine POW exchange",
-      "title": {
-        "uk": "Білорусь сприятиме завершальному обміну полоненими між Росією та Україною",
-        "en": "Belarus to facilitate final Russia-Ukraine POW exchange",
-        "ru": "Белоруссия окажет содействие завершающему обмену военнопленными между Россией и Украиной"
-      }
-    },
-    {
-      "url": "https://espreso.tv/svit-rf-vidnovlyue-stari-zlitno-posadkovi-smugi-bilya-kordoniv-nato-v-estonii-nazvali-metu-moskvi",
-      "domain": "espreso.tv",
-      "seenAt": "2026-12-30T15:30:00.000Z",
-      "sourceCountry": "Ukraine",
-      "image": "/news/e8825aa6de55edee.webp",
-      "original": "Росія ремонтує військові злітно - посадкові смуги біля Естонії",
-      "title": {
-        "uk": "Росія ремонтує військові злітно-посадкові смуги біля Естонії",
-        "en": "Russia is repairing military runways near Estonia",
-        "ru": "Россия ремонтирует военные взлётно-посадочные полосы вблизи Эстонии"
+        "uk": "Дрони та роботи переписують виснажливу війну між Росією та Україною — BBC аналізує переваги українського фронту",
+        "en": "Drones and robots rewrite the Russia-Ukraine war of attrition — BBC analysis of Ukraine's front-line advantages",
+        "ru": "Дроны и роботы переписывают войну на истощение между Россией и Украиной — BBC анализирует преимущества украинского фронта"
       }
     }
   ]
